@@ -27,6 +27,7 @@ describe('flujo de catálogo y carrito', () => {
 
     expect(screen.getByRole('heading', { name: 'El principito' })).toBeInTheDocument()
     expect(screen.queryByRole('heading', { name: 'Cien años de soledad' })).not.toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: /añadir al carrito/i })).not.toBeInTheDocument()
   })
 
   it('añade desde el detalle y actualiza el carrito compartido', async () => {
@@ -46,5 +47,9 @@ describe('flujo de catálogo y carrito', () => {
     const cart = screen.getByLabelText('Carrito compartido')
     expect(within(cart).getByText('Cien años de soledad')).toBeInTheDocument()
     expect(within(cart).getByLabelText('1 artículo en el carrito')).toBeInTheDocument()
+
+    await user.click(within(cart).getByRole('button', { name: /eliminar/i }))
+
+    expect(within(cart).getByText(/todavía no has añadido libros/i)).toBeInTheDocument()
   })
 })

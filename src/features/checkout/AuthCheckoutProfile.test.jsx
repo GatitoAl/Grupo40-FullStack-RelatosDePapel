@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest'
-import { render, screen } from '@testing-library/react'
+import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { MemoryRouter } from 'react-router-dom'
 import AppRouter from '@/app/router/AppRouter.jsx'
@@ -61,5 +61,17 @@ describe('acceso, checkout y perfil', () => {
     expect(alertSpy).toHaveBeenCalledOnce()
     expect(screen.getByRole('heading', { name: /catálogo de libros/i })).toBeInTheDocument()
     expect(screen.getByText(/todavía no has añadido libros/i)).toBeInTheDocument()
+  })
+
+  it('cambia a inglés sin perder ruta, sesión ni carrito', async () => {
+    const interaction = userEvent.setup()
+    renderFlow('/books', { user: mockUser, items: [cartItem] })
+
+    await interaction.click(screen.getByRole('button', { name: 'EN' }))
+
+    expect(screen.getByRole('heading', { name: /book catalog/i })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: /log out/i })).toBeInTheDocument()
+    const cart = screen.getByLabelText('Shared cart')
+    expect(within(cart).getByText('El principito')).toBeInTheDocument()
   })
 })
