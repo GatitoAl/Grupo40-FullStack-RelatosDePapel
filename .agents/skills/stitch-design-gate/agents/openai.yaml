@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gate de diseño Stitch"
+  short_description: "Controla aprobación e integración visual"
+  default_prompt: "Use $stitch-design-gate to assess whether a Stitch design is approved and ready for implementation."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cumplimiento UNIR Actividad 1"
+  short_description: "Valida alcance y rúbrica de Actividad 1"
+  default_prompt: "Use $unir-activity-compliance to check this change against the official Activity 1 scope and rubric."

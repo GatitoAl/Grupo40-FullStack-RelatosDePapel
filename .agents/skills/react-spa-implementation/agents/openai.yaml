@@ -1,0 +1,4 @@
+interface:
+  display_name: "Implementación React SPA"
+  short_description: "Implementa la SPA React del proyecto"
+  default_prompt: "Use $react-spa-implementation to implement the next authorized frontend slice with React and local mocks."

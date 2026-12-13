@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quality gate frontend"
+  short_description: "Ejecuta lint, tests, build y flujos"
+  default_prompt: "Use $frontend-quality-gate to verify this frontend gate before commit and push."

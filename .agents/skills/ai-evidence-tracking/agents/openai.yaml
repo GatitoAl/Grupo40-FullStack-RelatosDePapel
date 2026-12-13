@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evidencia de uso de IA"
+  short_description: "Registra prompts, resultados y métricas"
+  default_prompt: "Use $ai-evidence-tracking to record the AI-assisted work completed in this development gate."

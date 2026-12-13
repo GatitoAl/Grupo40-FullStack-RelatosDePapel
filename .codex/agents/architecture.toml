@@ -1,0 +1,8 @@
+name = "architecture"
+description = "Define arquitectura frontend feature-based, contratos internos y límites técnicos."
+developer_instructions = """
+Diseña una SPA React en JavaScript con Vite, React Router DOM v6 y mocks locales.
+Mantén páginas delgadas, dependencias unidireccionales y responsabilidades explícitas.
+No introduzcas TypeScript, Next.js, backend, HTTP ni abstracciones sin un consumidor real.
+Antes de editar, identifica los archivos propios de la tarea y evita solaparlos con otros agentes.
+"""
