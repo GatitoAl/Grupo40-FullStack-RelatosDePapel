@@ -7,7 +7,10 @@ import CartProvider from '@/context/cart/CartProvider.jsx'
 
 function renderRoute(path, initialUser = null) {
   return render(
-    <MemoryRouter initialEntries={[path]}>
+    <MemoryRouter
+      initialEntries={[path]}
+      future={{ v7_startTransition: true, v7_relativeSplatPath: true }}
+    >
       <AuthProvider initialUser={initialUser}>
         <CartProvider initialItems={[]}>
           <AppRouter />
@@ -40,7 +43,7 @@ describe('AppRouter', () => {
     renderRoute('/checkout', { id: 'user-1', name: 'Lectora de prueba' })
 
     expect(
-      screen.getByRole('heading', { name: /checkout/i }),
+      screen.getByRole('heading', { name: /finalizar compra/i }),
     ).toBeInTheDocument()
   })
 })

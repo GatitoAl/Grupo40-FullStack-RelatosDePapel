@@ -8,7 +8,8 @@
     "home": "Home",
     "catalog": "Catalog",
     "profile": "Profile",
-    "login": "Log in"
+    "login": "Log in",
+    "logout": "Log out"
   },
   "language": {
     "label": "Select language"
@@ -21,7 +22,12 @@
   },
   "login": {
     "title": "Log in",
-    "placeholder": "The functional form will be added in the authentication gate."
+    "eyebrow": "Your reading space",
+    "description": "Access the activity's simulated profile. No information is sent to a server.",
+    "email": "Email address",
+    "password": "Password",
+    "submit": "Open my profile",
+    "demoNote": "Demo details are already filled in to make testing easier."
   },
   "books": {
     "eyebrow": "Independent bookshop",
@@ -59,11 +65,31 @@
   },
   "checkout": {
     "title": "Checkout",
-    "placeholder": "This route is already protected. Summary and simulated payment come later."
+    "eyebrow": "Simulated payment",
+    "description": "Review your selection before confirming. No bank details will be requested.",
+    "emptyTitle": "Your cart is empty",
+    "emptyDescription": "Add at least one book from its details page to continue.",
+    "backToCatalog": "Back to catalog",
+    "summary": "Order summary",
+    "quantity_one": "{{count}} copy",
+    "quantity_other": "{{count}} copies",
+    "total": "Total",
+    "simulatedPayment": "Academic confirmation",
+    "simulatedDescription": "This button only performs the required sequence: notice, clear cart and return to the catalog.",
+    "pay": "Pay {{total}}",
+    "successAlert": "Payment completed successfully"
   },
   "profile": {
     "title": "Profile",
-    "placeholder": "This route is already protected. Profile data and orders come later."
+    "eyebrow": "Reader profile",
+    "greeting": "Hello, {{name}}",
+    "details": "My details",
+    "memberSince": "Member since",
+    "favoriteGenre": "Favorite genre",
+    "ordersTitle": "Recent orders",
+    "latestFive": "Latest five",
+    "bookCount_one": "{{count}} book",
+    "bookCount_other": "{{count}} books"
   },
   "notFound": {
     "title": "Page not found",

@@ -9,7 +9,10 @@ import CartProvider from '@/context/cart/CartProvider.jsx'
 
 function renderWithCart(children, initialEntry = '/books') {
   return render(
-    <MemoryRouter initialEntries={[initialEntry]}>
+    <MemoryRouter
+      initialEntries={[initialEntry]}
+      future={{ v7_startTransition: true, v7_relativeSplatPath: true }}
+    >
       <CartProvider initialItems={[]}>{children}</CartProvider>
     </MemoryRouter>,
   )

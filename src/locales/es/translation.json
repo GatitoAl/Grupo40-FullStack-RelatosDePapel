@@ -8,7 +8,8 @@
     "home": "Inicio",
     "catalog": "Catálogo",
     "profile": "Perfil",
-    "login": "Iniciar sesión"
+    "login": "Iniciar sesión",
+    "logout": "Cerrar sesión"
   },
   "language": {
     "label": "Seleccionar idioma"
@@ -21,7 +22,12 @@
   },
   "login": {
     "title": "Iniciar sesión",
-    "placeholder": "El formulario funcional se incorpora en el gate de autenticación."
+    "eyebrow": "Tu espacio de lectura",
+    "description": "Accede al perfil simulado de la actividad. No se envía información a ningún servidor.",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "submit": "Entrar a mi perfil",
+    "demoNote": "Los datos de demostración ya están completados para facilitar la prueba."
   },
   "books": {
     "eyebrow": "Librería independiente",
@@ -58,12 +64,32 @@
     "checkout": "Continuar al pago"
   },
   "checkout": {
-    "title": "Checkout",
-    "placeholder": "Esta ruta ya está protegida. El resumen y el pago simulado se incorporan después."
+    "title": "Finalizar compra",
+    "eyebrow": "Pago simulado",
+    "description": "Revisa tu selección antes de confirmar. No se solicitarán datos bancarios.",
+    "emptyTitle": "Tu carrito está vacío",
+    "emptyDescription": "Añade al menos un libro desde su página de detalle para continuar.",
+    "backToCatalog": "Volver al catálogo",
+    "summary": "Resumen del pedido",
+    "quantity_one": "{{count}} unidad",
+    "quantity_other": "{{count}} unidades",
+    "total": "Total",
+    "simulatedPayment": "Confirmación académica",
+    "simulatedDescription": "Este botón solo ejecuta la secuencia requerida: aviso, vaciado del carrito y regreso al catálogo.",
+    "pay": "Pagar {{total}}",
+    "successAlert": "Pago realizado con éxito"
   },
   "profile": {
     "title": "Perfil",
-    "placeholder": "Esta ruta ya está protegida. Los datos y pedidos se incorporan después."
+    "eyebrow": "Perfil lector",
+    "greeting": "Hola, {{name}}",
+    "details": "Mis datos",
+    "memberSince": "Miembro desde",
+    "favoriteGenre": "Género favorito",
+    "ordersTitle": "Pedidos recientes",
+    "latestFive": "Últimos cinco",
+    "bookCount_one": "{{count}} libro",
+    "bookCount_other": "{{count}} libros"
   },
   "notFound": {
     "title": "Página no encontrada",

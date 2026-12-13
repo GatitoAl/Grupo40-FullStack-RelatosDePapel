@@ -1,0 +1,65 @@
+import { describe, expect, it, vi } from 'vitest'
+import { render, screen } from '@testing-library/react'
+import userEvent from '@testing-library/user-event'
+import { MemoryRouter } from 'react-router-dom'
+import AppRouter from '@/app/router/AppRouter.jsx'
+import AuthProvider from '@/context/auth/AuthProvider.jsx'
+import CartProvider from '@/context/cart/CartProvider.jsx'
+import { mockUser } from '@/mocks/account.js'
+
+const cartItem = {
+  id: 'el-principito',
+  title: 'El principito',
+  author: 'Antoine de Saint-Exupéry',
+  price: 11.9,
+  coverTone: 'gold',
+  quantity: 1,
+}
+
+function renderFlow(path, { user = null, items = [] } = {}) {
+  return render(
+    <MemoryRouter
+      initialEntries={[path]}
+      future={{ v7_startTransition: true, v7_relativeSplatPath: true }}
+    >
+      <AuthProvider initialUser={user}>
+        <CartProvider initialItems={items}>
+          <AppRouter />
+        </CartProvider>
+      </AuthProvider>
+    </MemoryRouter>,
+  )
+}
+
+describe('acceso, checkout y perfil', () => {
+  it('inicia una sesión simulada y navega siempre al perfil', async () => {
+    const interaction = userEvent.setup()
+    renderFlow('/login')
+
+    await interaction.click(screen.getByRole('button', { name: /entrar a mi perfil/i }))
+
+    expect(screen.getByRole('heading', { name: /hola, lucía herrera/i })).toBeInTheDocument()
+  })
+
+  it('muestra únicamente los cinco pedidos más recientes', () => {
+    renderFlow('/profile', { user: mockUser })
+
+    expect(screen.getAllByTestId('order-card')).toHaveLength(5)
+    expect(screen.getByText('RDP-1058')).toBeInTheDocument()
+    expect(screen.queryByText('RDP-0995')).not.toBeInTheDocument()
+  })
+
+  it('alerta, vacía el carrito y vuelve al catálogo al pagar', async () => {
+    const interaction = userEvent.setup()
+    const alertSpy = vi.spyOn(window, 'alert').mockImplementation(() => {
+      expect(screen.getByText('El principito')).toBeInTheDocument()
+    })
+    renderFlow('/checkout', { user: mockUser, items: [cartItem] })
+
+    await interaction.click(screen.getByRole('button', { name: /pagar 11,90/i }))
+
+    expect(alertSpy).toHaveBeenCalledOnce()
+    expect(screen.getByRole('heading', { name: /catálogo de libros/i })).toBeInTheDocument()
+    expect(screen.getByText(/todavía no has añadido libros/i)).toBeInTheDocument()
+  })
+})

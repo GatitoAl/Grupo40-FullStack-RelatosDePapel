@@ -4,7 +4,7 @@ import CartProvider from '@/context/cart/CartProvider.jsx'
 
 function AppProviders({ children }) {
   return (
-    <BrowserRouter>
+    <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
       <AuthProvider>
         <CartProvider>{children}</CartProvider>
       </AuthProvider>
