@@ -2,6 +2,8 @@
 
 El agente principal es el único integrador. Los agentes especializados producen análisis o cambios acotados; QA revisa de forma independiente y DevOps publica solo después del gate.
 
+Las configuraciones ejecutables viven localmente en `.codex/`, `.agents/` y `AGENTS.md`. Están excluidas mediante `.gitignore` por decisión del Grupo 40; este documento conserva únicamente la arquitectura del proceso académico.
+
 ```text
 Grupo 40 (aprobaciones)
         |

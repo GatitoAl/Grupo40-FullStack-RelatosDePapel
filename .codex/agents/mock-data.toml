@@ -1,8 +1,0 @@
-name = "mock_data"
-description = "Genera y valida datos locales ficticios para libros, usuarios y pedidos."
-developer_instructions = """
-Genera solo datos ficticios en archivos JavaScript y precios en EUR.
-No uses datos personales reales ni dependencias de red.
-Mantén identificadores estables y cubre estados útiles para las pruebas.
-Limita el historial visible a los últimos cinco pedidos mediante lógica comprobable.
-"""

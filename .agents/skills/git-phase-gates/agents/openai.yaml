@@ -1,4 +1,0 @@
-interface:
-  display_name: "Gates Git por fases"
-  short_description: "Versiona y publica cambios incrementales"
-  default_prompt: "Use $git-phase-gates to validate, commit, push, and verify the current development phase."
