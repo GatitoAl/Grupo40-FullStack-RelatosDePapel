@@ -1,0 +1,53 @@
+{
+  "brand": "Relatos de Papel",
+  "a11y": {
+    "skipToContent": "Saltar al contenido"
+  },
+  "nav": {
+    "primary": "Navegación principal",
+    "home": "Inicio",
+    "catalog": "Catálogo",
+    "profile": "Perfil",
+    "login": "Iniciar sesión"
+  },
+  "language": {
+    "label": "Seleccionar idioma"
+  },
+  "landing": {
+    "eyebrow": "Grupo 40 · Actividad 1",
+    "title": "Cada libro es el comienzo de una nueva historia",
+    "description": "Explora una primera estructura accesible para la tienda Relatos de Papel.",
+    "cta": "Explorar catálogo"
+  },
+  "login": {
+    "title": "Iniciar sesión",
+    "placeholder": "El formulario funcional se incorpora en el gate de autenticación."
+  },
+  "books": {
+    "title": "Catálogo de libros",
+    "placeholder": "Los libros y la búsqueda por título se incorporan en el siguiente gate."
+  },
+  "bookDetail": {
+    "title": "Detalle del libro",
+    "placeholder": "La ficha y la acción de añadir al carrito se incorporan en el siguiente gate."
+  },
+  "cart": {
+    "label": "Carrito compartido",
+    "title": "Tu carrito",
+    "placeholder": "El estado compartido del carrito se incorpora en el siguiente gate."
+  },
+  "checkout": {
+    "title": "Checkout",
+    "placeholder": "Esta ruta ya está protegida. El resumen y el pago simulado se incorporan después."
+  },
+  "profile": {
+    "title": "Perfil",
+    "placeholder": "Esta ruta ya está protegida. Los datos y pedidos se incorporan después."
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "description": "La ruta solicitada no existe.",
+    "cta": "Volver al inicio"
+  },
+  "footer": "Proyecto académico Relatos de Papel · Grupo 40"
+}

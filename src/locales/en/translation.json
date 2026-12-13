@@ -1,0 +1,53 @@
+{
+  "brand": "Paper Tales",
+  "a11y": {
+    "skipToContent": "Skip to content"
+  },
+  "nav": {
+    "primary": "Primary navigation",
+    "home": "Home",
+    "catalog": "Catalog",
+    "profile": "Profile",
+    "login": "Log in"
+  },
+  "language": {
+    "label": "Select language"
+  },
+  "landing": {
+    "eyebrow": "Group 40 · Activity 1",
+    "title": "Every book is the beginning of a new story",
+    "description": "Explore the first accessible structure for the Paper Tales store.",
+    "cta": "Explore catalog"
+  },
+  "login": {
+    "title": "Log in",
+    "placeholder": "The functional form will be added in the authentication gate."
+  },
+  "books": {
+    "title": "Book catalog",
+    "placeholder": "Books and title-only search will be added in the next gate."
+  },
+  "bookDetail": {
+    "title": "Book details",
+    "placeholder": "The book view and add-to-cart action will be added in the next gate."
+  },
+  "cart": {
+    "label": "Shared cart",
+    "title": "Your cart",
+    "placeholder": "Shared cart state will be added in the next gate."
+  },
+  "checkout": {
+    "title": "Checkout",
+    "placeholder": "This route is already protected. Summary and simulated payment come later."
+  },
+  "profile": {
+    "title": "Profile",
+    "placeholder": "This route is already protected. Profile data and orders come later."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The requested route does not exist.",
+    "cta": "Back to home"
+  },
+  "footer": "Paper Tales academic project · Group 40"
+}

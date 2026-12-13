@@ -1,0 +1,43 @@
+import { describe, expect, it } from 'vitest'
+import { render, screen } from '@testing-library/react'
+import { MemoryRouter } from 'react-router-dom'
+import AppRouter from '@/app/router/AppRouter.jsx'
+import AuthProvider from '@/context/auth/AuthProvider.jsx'
+
+function renderRoute(path, initialUser = null) {
+  return render(
+    <MemoryRouter initialEntries={[path]}>
+      <AuthProvider initialUser={initialUser}>
+        <AppRouter />
+      </AuthProvider>
+    </MemoryRouter>,
+  )
+}
+
+describe('AppRouter', () => {
+  it('muestra la landing en la ruta raíz', () => {
+    renderRoute('/')
+
+    expect(
+      screen.getByRole('heading', {
+        name: /cada libro es el comienzo de una nueva historia/i,
+      }),
+    ).toBeInTheDocument()
+  })
+
+  it('redirige checkout anónimo a login', () => {
+    renderRoute('/checkout')
+
+    expect(
+      screen.getByRole('heading', { name: /iniciar sesión/i }),
+    ).toBeInTheDocument()
+  })
+
+  it('permite checkout cuando existe una sesión simulada', () => {
+    renderRoute('/checkout', { id: 'user-1', name: 'Lectora de prueba' })
+
+    expect(
+      screen.getByRole('heading', { name: /checkout/i }),
+    ).toBeInTheDocument()
+  })
+})
