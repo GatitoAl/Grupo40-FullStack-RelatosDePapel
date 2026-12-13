@@ -3,12 +3,15 @@ import { render, screen } from '@testing-library/react'
 import { MemoryRouter } from 'react-router-dom'
 import AppRouter from '@/app/router/AppRouter.jsx'
 import AuthProvider from '@/context/auth/AuthProvider.jsx'
+import CartProvider from '@/context/cart/CartProvider.jsx'
 
 function renderRoute(path, initialUser = null) {
   return render(
     <MemoryRouter initialEntries={[path]}>
       <AuthProvider initialUser={initialUser}>
-        <AppRouter />
+        <CartProvider initialItems={[]}>
+          <AppRouter />
+        </CartProvider>
       </AuthProvider>
     </MemoryRouter>,
   )

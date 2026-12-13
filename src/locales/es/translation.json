@@ -24,17 +24,38 @@
     "placeholder": "El formulario funcional se incorpora en el gate de autenticación."
   },
   "books": {
+    "eyebrow": "Librería independiente",
     "title": "Catálogo de libros",
-    "placeholder": "Los libros y la búsqueda por título se incorporan en el siguiente gate."
+    "description": "Encuentra tu próxima lectura. La búsqueda consulta exclusivamente el título de cada libro.",
+    "searchLabel": "Buscar por título",
+    "searchPlaceholder": "Ej. El principito",
+    "results_one": "{{count}} libro encontrado",
+    "results_other": "{{count}} libros encontrados",
+    "viewDetail": "Ver detalle",
+    "noResultsTitle": "No encontramos ese título",
+    "noResults": "Prueba otra palabra o limpia la búsqueda para volver al catálogo completo.",
+    "clearSearch": "Limpiar búsqueda"
   },
   "bookDetail": {
     "title": "Detalle del libro",
-    "placeholder": "La ficha y la acción de añadir al carrito se incorporan en el siguiente gate."
+    "notFound": "Este libro no existe",
+    "backToCatalog": "Volver al catálogo",
+    "year": "Año",
+    "pages": "Páginas",
+    "addToCart": "Añadir al carrito"
   },
   "cart": {
     "label": "Carrito compartido",
     "title": "Tu carrito",
-    "placeholder": "El estado compartido del carrito se incorpora en el siguiente gate."
+    "itemCount_one": "{{count}} artículo en el carrito",
+    "itemCount_other": "{{count}} artículos en el carrito",
+    "empty": "Todavía no has añadido libros.",
+    "quantityFor": "Cantidad de {{title}}",
+    "decrease": "Reducir cantidad de {{title}}",
+    "increase": "Aumentar cantidad de {{title}}",
+    "remove": "Eliminar",
+    "subtotal": "Subtotal",
+    "checkout": "Continuar al pago"
   },
   "checkout": {
     "title": "Checkout",

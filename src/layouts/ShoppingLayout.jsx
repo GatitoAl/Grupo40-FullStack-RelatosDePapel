@@ -1,18 +1,13 @@
 import { Outlet } from 'react-router-dom'
-import { useTranslation } from 'react-i18next'
+import CartPanel from '@/components/cart/CartPanel.jsx'
 
 function ShoppingLayout() {
-  const { t } = useTranslation()
-
   return (
     <div className="shopping-layout">
-      <div>
+      <div className="shopping-layout__content">
         <Outlet />
       </div>
-      <aside className="cart-placeholder" aria-label={t('cart.label')}>
-        <strong>{t('cart.title')}</strong>
-        <p>{t('cart.placeholder')}</p>
-      </aside>
+      <CartPanel />
     </div>
   )
 }

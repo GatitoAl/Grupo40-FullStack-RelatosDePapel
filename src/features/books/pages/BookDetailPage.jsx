@@ -1,12 +1,64 @@
+import { Link, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
+import BookCover from '@/components/books/BookCover.jsx'
+import useCart from '@/context/cart/useCart.js'
+import { getBookById } from '@/mocks/books.js'
+import { formatCurrency } from '@/utils/formatCurrency.js'
 
 function BookDetailPage() {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
+  const { id } = useParams()
+  const { addItem } = useCart()
+  const book = getBookById(id)
+
+  if (!book) {
+    return (
+      <section className="empty-state" aria-labelledby="book-not-found-title">
+        <h1 id="book-not-found-title">{t('bookDetail.notFound')}</h1>
+        <Link className="button" to="/books">
+          {t('bookDetail.backToCatalog')}
+        </Link>
+      </section>
+    )
+  }
 
   return (
-    <section className="page-card" aria-labelledby="book-detail-title">
-      <h1 id="book-detail-title">{t('bookDetail.title')}</h1>
-      <p>{t('bookDetail.placeholder')}</p>
+    <section className="book-detail" aria-labelledby="book-detail-title">
+      <Link className="back-link" to="/books">
+        ← {t('bookDetail.backToCatalog')}
+      </Link>
+      <div className="book-detail__grid">
+        <BookCover book={book} size="large" />
+        <div className="book-detail__content">
+          <p className="eyebrow">{book.author}</p>
+          <h1 id="book-detail-title">{book.title}</h1>
+          <p className="book-detail__price">
+            {formatCurrency(book.price, i18n.language)}
+          </p>
+          <p>{book.description[i18n.language === 'en' ? 'en' : 'es']}</p>
+          <dl className="book-facts">
+            <div>
+              <dt>{t('bookDetail.year')}</dt>
+              <dd>{book.year}</dd>
+            </div>
+            <div>
+              <dt>{t('bookDetail.pages')}</dt>
+              <dd>{book.pages}</dd>
+            </div>
+            <div>
+              <dt>ISBN</dt>
+              <dd>{book.isbn}</dd>
+            </div>
+          </dl>
+          <button
+            type="button"
+            className="button button--primary"
+            onClick={() => addItem(book)}
+          >
+            {t('bookDetail.addToCart')}
+          </button>
+        </div>
+      </div>
     </section>
   )
 }

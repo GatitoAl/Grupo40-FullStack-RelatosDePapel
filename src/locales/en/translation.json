@@ -24,17 +24,38 @@
     "placeholder": "The functional form will be added in the authentication gate."
   },
   "books": {
+    "eyebrow": "Independent bookshop",
     "title": "Book catalog",
-    "placeholder": "Books and title-only search will be added in the next gate."
+    "description": "Find your next read. Search checks book titles only.",
+    "searchLabel": "Search by title",
+    "searchPlaceholder": "E.g. The Little Prince",
+    "results_one": "{{count}} book found",
+    "results_other": "{{count}} books found",
+    "viewDetail": "View details",
+    "noResultsTitle": "We could not find that title",
+    "noResults": "Try another word or clear the search to return to the full catalog.",
+    "clearSearch": "Clear search"
   },
   "bookDetail": {
     "title": "Book details",
-    "placeholder": "The book view and add-to-cart action will be added in the next gate."
+    "notFound": "This book does not exist",
+    "backToCatalog": "Back to catalog",
+    "year": "Year",
+    "pages": "Pages",
+    "addToCart": "Add to cart"
   },
   "cart": {
     "label": "Shared cart",
     "title": "Your cart",
-    "placeholder": "Shared cart state will be added in the next gate."
+    "itemCount_one": "{{count}} item in cart",
+    "itemCount_other": "{{count}} items in cart",
+    "empty": "You have not added any books yet.",
+    "quantityFor": "Quantity for {{title}}",
+    "decrease": "Decrease quantity for {{title}}",
+    "increase": "Increase quantity for {{title}}",
+    "remove": "Remove",
+    "subtotal": "Subtotal",
+    "checkout": "Continue to checkout"
   },
   "checkout": {
     "title": "Checkout",
