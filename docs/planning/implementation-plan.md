@@ -8,7 +8,7 @@
 | 3 | Mocks, catálogo, búsqueda, detalle y carrito | Pruebas unitarias e integración | Completado |
 | 4 | Login, rutas protegidas, perfil y checkout | Flujos protegidos y secuencia de pago | Completado |
 | 5 | Cobertura académica, accesibilidad y responsive provisional | Auditoría completa de rúbrica | Completado |
-| 6 | Integración visual Stitch | Aprobación previa del Grupo 40 | En espera de aprobación |
+| 6 | Integración visual Stitch | Aprobación del Grupo 40, verificación responsive y funcional | Completado |
 | 7 | Preparación de entrega y Vercel | Autorización explícita antes de producción | No iniciado |
 
 Cada gate termina con un commit convencional y un push verificado. Un fallo detiene la publicación de ese gate, no se oculta ni se salta.

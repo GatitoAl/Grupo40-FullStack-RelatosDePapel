@@ -1,12 +1,12 @@
 function BookCover({ book, size = 'regular' }) {
   return (
-    <div
-      className={`book-cover book-cover--${book.coverTone} book-cover--${size}`}
-      aria-hidden="true"
-    >
-      <span>{book.title}</span>
-      <small>{book.author}</small>
-    </div>
+    <img
+      className={`book-cover book-cover--${size}`}
+      src={`/images/${book.id}.webp`}
+      alt=""
+      loading={size === 'large' ? 'eager' : 'lazy'}
+      decoding="async"
+    />
   )
 }
 

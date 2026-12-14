@@ -1,5 +1,5 @@
 {
-  "brand": "Paper Tales",
+  "brand": "Relatos de Papel",
   "a11y": {
     "skipToContent": "Skip to content"
   },
@@ -7,7 +7,7 @@
     "primary": "Primary navigation",
     "home": "Home",
     "catalog": "Catalog",
-    "profile": "Profile",
+    "profile": "My profile",
     "login": "Log in",
     "logout": "Log out"
   },
@@ -15,29 +15,27 @@
     "label": "Select language"
   },
   "landing": {
-    "eyebrow": "Group 40 · Activity 1",
     "title": "Every book is the beginning of a new story",
-    "description": "Explore the first accessible structure for the Paper Tales store.",
-    "cta": "Explore catalog"
+    "description": "Discover carefully chosen editions, contemporary fiction, and essential classics in an independent bookshop for readers who like to take their time.",
+    "cta": "Explore catalog",
+    "selection": "Bookseller’s selection"
   },
   "login": {
     "title": "Log in",
-    "eyebrow": "Your reading space",
-    "description": "Access the activity's simulated profile. No information is sent to a server.",
+    "demoAccess": "Demo access",
     "email": "Email address",
     "password": "Password",
     "submit": "Open my profile",
     "demoNote": "Demo details are already filled in to make testing easier."
   },
   "books": {
-    "eyebrow": "Independent bookshop",
     "title": "Book catalog",
-    "description": "Find your next read. Search checks book titles only.",
     "searchLabel": "Search by title",
-    "searchPlaceholder": "E.g. The Little Prince",
+    "searchPlaceholder": "Enter a book title…",
     "results_one": "{{count}} book found",
     "results_other": "{{count}} books found",
     "viewDetail": "View details",
+    "viewBookDetail": "View details for {{title}}",
     "noResultsTitle": "We could not find that title",
     "noResults": "Try another word or clear the search to return to the full catalog.",
     "clearSearch": "Clear search"
@@ -46,13 +44,18 @@
     "title": "Book details",
     "notFound": "This book does not exist",
     "backToCatalog": "Back to catalog",
-    "year": "Year",
+    "year": "Publication year",
     "pages": "Pages",
     "addToCart": "Add to cart"
   },
   "cart": {
     "label": "Shared cart",
     "title": "Your cart",
+    "trigger_one": "Cart, {{count}} item",
+    "trigger_other": "Cart, {{count}} items",
+    "close": "Close cart",
+    "shortCount_one": "{{count}} item",
+    "shortCount_other": "{{count}} items",
     "itemCount_one": "{{count}} item in cart",
     "itemCount_other": "{{count}} items in cart",
     "empty": "You have not added any books yet.",
@@ -60,41 +63,46 @@
     "decrease": "Decrease quantity for {{title}}",
     "increase": "Increase quantity for {{title}}",
     "remove": "Remove",
+    "removeBook": "Remove {{title}}",
     "subtotal": "Subtotal",
     "checkout": "Continue to checkout"
   },
   "checkout": {
     "title": "Checkout",
-    "eyebrow": "Simulated payment",
-    "description": "Review your selection before confirming. No bank details will be requested.",
     "emptyTitle": "Your cart is empty",
     "emptyDescription": "Add at least one book from its details page to continue.",
     "backToCatalog": "Back to catalog",
     "summary": "Order summary",
-    "quantity_one": "{{count}} copy",
-    "quantity_other": "{{count}} copies",
+    "itemCount_one": "{{count}} item",
+    "itemCount_other": "{{count}} items",
+    "printedCopy": "Print edition",
+    "quantityLabel": "Quantity: {{count}}",
+    "priceLabel": "Price: {{price}}",
     "total": "Total",
-    "simulatedPayment": "Academic confirmation",
-    "simulatedDescription": "This button only performs the required sequence: notice, clear cart and return to the catalog.",
+    "confirmation": "Confirmation",
+    "simulatedPaymentLabel": "Simulated payment",
+    "confirmationDescription": "No bank details are required. After confirming, you’ll see a notice and return to the catalog with an empty cart.",
     "pay": "Pay {{total}}",
     "successAlert": "Payment completed successfully"
   },
   "profile": {
     "title": "Profile",
-    "eyebrow": "Reader profile",
+    "personalAccount": "Personal account",
     "greeting": "Hello, {{name}}",
     "details": "My details",
+    "email": "Email",
     "memberSince": "Member since",
     "favoriteGenre": "Favorite genre",
     "ordersTitle": "Recent orders",
-    "latestFive": "Latest five",
-    "bookCount_one": "{{count}} book",
-    "bookCount_other": "{{count}} books"
+    "latestFiveOrders": "Latest 5 orders",
+    "orderColumn": "Order",
+    "dateColumn": "Date",
+    "amountColumn": "Amount"
   },
   "notFound": {
     "title": "Page not found",
     "description": "The requested route does not exist.",
     "cta": "Back to home"
   },
-  "footer": "Paper Tales academic project · Group 40"
+  "footer": "Group 40 · Activity 1"
 }

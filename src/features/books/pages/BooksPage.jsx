@@ -11,20 +11,19 @@ function BooksPage() {
 
   return (
     <section aria-labelledby="books-title">
-      <div className="section-heading">
-        <div>
-          <p className="eyebrow">{t('books.eyebrow')}</p>
-          <h1 id="books-title">{t('books.title')}</h1>
-          <p>{t('books.description')}</p>
-        </div>
+      <div className="catalog-heading">
+        <h1 id="books-title">{t('books.title')}</h1>
         <label className="search-field">
           <span>{t('books.searchLabel')}</span>
-          <input
-            type="search"
-            value={query}
-            onChange={(event) => setQuery(event.target.value)}
-            placeholder={t('books.searchPlaceholder')}
-          />
+          <div className="search-field__control">
+            <span aria-hidden="true" className="search-icon" />
+            <input
+              type="search"
+              value={query}
+              onChange={(event) => setQuery(event.target.value)}
+              placeholder={t('books.searchPlaceholder')}
+            />
+          </div>
         </label>
       </div>
 

@@ -49,6 +49,16 @@ describe('acceso, checkout y perfil', () => {
     expect(screen.queryByText('RDP-0995')).not.toBeInTheDocument()
   })
 
+  it('cierra la sesión desde el perfil y vuelve a Inicio', async () => {
+    const interaction = userEvent.setup()
+    renderFlow('/profile', { user: mockUser })
+
+    await interaction.click(screen.getByRole('button', { name: 'Cerrar sesión' }))
+
+    expect(screen.getByRole('heading', { name: /cada libro es el comienzo/i })).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: 'Iniciar sesión' })).toBeInTheDocument()
+  })
+
   it('alerta, vacía el carrito y vuelve al catálogo al pagar', async () => {
     const interaction = userEvent.setup()
     const alertSpy = vi.spyOn(window, 'alert').mockImplementation(() => {
@@ -60,6 +70,7 @@ describe('acceso, checkout y perfil', () => {
 
     expect(alertSpy).toHaveBeenCalledOnce()
     expect(screen.getByRole('heading', { name: /catálogo de libros/i })).toBeInTheDocument()
+    await interaction.click(screen.getByRole('button', { name: 'Carrito, 0 artículos' }))
     expect(screen.getByText(/todavía no has añadido libros/i)).toBeInTheDocument()
   })
 
@@ -71,7 +82,13 @@ describe('acceso, checkout y perfil', () => {
 
     expect(screen.getByRole('heading', { name: /book catalog/i })).toBeInTheDocument()
     expect(screen.getByRole('button', { name: /log out/i })).toBeInTheDocument()
+    expect(document.documentElement.lang).toBe('en')
+    await interaction.click(screen.getByRole('button', { name: 'Cart, 1 item' }))
     const cart = screen.getByLabelText('Shared cart')
     expect(within(cart).getByText('El principito')).toBeInTheDocument()
+
+    await interaction.click(within(cart).getByRole('link', { name: 'Continue to checkout' }))
+    expect(screen.getByRole('heading', { name: 'Simulated payment' })).toBeInTheDocument()
+    expect(screen.getByText('Quantity: 1')).toBeInTheDocument()
   })
 })

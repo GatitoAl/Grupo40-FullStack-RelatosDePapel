@@ -7,7 +7,7 @@
     "primary": "Navegación principal",
     "home": "Inicio",
     "catalog": "Catálogo",
-    "profile": "Perfil",
+    "profile": "Mi perfil",
     "login": "Iniciar sesión",
     "logout": "Cerrar sesión"
   },
@@ -15,29 +15,27 @@
     "label": "Seleccionar idioma"
   },
   "landing": {
-    "eyebrow": "Grupo 40 · Actividad 1",
     "title": "Cada libro es el comienzo de una nueva historia",
-    "description": "Explora una primera estructura accesible para la tienda Relatos de Papel.",
-    "cta": "Explorar catálogo"
+    "description": "Reunimos ediciones cuidadas, narrativa contemporánea y clásicos imprescindibles para lectores que disfrutan descubrir sin prisas.",
+    "cta": "Explorar catálogo",
+    "selection": "Selección de la librería"
   },
   "login": {
     "title": "Iniciar sesión",
-    "eyebrow": "Tu espacio de lectura",
-    "description": "Accede al perfil simulado de la actividad. No se envía información a ningún servidor.",
+    "demoAccess": "Acceso de demostración",
     "email": "Correo electrónico",
     "password": "Contraseña",
     "submit": "Entrar a mi perfil",
     "demoNote": "Los datos de demostración ya están completados para facilitar la prueba."
   },
   "books": {
-    "eyebrow": "Librería independiente",
     "title": "Catálogo de libros",
-    "description": "Encuentra tu próxima lectura. La búsqueda consulta exclusivamente el título de cada libro.",
     "searchLabel": "Buscar por título",
-    "searchPlaceholder": "Ej. El principito",
+    "searchPlaceholder": "Escribe el título de un libro…",
     "results_one": "{{count}} libro encontrado",
     "results_other": "{{count}} libros encontrados",
     "viewDetail": "Ver detalle",
+    "viewBookDetail": "Ver detalle de {{title}}",
     "noResultsTitle": "No encontramos ese título",
     "noResults": "Prueba otra palabra o limpia la búsqueda para volver al catálogo completo.",
     "clearSearch": "Limpiar búsqueda"
@@ -46,13 +44,18 @@
     "title": "Detalle del libro",
     "notFound": "Este libro no existe",
     "backToCatalog": "Volver al catálogo",
-    "year": "Año",
+    "year": "Año de publicación",
     "pages": "Páginas",
     "addToCart": "Añadir al carrito"
   },
   "cart": {
     "label": "Carrito compartido",
     "title": "Tu carrito",
+    "trigger_one": "Carrito, {{count}} artículo",
+    "trigger_other": "Carrito, {{count}} artículos",
+    "close": "Cerrar carrito",
+    "shortCount_one": "{{count}} artículo",
+    "shortCount_other": "{{count}} artículos",
     "itemCount_one": "{{count}} artículo en el carrito",
     "itemCount_other": "{{count}} artículos en el carrito",
     "empty": "Todavía no has añadido libros.",
@@ -60,41 +63,46 @@
     "decrease": "Reducir cantidad de {{title}}",
     "increase": "Aumentar cantidad de {{title}}",
     "remove": "Eliminar",
+    "removeBook": "Eliminar {{title}}",
     "subtotal": "Subtotal",
     "checkout": "Continuar al pago"
   },
   "checkout": {
     "title": "Finalizar compra",
-    "eyebrow": "Pago simulado",
-    "description": "Revisa tu selección antes de confirmar. No se solicitarán datos bancarios.",
     "emptyTitle": "Tu carrito está vacío",
     "emptyDescription": "Añade al menos un libro desde su página de detalle para continuar.",
     "backToCatalog": "Volver al catálogo",
     "summary": "Resumen del pedido",
-    "quantity_one": "{{count}} unidad",
-    "quantity_other": "{{count}} unidades",
+    "itemCount_one": "{{count}} artículo",
+    "itemCount_other": "{{count}} artículos",
+    "printedCopy": "Ejemplar impreso",
+    "quantityLabel": "Cantidad: {{count}}",
+    "priceLabel": "Precio: {{price}}",
     "total": "Total",
-    "simulatedPayment": "Confirmación académica",
-    "simulatedDescription": "Este botón solo ejecuta la secuencia requerida: aviso, vaciado del carrito y regreso al catálogo.",
+    "confirmation": "Confirmación",
+    "simulatedPaymentLabel": "Pago simulado",
+    "confirmationDescription": "No se solicitarán datos bancarios. Al confirmar, verás un aviso y volverás al catálogo con el carrito vacío.",
     "pay": "Pagar {{total}}",
     "successAlert": "Pago realizado con éxito"
   },
   "profile": {
     "title": "Perfil",
-    "eyebrow": "Perfil lector",
+    "personalAccount": "Cuenta personal",
     "greeting": "Hola, {{name}}",
     "details": "Mis datos",
+    "email": "Correo",
     "memberSince": "Miembro desde",
     "favoriteGenre": "Género favorito",
     "ordersTitle": "Pedidos recientes",
-    "latestFive": "Últimos cinco",
-    "bookCount_one": "{{count}} libro",
-    "bookCount_other": "{{count}} libros"
+    "latestFiveOrders": "Últimos 5 pedidos",
+    "orderColumn": "Pedido",
+    "dateColumn": "Fecha",
+    "amountColumn": "Importe"
   },
   "notFound": {
     "title": "Página no encontrada",
     "description": "La ruta solicitada no existe.",
     "cta": "Volver al inicio"
   },
-  "footer": "Proyecto académico Relatos de Papel · Grupo 40"
+  "footer": "Grupo 40 · Actividad 1"
 }

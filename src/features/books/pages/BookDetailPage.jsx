@@ -8,7 +8,7 @@ import { formatCurrency } from '@/utils/formatCurrency.js'
 function BookDetailPage() {
   const { t, i18n } = useTranslation()
   const { id } = useParams()
-  const { addItem } = useCart()
+  const { addItem, openCart } = useCart()
   const book = getBookById(id)
 
   if (!book) {
@@ -28,14 +28,16 @@ function BookDetailPage() {
         ← {t('bookDetail.backToCatalog')}
       </Link>
       <div className="book-detail__grid">
-        <BookCover book={book} size="large" />
+        <div className="book-detail__cover">
+          <BookCover book={book} size="large" />
+        </div>
         <div className="book-detail__content">
-          <p className="eyebrow">{book.author}</p>
+          <p className="book-detail__author">{book.author}</p>
           <h1 id="book-detail-title">{book.title}</h1>
           <p className="book-detail__price">
             {formatCurrency(book.price, i18n.language)}
           </p>
-          <p>{book.description[i18n.language === 'en' ? 'en' : 'es']}</p>
+          <p className="book-detail__description">{book.description[i18n.language === 'en' ? 'en' : 'es']}</p>
           <dl className="book-facts">
             <div>
               <dt>{t('bookDetail.year')}</dt>
@@ -53,7 +55,10 @@ function BookDetailPage() {
           <button
             type="button"
             className="button button--primary"
-            onClick={() => addItem(book)}
+            onClick={() => {
+              addItem(book)
+              openCart()
+            }}
           >
             {t('bookDetail.addToCart')}
           </button>

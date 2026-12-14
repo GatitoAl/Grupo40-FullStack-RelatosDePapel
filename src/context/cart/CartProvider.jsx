@@ -15,6 +15,7 @@ function getInitialItems(initialItems) {
 
 function CartProvider({ children, initialItems }) {
   const [items, setItems] = useState(() => getInitialItems(initialItems))
+  const [isOpen, setIsOpen] = useState(false)
 
   useEffect(() => {
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify(items))
@@ -50,6 +51,8 @@ function CartProvider({ children, initialItems }) {
   }, [])
 
   const clearCart = useCallback(() => setItems([]), [])
+  const openCart = useCallback(() => setIsOpen(true), [])
+  const closeCart = useCallback(() => setIsOpen(false), [])
 
   const value = useMemo(
     () => ({
@@ -58,13 +61,16 @@ function CartProvider({ children, initialItems }) {
       setQuantity,
       removeItem,
       clearCart,
+      isOpen,
+      openCart,
+      closeCart,
       itemCount: items.reduce((total, item) => total + item.quantity, 0),
       subtotal: items.reduce(
         (total, item) => total + item.price * item.quantity,
         0,
       ),
     }),
-    [addItem, clearCart, items, removeItem, setQuantity],
+    [addItem, clearCart, closeCart, isOpen, items, openCart, removeItem, setQuantity],
   )
 
   return <CartContext.Provider value={value}>{children}</CartContext.Provider>

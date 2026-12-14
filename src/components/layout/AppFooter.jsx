@@ -5,7 +5,10 @@ function AppFooter() {
 
   return (
     <footer className="site-footer">
-      <p>{t('footer')}</p>
+      <div className="footer-inner">
+        <strong>{t('brand')}</strong>
+        <p>{t('footer')}</p>
+      </div>
     </footer>
   )
 }

@@ -8,7 +8,7 @@ function LanguageSwitcher() {
   }
 
   return (
-    <div className="language-switcher" aria-label={t('language.label')}>
+    <div className="language-switcher" role="group" aria-label={t('language.label')}>
       <button
         type="button"
         className={i18n.resolvedLanguage === 'es' ? 'is-active' : ''}

@@ -1,0 +1,449 @@
+.account-login {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(2rem, 4vw, 4rem);
+  align-items: stretch;
+}
+
+.account-login__panel {
+  display: grid;
+  min-height: 34rem;
+  padding: clamp(1.5rem, 4vw, 3.5rem);
+  place-items: center;
+  background: var(--paper-muted, #f0e9dc);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+}
+
+.account-login__card {
+  display: grid;
+  width: min(100%, 29rem);
+  gap: 1.5rem;
+  padding: clamp(1.75rem, 4vw, 3rem);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+}
+
+.account-login__heading h1,
+.account-checkout > h1,
+.order-summary h2,
+.payment-confirmation h2,
+.profile-identity h1,
+.recent-orders h2 {
+  font-family: var(--heading-font, Georgia, serif);
+  color: var(--accent-strong);
+}
+
+.account-login__heading h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1;
+}
+
+.account-login__heading p {
+  margin: 0.75rem 0 0;
+  color: var(--text-muted);
+  font-size: 1.15rem;
+}
+
+.account-field {
+  display: grid;
+  gap: 0.65rem;
+  font-weight: 700;
+}
+
+.account-field input {
+  width: 100%;
+  min-height: 3.5rem;
+  padding: 0.85rem 1rem;
+  color: inherit;
+  background: var(--surface);
+  border: 1px solid var(--input-border);
+  border-radius: 0.55rem;
+  font: inherit;
+}
+
+.account-login__submit {
+  min-height: 3.5rem;
+  margin-top: 0.25rem;
+  font-weight: 700;
+}
+
+.account-login__visual {
+  min-height: 34rem;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+}
+
+.account-login__visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.account-checkout__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-height: 44px;
+  color: var(--terracotta);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.account-checkout__back span {
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+.account-checkout > h1 {
+  margin: 0.35rem 0 1.5rem;
+  font-size: clamp(3rem, 7vw, 5.25rem);
+  line-height: 0.95;
+}
+
+.account-checkout__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(18rem, 0.95fr);
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+  align-items: start;
+}
+
+.order-summary,
+.payment-confirmation,
+.profile-details-card,
+.recent-orders__table-wrap {
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+}
+
+.order-summary {
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  background: var(--surface);
+}
+
+.order-summary__heading,
+.recent-orders__heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.order-summary__heading {
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.order-summary__heading h2,
+.payment-confirmation h2,
+.recent-orders__heading h2 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.1;
+}
+
+.order-summary__list {
+  display: grid;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 1.75rem 0;
+  list-style: none;
+}
+
+.order-summary__item {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr);
+  gap: 1.25rem;
+}
+
+.order-summary__cover .book-cover {
+  width: 100%;
+  min-height: 9rem;
+  border-radius: 0.6rem;
+}
+
+.order-summary__content {
+  min-width: 0;
+}
+
+.order-summary__title-row,
+.order-summary__meta,
+.order-summary__total {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.order-summary__title-row h3 {
+  margin: 0;
+  font-family: var(--heading-font, Georgia, serif);
+  font-size: 1.35rem;
+}
+
+.order-summary__title-row p {
+  margin: 0.4rem 0 0;
+  color: var(--text-muted);
+}
+
+.order-summary__title-row > strong {
+  white-space: nowrap;
+  font-size: 1.15rem;
+}
+
+.order-summary__meta {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border);
+}
+
+.order-summary__total {
+  align-items: center;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+  font-family: var(--heading-font, Georgia, serif);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.order-summary__total strong {
+  color: var(--accent-strong);
+  font-size: 2rem;
+}
+
+.payment-confirmation {
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  background: var(--paper-muted, #f0e9dc);
+}
+
+.payment-confirmation__notice {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  gap: 1rem;
+  margin: 1.75rem 0;
+  padding: 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+}
+
+.payment-confirmation__notice svg {
+  width: 2rem;
+  fill: var(--terracotta);
+}
+
+.payment-confirmation__notice h3 {
+  margin: 0 0 0.55rem;
+}
+
+.payment-confirmation__notice p {
+  margin: 0;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.payment-confirmation__button {
+  min-height: 3.5rem;
+  font-weight: 700;
+}
+
+.account-empty-state {
+  max-width: 42rem;
+  margin-inline: auto;
+}
+
+.account-profile {
+  display: grid;
+  grid-template-columns: minmax(18rem, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: start;
+}
+
+.profile-identity {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 1.75rem;
+}
+
+.profile-identity__avatar {
+  display: grid;
+  width: 5rem;
+  height: 5rem;
+  flex: 0 0 auto;
+  place-items: center;
+  color: var(--surface);
+  background: var(--accent-strong);
+  border-radius: 0.65rem;
+  font-family: var(--heading-font, Georgia, serif);
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.profile-identity__eyebrow {
+  margin: 0 0 0.35rem;
+  color: var(--terracotta);
+  font-weight: 700;
+}
+
+.profile-identity h1 {
+  margin: 0;
+  font-size: clamp(2.25rem, 5vw, 4rem);
+  line-height: 1;
+}
+
+.profile-details-card {
+  padding: 1.5rem;
+  background: var(--surface);
+}
+
+.profile-details-card dl {
+  display: grid;
+  gap: 1.25rem;
+  margin: 0;
+}
+
+.profile-details-card dl > div + div {
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+}
+
+.profile-details-card dt {
+  margin-bottom: 0.45rem;
+  color: var(--text-muted);
+}
+
+.profile-details-card dd {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.recent-orders__heading {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.recent-orders__heading span {
+  color: var(--text-muted);
+}
+
+.recent-orders__table-wrap {
+  overflow-x: auto;
+  background: var(--surface);
+}
+
+.recent-orders table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.recent-orders th,
+.recent-orders td {
+  padding: 1.35rem 1.5rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.recent-orders thead th {
+  color: var(--text-muted);
+  background: var(--paper-muted, #f0e9dc);
+}
+
+.recent-orders tbody tr:last-child th,
+.recent-orders tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.recent-orders tbody th {
+  color: var(--accent-strong);
+}
+
+.recent-orders th:last-child,
+.recent-orders td:last-child {
+  text-align: right;
+}
+
+.recent-orders tbody td:last-child {
+  font-weight: 700;
+}
+
+@media (max-width: 880px) {
+  .account-login,
+  .account-checkout__grid,
+  .account-profile {
+    grid-template-columns: 1fr;
+  }
+
+  .account-login__visual {
+    min-height: 22rem;
+  }
+
+  .account-login__panel {
+    min-height: auto;
+  }
+
+  .account-profile__identity {
+    max-width: 38rem;
+  }
+}
+
+@media (max-width: 560px) {
+  .account-login__panel,
+  .account-login__card,
+  .order-summary,
+  .payment-confirmation {
+    padding: 1.25rem;
+  }
+
+  .account-login__visual {
+    min-height: 17rem;
+  }
+
+  .account-login__heading h1,
+  .account-checkout > h1 {
+    font-size: 2.5rem;
+  }
+
+  .order-summary__heading,
+  .recent-orders__heading,
+  .order-summary__title-row,
+  .order-summary__meta {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .order-summary__item {
+    grid-template-columns: 5.5rem minmax(0, 1fr);
+  }
+
+  .order-summary__cover .book-cover {
+    min-height: 7.5rem;
+    padding: 0.65rem;
+  }
+
+  .profile-identity {
+    align-items: flex-start;
+  }
+
+  .profile-identity__avatar {
+    width: 4rem;
+    height: 4rem;
+  }
+
+  .recent-orders__heading span {
+    white-space: nowrap;
+  }
+
+  .recent-orders th,
+  .recent-orders td {
+    padding: .85rem .6rem;
+    font-size: .85rem;
+  }
+}
