@@ -6,6 +6,7 @@ import AuthProvider from '@/context/auth/AuthProvider.jsx'
 import CartProvider from '@/context/cart/CartProvider.jsx'
 import InventoryProvider from '@/context/inventory/InventoryProvider.jsx'
 import initialInventory from '@/context/inventory/initialInventory.js'
+import OrdersProvider from '@/context/orders/OrdersProvider.jsx'
 
 function renderRoute(path, initialUser = null) {
   return render(
@@ -14,11 +15,13 @@ function renderRoute(path, initialUser = null) {
       future={{ v7_startTransition: true, v7_relativeSplatPath: true }}
     >
       <AuthProvider initialUser={initialUser}>
-        <InventoryProvider initialStock={initialInventory}>
-          <CartProvider initialItems={[]}>
-            <AppRouter />
-          </CartProvider>
-        </InventoryProvider>
+        <OrdersProvider>
+          <InventoryProvider initialStock={initialInventory}>
+            <CartProvider initialItems={[]}>
+              <AppRouter />
+            </CartProvider>
+          </InventoryProvider>
+        </OrdersProvider>
       </AuthProvider>
     </MemoryRouter>,
   )

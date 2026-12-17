@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next'
 import BookCover from '@/components/books/BookCover.jsx'
 import useCart from '@/context/cart/useCart.js'
 import useInventory from '@/context/inventory/useInventory.js'
+import useOrders from '@/context/orders/useOrders.js'
 import { formatCurrency } from '@/utils/formatCurrency.js'
 import '@/styles/account.css'
 
@@ -12,6 +13,7 @@ function CheckoutPage() {
   const navigate = useNavigate()
   const { items, itemCount, subtotal, clearCart } = useCart()
   const { purchase } = useInventory()
+  const { createOrder } = useOrders()
   const [stockError, setStockError] = useState(false)
 
   const handlePayment = () => {
@@ -22,6 +24,7 @@ function CheckoutPage() {
     }
 
     setStockError(false)
+    createOrder(items)
     window.alert(t('checkout.successAlert'))
     clearCart()
     navigate('/books', { replace: true })

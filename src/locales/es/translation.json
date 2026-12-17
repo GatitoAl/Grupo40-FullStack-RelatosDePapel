@@ -128,11 +128,26 @@
     "email": "Correo",
     "memberSince": "Miembro desde",
     "favoriteGenre": "Género favorito",
-    "ordersTitle": "Pedidos recientes",
-    "latestFiveOrders": "Últimos 5 pedidos",
-    "orderColumn": "Pedido",
+    "ordersTitle": "Historial de pedidos",
+    "orderCount_one": "{{count}} pedido",
+    "orderCount_other": "{{count}} pedidos",
+    "emptyOrdersTitle": "Aún no tienes pedidos",
+    "emptyOrders": "Cuando completes una compra, aparecerá aquí con todos sus libros y detalles.",
+    "browseBooks": "Explorar catálogo",
+    "itemsColumn": "Artículos",
+    "itemCount_one": "{{count}} libro",
+    "itemCount_other": "{{count}} libros",
     "dateColumn": "Fecha",
-    "amountColumn": "Importe"
+    "amountColumn": "Importe",
+    "viewDetails": "Ver detalles",
+    "viewOrder": "Ver detalle del pedido {{id}}",
+    "orderDetails": "Detalle del pedido",
+    "orderItems": "Libros del pedido",
+    "backToOrders": "Volver a mis pedidos",
+    "orderNotFound": "No encontramos este pedido",
+    "status": {
+      "paid": "Pagado"
+    }
   },
   "notFound": {
     "title": "Página no encontrada",

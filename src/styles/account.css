@@ -378,6 +378,109 @@
   font-weight: 700;
 }
 
+.profile-orders-list {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.profile-order-card {
+  padding: 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+}
+
+.profile-order-card__heading,
+.order-detail__heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.profile-order-card__heading {
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.profile-order-card__heading h3,
+.order-detail__heading h1 {
+  margin: 0;
+  color: var(--accent-strong);
+  font-family: var(--heading-font, Georgia, serif);
+}
+
+.profile-order-card__status {
+  padding: 0.35rem 0.7rem;
+  color: var(--accent-strong);
+  background: var(--accent-soft);
+  border-radius: 99px;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.profile-order-card dl,
+.order-detail__meta {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.profile-order-card dt,
+.order-detail__meta span {
+  margin-bottom: 0.35rem;
+  color: var(--text-muted);
+  font-size: 0.88rem;
+}
+
+.profile-order-card dd {
+  margin: 0;
+  font-weight: 650;
+}
+
+.profile-order-card__link {
+  min-height: 40px;
+}
+
+.profile-orders-empty {
+  text-align: left;
+}
+
+.order-detail {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.order-detail__heading {
+  margin-bottom: 0.5rem;
+}
+
+.order-detail__meta {
+  margin: 0;
+  padding: 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+}
+
+.order-detail__meta > div {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.order-detail .order-summary {
+  width: 100%;
+}
+
+.order-not-found {
+  max-width: 42rem;
+  margin-inline: auto;
+}
+
 @media (max-width: 880px) {
   .account-login,
   .account-checkout__grid,
@@ -417,6 +520,8 @@
 
   .order-summary__heading,
   .recent-orders__heading,
+  .profile-order-card__heading,
+  .order-detail__heading,
   .order-summary__title-row,
   .order-summary__meta {
     align-items: flex-start;
@@ -441,13 +546,14 @@
     height: 4rem;
   }
 
-  .recent-orders__heading span {
-    white-space: nowrap;
-  }
-
   .recent-orders th,
   .recent-orders td {
     padding: .85rem .6rem;
     font-size: .85rem;
+  }
+
+  .profile-order-card dl,
+  .order-detail__meta {
+    grid-template-columns: 1fr;
   }
 }

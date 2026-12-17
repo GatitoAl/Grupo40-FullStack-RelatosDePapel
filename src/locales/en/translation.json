@@ -128,11 +128,26 @@
     "email": "Email",
     "memberSince": "Member since",
     "favoriteGenre": "Favorite genre",
-    "ordersTitle": "Recent orders",
-    "latestFiveOrders": "Latest 5 orders",
-    "orderColumn": "Order",
+    "ordersTitle": "Order history",
+    "orderCount_one": "{{count}} order",
+    "orderCount_other": "{{count}} orders",
+    "emptyOrdersTitle": "You have no orders yet",
+    "emptyOrders": "After you complete a purchase, it will appear here with all its books and details.",
+    "browseBooks": "Explore catalog",
+    "itemsColumn": "Items",
+    "itemCount_one": "{{count}} book",
+    "itemCount_other": "{{count}} books",
     "dateColumn": "Date",
-    "amountColumn": "Amount"
+    "amountColumn": "Amount",
+    "viewDetails": "View details",
+    "viewOrder": "View details for order {{id}}",
+    "orderDetails": "Order details",
+    "orderItems": "Books in this order",
+    "backToOrders": "Back to my orders",
+    "orderNotFound": "We could not find this order",
+    "status": {
+      "paid": "Paid"
+    }
   },
   "notFound": {
     "title": "Page not found",
