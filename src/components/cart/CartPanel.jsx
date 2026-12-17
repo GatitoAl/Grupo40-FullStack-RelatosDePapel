@@ -2,6 +2,7 @@ import { useEffect, useRef, useSyncExternalStore } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import BookCover from '@/components/books/BookCover.jsx'
+import BookDetailLink from '@/components/books/BookDetailLink.jsx'
 import useCart from '@/context/cart/useCart.js'
 import { formatCurrency } from '@/utils/formatCurrency.js'
 
@@ -77,9 +78,17 @@ function CartPanel() {
           <ul className="cart-list">
             {items.map((item) => (
               <li key={item.id} className="cart-item">
-                <BookCover book={item} size="thumb" />
+                <BookDetailLink
+                  book={item}
+                  className="cart-item__cover-link"
+                  aria-label={t('books.viewBookDetail', { title: item.title })}
+                >
+                  <BookCover book={item} size="thumb" />
+                </BookDetailLink>
                 <div className="cart-item__details">
-                  <strong>{item.title}</strong>
+                  <BookDetailLink book={item} className="cart-item__book-link">
+                    {item.title}
+                  </BookDetailLink>
                   <span>{formatCurrency(item.price, i18n.language)}</span>
                   <span>{t('cart.stockRemaining', { count: getStock(item.id) })}</span>
                   <div className="quantity-control" role="group" aria-label={t('cart.quantityFor', { title: item.title })}>

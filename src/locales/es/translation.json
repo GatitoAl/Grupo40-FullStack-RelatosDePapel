@@ -129,6 +129,12 @@
     "memberSince": "Miembro desde",
     "favoriteGenre": "Género favorito",
     "ordersTitle": "Historial de pedidos",
+    "searchLabel": "Buscar en mis pedidos",
+    "searchPlaceholder": "Número de pedido, libro o autor…",
+    "categoryLabel": "Filtrar por estado",
+    "allCategories": "Todos los estados",
+    "noMatchingOrders": "No hay pedidos que coincidan con los filtros",
+    "clearOrderFilters": "Limpiar filtros",
     "orderCount_one": "{{count}} pedido",
     "orderCount_other": "{{count}} pedidos",
     "emptyOrdersTitle": "Aún no tienes pedidos",
@@ -144,9 +150,18 @@
     "orderDetails": "Detalle del pedido",
     "orderItems": "Libros del pedido",
     "backToOrders": "Volver a mis pedidos",
+    "backToOrderDetails": "Volver al detalle del pedido",
     "orderNotFound": "No encontramos este pedido",
     "status": {
       "paid": "Pagado"
+    },
+    "paginationLabels": {
+      "pagination": "Paginación de pedidos",
+      "firstPage": "Primera página",
+      "previousPage": "Anterior",
+      "goToPage": "Página {{page}}",
+      "nextPage": "Siguiente",
+      "lastPage": "Última página"
     }
   },
   "notFound": {

@@ -116,6 +116,8 @@ describe('acceso, checkout y perfil', () => {
       price: 11.9,
     })
     await interaction.click(screen.getByRole('link', { name: 'Mi perfil' }))
+    await interaction.type(screen.getByRole('searchbox', { name: 'Buscar en mis pedidos' }), 'El principito')
+    await interaction.selectOptions(screen.getByRole('combobox', { name: 'Filtrar por estado' }), 'paid')
 
     expect(screen.getByText('1 pedido')).toBeInTheDocument()
     await interaction.click(screen.getByRole('link', { name: /ver detalle del pedido RDP-/i }))
@@ -126,6 +128,12 @@ describe('acceso, checkout y perfil', () => {
     expect(screen.getByText('Cantidad: 1')).toBeInTheDocument()
     expect(screen.getByText('Cantidad: 2')).toBeInTheDocument()
     expect(screen.getAllByText(/11,90/)).toHaveLength(2)
+    await interaction.click(screen.getByRole('link', { name: 'El principito' }))
+    expect(await screen.findByRole('heading', { name: 'El principito' })).toBeInTheDocument()
+    await interaction.click(screen.getByRole('link', { name: /volver al detalle del pedido/i }))
+    expect(await screen.findByRole('heading', { name: /RDP-/i })).toBeInTheDocument()
+    await interaction.click(screen.getByRole('link', { name: /volver a mis pedidos/i }))
+    expect(screen.getByRole('searchbox', { name: 'Buscar en mis pedidos' })).toHaveValue('El principito')
   })
 
   it('no confirma una compra si el stock ya no alcanza', async () => {

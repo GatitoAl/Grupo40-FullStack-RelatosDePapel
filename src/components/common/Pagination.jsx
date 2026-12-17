@@ -1,6 +1,12 @@
 import { useTranslation } from 'react-i18next'
 
-function BookPagination({ page, totalPages, disabled = false, onPageChange }) {
+function Pagination({
+  page,
+  totalPages,
+  disabled = false,
+  onPageChange,
+  translationNamespace = 'books',
+}) {
   const { t } = useTranslation()
   const maxVisiblePages = 5
   const start = Math.max(
@@ -16,24 +22,24 @@ function BookPagination({ page, totalPages, disabled = false, onPageChange }) {
   if (totalPages <= 1) return null
 
   return (
-    <nav className="catalog-pagination" aria-label={t('books.pagination')}>
+    <nav className="catalog-pagination" aria-label={t(`${translationNamespace}.pagination`)}>
       <button
         type="button"
         className="button"
-        aria-label={t('books.firstPage')}
+        aria-label={t(`${translationNamespace}.firstPage`)}
         disabled={disabled || page === 1}
         onClick={() => onPageChange(1)}
       >
-        {t('books.firstPage')}
+        {t(`${translationNamespace}.firstPage`)}
       </button>
       <button
         type="button"
         className="button"
-        aria-label={t('books.previousPage')}
+        aria-label={t(`${translationNamespace}.previousPage`)}
         disabled={disabled || page === 1}
         onClick={() => onPageChange(page - 1)}
       >
-        {t('books.previousPage')}
+        {t(`${translationNamespace}.previousPage`)}
       </button>
       {start > 1 && <span aria-hidden="true">…</span>}
       {pages.map((pageNumber) => (
@@ -41,7 +47,7 @@ function BookPagination({ page, totalPages, disabled = false, onPageChange }) {
           key={pageNumber}
           type="button"
           className="button"
-          aria-label={t('books.goToPage', { page: pageNumber })}
+          aria-label={t(`${translationNamespace}.goToPage`, { page: pageNumber })}
           aria-current={pageNumber === page ? 'page' : undefined}
           disabled={disabled}
           onClick={() => onPageChange(pageNumber)}
@@ -53,23 +59,23 @@ function BookPagination({ page, totalPages, disabled = false, onPageChange }) {
       <button
         type="button"
         className="button"
-        aria-label={t('books.nextPage')}
+        aria-label={t(`${translationNamespace}.nextPage`)}
         disabled={disabled || page === totalPages}
         onClick={() => onPageChange(page + 1)}
       >
-        {t('books.nextPage')}
+        {t(`${translationNamespace}.nextPage`)}
       </button>
       <button
         type="button"
         className="button"
-        aria-label={t('books.lastPage')}
+        aria-label={t(`${translationNamespace}.lastPage`)}
         disabled={disabled || page === totalPages}
         onClick={() => onPageChange(totalPages)}
       >
-        {t('books.lastPage')}
+        {t(`${translationNamespace}.lastPage`)}
       </button>
     </nav>
   )
 }
 
-export default BookPagination
+export default Pagination

@@ -129,6 +129,12 @@
     "memberSince": "Member since",
     "favoriteGenre": "Favorite genre",
     "ordersTitle": "Order history",
+    "searchLabel": "Search my orders",
+    "searchPlaceholder": "Order number, book, or author…",
+    "categoryLabel": "Filter by status",
+    "allCategories": "All statuses",
+    "noMatchingOrders": "No orders match these filters",
+    "clearOrderFilters": "Clear filters",
     "orderCount_one": "{{count}} order",
     "orderCount_other": "{{count}} orders",
     "emptyOrdersTitle": "You have no orders yet",
@@ -144,9 +150,18 @@
     "orderDetails": "Order details",
     "orderItems": "Books in this order",
     "backToOrders": "Back to my orders",
+    "backToOrderDetails": "Back to order details",
     "orderNotFound": "We could not find this order",
     "status": {
       "paid": "Paid"
+    },
+    "paginationLabels": {
+      "pagination": "Order pagination",
+      "firstPage": "First page",
+      "previousPage": "Previous",
+      "goToPage": "Page {{page}}",
+      "nextPage": "Next",
+      "lastPage": "Last page"
     }
   },
   "notFound": {

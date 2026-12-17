@@ -9,7 +9,7 @@ import InventoryProvider from '@/context/inventory/InventoryProvider.jsx'
 import initialInventory from '@/context/inventory/initialInventory.js'
 import books from '@/mocks/books.js'
 
-function renderWithCart(initialEntry = '/books', initialStock = initialInventory) {
+function renderWithCart(initialEntry = '/books', initialStock = initialInventory, initialItems = []) {
   return render(
     <MemoryRouter
       initialEntries={[initialEntry]}
@@ -17,7 +17,7 @@ function renderWithCart(initialEntry = '/books', initialStock = initialInventory
     >
       <AuthProvider initialUser={null}>
         <InventoryProvider initialStock={initialStock}>
-          <CartProvider initialItems={[]}><AppRouter /></CartProvider>
+          <CartProvider initialItems={initialItems}><AppRouter /></CartProvider>
         </InventoryProvider>
       </AuthProvider>
     </MemoryRouter>,
@@ -59,6 +59,34 @@ describe('flujo de catálogo y carrito', () => {
 
     expect(await screen.findByText('500 libros encontrados · Mostrando 481–500 de 500')).toBeInTheDocument()
     expect(screen.getByRole('button', { name: 'Página 25' })).toHaveAttribute('aria-current', 'page')
+  })
+
+  it('conserva búsqueda y página al volver del detalle de un libro', async () => {
+    const user = userEvent.setup()
+    const pageBook = books[180]
+    renderWithCart('/books?page=10')
+
+    expect(await screen.findByRole('heading', { name: pageBook.title })).toBeInTheDocument()
+    await user.click(screen.getByRole('link', { name: `Ver detalle de ${pageBook.title}` }))
+    await user.click(screen.getByRole('link', { name: /volver al catálogo/i }))
+
+    expect(await screen.findByRole('heading', { name: pageBook.title })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Página 10' })).toHaveAttribute('aria-current', 'page')
+  })
+
+  it('permite abrir y volver de un libro directamente desde el carrito', async () => {
+    const user = userEvent.setup()
+    const pageBook = books[180]
+    renderWithCart('/books?page=10', initialInventory, [{ ...pageBook, quantity: 1 }])
+
+    await screen.findByRole('heading', { name: pageBook.title })
+    await user.click(screen.getByRole('button', { name: 'Carrito, 1 artículo' }))
+    const cart = screen.getByLabelText('Carrito compartido')
+    await user.click(within(cart).getByRole('link', { name: `Ver detalle de ${pageBook.title}` }))
+    expect(await screen.findByRole('heading', { name: pageBook.title })).toBeInTheDocument()
+    await user.click(screen.getByRole('link', { name: /volver al catálogo/i }))
+
+    expect(await screen.findByRole('button', { name: 'Página 10' })).toHaveAttribute('aria-current', 'page')
   })
 
   it('navega por páginas, respeta sus límites y reinicia al buscar', async () => {

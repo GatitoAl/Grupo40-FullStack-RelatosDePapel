@@ -1,6 +1,7 @@
-import { Link, useParams } from 'react-router-dom'
+import { Link, useLocation, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import BookCover from '@/components/books/BookCover.jsx'
+import BookDetailLink from '@/components/books/BookDetailLink.jsx'
 import useOrders from '@/context/orders/useOrders.js'
 import { formatCurrency } from '@/utils/formatCurrency.js'
 import '@/styles/account.css'
@@ -8,6 +9,7 @@ import '@/styles/account.css'
 function OrderDetailPage() {
   const { t, i18n } = useTranslation()
   const { orderId } = useParams()
+  const location = useLocation()
   const { getOrderById } = useOrders()
   const order = getOrderById(orderId)
   const locale = i18n.language === 'en' ? 'en-GB' : 'es-ES'
@@ -25,7 +27,11 @@ function OrderDetailPage() {
 
   return (
     <section className="order-detail" aria-labelledby="order-detail-title">
-      <Link className="account-checkout__back" to="/profile">
+      <Link
+        className="account-checkout__back"
+        to={location.state?.returnTo ?? '/profile'}
+        state={location.state?.returnState}
+      >
         <span aria-hidden="true">←</span>
         {t('profile.backToOrders')}
       </Link>
@@ -60,12 +66,22 @@ function OrderDetailPage() {
           {order.items.map((item) => (
             <li className="order-summary__item" key={item.id}>
               <div className="order-summary__cover">
-                <BookCover book={item} size="checkout" />
+                <BookDetailLink
+                  book={item}
+                  className="order-summary__book-link"
+                  aria-label={t('books.viewBookDetail', { title: item.title })}
+                >
+                  <BookCover book={item} size="checkout" />
+                </BookDetailLink>
               </div>
               <div className="order-summary__content">
                 <div className="order-summary__title-row">
                   <div>
-                    <h3>{item.title}</h3>
+                    <h3>
+                      <BookDetailLink book={item} className="order-summary__title-link">
+                        {item.title}
+                      </BookDetailLink>
+                    </h3>
                     <p>{item.author}</p>
                   </div>
                   <strong>{formatCurrency(item.price * item.quantity, i18n.language)}</strong>

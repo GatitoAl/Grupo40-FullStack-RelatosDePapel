@@ -2,8 +2,8 @@ import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useSearchParams } from 'react-router-dom'
 import BookCard from '@/components/books/BookCard.jsx'
-import BookFilters from '@/features/books/components/BookFilters.jsx'
-import BookPagination from '@/features/books/components/BookPagination.jsx'
+import Pagination from '@/components/common/Pagination.jsx'
+import SearchFilters from '@/components/common/SearchFilters.jsx'
 import { bookCategories, fetchBooks } from '@/mocks/books.js'
 
 const PAGE_SIZE = 20
@@ -25,8 +25,6 @@ function parsePage(pageParam) {
 
 function BooksPage() {
   const { t } = useTranslation()
-  const [query, setQuery] = useState('')
-  const [category, setCategory] = useState('all')
   const [completedRequest, setCompletedRequest] = useState({
     key: null,
     result: emptyResult,
@@ -34,6 +32,8 @@ function BooksPage() {
   })
   const [retryCount, setRetryCount] = useState(0)
   const [searchParams, setSearchParams] = useSearchParams()
+  const query = searchParams.get('q') ?? ''
+  const category = searchParams.get('category') ?? 'all'
   const pageParam = searchParams.get('page')
   const requestedPage = parsePage(pageParam)
   const requestKey = JSON.stringify([pageParam, requestedPage, query, category, retryCount])
@@ -89,37 +89,34 @@ function BooksPage() {
     })
   }
 
-  function resetPage() {
-    if (pageParam === null) return
-
+  function updateFilter(key, value) {
     setSearchParams((params) => {
+      if (value) params.set(key, value)
+      else params.delete(key)
       params.delete('page')
       return params
     }, { replace: true })
   }
 
   function clearFilters() {
-    setQuery('')
-    setCategory('all')
-    resetPage()
+    setSearchParams((params) => {
+      params.delete('q')
+      params.delete('category')
+      params.delete('page')
+      return params
+    }, { replace: true })
   }
 
   return (
     <section aria-labelledby="books-title" aria-busy={isLoading}>
       <div className="catalog-heading">
         <h1 id="books-title">{t('books.title')}</h1>
-        <BookFilters
+        <SearchFilters
           query={query}
           category={category}
           categories={bookCategories}
-          onQueryChange={(nextQuery) => {
-            setQuery(nextQuery)
-            resetPage()
-          }}
-          onCategoryChange={(nextCategory) => {
-            setCategory(nextCategory)
-            resetPage()
-          }}
+          onQueryChange={(nextQuery) => updateFilter('q', nextQuery)}
+          onCategoryChange={(nextCategory) => updateFilter('category', nextCategory === 'all' ? '' : nextCategory)}
         />
       </div>
 
@@ -151,7 +148,7 @@ function BooksPage() {
               <BookCard key={book.id} book={book} />
             ))}
           </div>
-          <BookPagination
+          <Pagination
             page={result.page}
             totalPages={result.totalPages}
             disabled={isLoading}

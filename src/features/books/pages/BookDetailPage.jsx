@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Link, useParams } from 'react-router-dom'
+import { Link, useLocation, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import BookCover from '@/components/books/BookCover.jsx'
 import useCart from '@/context/cart/useCart.js'
@@ -10,6 +10,7 @@ import { formatCurrency } from '@/utils/formatCurrency.js'
 function BookDetailPage() {
   const { t, i18n } = useTranslation()
   const { id } = useParams()
+  const location = useLocation()
   const { addItem, openCart } = useCart()
   const { getStock } = useInventory()
   const [addError, setAddError] = useState(false)
@@ -27,11 +28,14 @@ function BookDetailPage() {
   }
 
   const stock = getStock(book.id)
+  const returnTo = location.state?.returnTo ?? '/books'
 
   return (
     <section className="book-detail" aria-labelledby="book-detail-title">
-      <Link className="back-link" to="/books">
-        ← {t('bookDetail.backToCatalog')}
+      <Link className="back-link" to={returnTo} state={location.state?.returnState}>
+        ← {returnTo.startsWith('/profile/orders/')
+          ? t('profile.backToOrderDetails')
+          : t('bookDetail.backToCatalog')}
       </Link>
       <div className="book-detail__grid">
         <div className="book-detail__cover">

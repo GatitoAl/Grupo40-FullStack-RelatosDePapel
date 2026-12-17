@@ -446,6 +446,31 @@
   min-height: 40px;
 }
 
+.recent-orders > .catalog-filters {
+  margin-bottom: 1rem;
+}
+
+.profile-order-card,
+.profile-order-card__link,
+.order-summary__book-link img,
+.order-summary__title-link {
+  transition: transform .18s ease, box-shadow .18s ease, color .18s ease;
+}
+
+.profile-order-card:hover {
+  border-color: var(--accent);
+  box-shadow: 0 8px 20px rgb(23 51 44 / 7%);
+}
+
+.profile-order-card__link:hover {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+
+.order-summary__book-link:hover img {
+  box-shadow: 0 6px 16px rgb(23 51 44 / 16%);
+}
+
 .profile-orders-empty {
   text-align: left;
 }
@@ -555,5 +580,14 @@
   .profile-order-card dl,
   .order-detail__meta {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .profile-order-card,
+  .profile-order-card__link,
+  .order-summary__book-link img,
+  .order-summary__title-link {
+    transition-duration: .01ms;
   }
 }
