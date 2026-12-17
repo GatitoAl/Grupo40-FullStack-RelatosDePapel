@@ -1,0 +1,7606 @@
+{
+  "metadata": {
+    "source": "https://openlibrary.org/search.json",
+    "retrievedAt": "2026-12-17",
+    "note": "492 published works are sourced from Open Library. Prices are demo values, categories use Open Library subjects, and coverId reuses the eight local cover images."
+  },
+  "books": [
+    {
+      "id": "cien-anos-de-soledad",
+      "title": "Cien años de soledad",
+      "author": "Gabriel García Márquez",
+      "price": 19.9,
+      "year": 1967,
+      "pages": 496,
+      "isbn": "978-84-376-0494-7",
+      "coverTone": "ochre",
+      "description": {
+        "es": "La historia de la familia Buendía y del pueblo de Macondo, contada entre lo cotidiano y lo extraordinario.",
+        "en": "The story of the Buendía family and the town of Macondo, told between the everyday and the extraordinary."
+      },
+      "coverId": "cien-anos-de-soledad",
+      "sourceId": "seed-record",
+      "categories": [
+        "literaryFiction",
+        "classics"
+      ]
+    },
+    {
+      "id": "la-sombra-del-viento",
+      "title": "La sombra del viento",
+      "author": "Carlos Ruiz Zafón",
+      "price": 18.5,
+      "year": 2001,
+      "pages": 576,
+      "isbn": "978-84-08-16343-5",
+      "coverTone": "blue",
+      "description": {
+        "es": "Un joven lector descubre un libro olvidado y queda atrapado en un misterio literario en la Barcelona de posguerra.",
+        "en": "A young reader discovers a forgotten book and becomes caught in a literary mystery in postwar Barcelona."
+      },
+      "coverId": "la-sombra-del-viento",
+      "sourceId": "seed-record",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "el-nombre-de-la-rosa",
+      "title": "El nombre de la rosa",
+      "author": "Umberto Eco",
+      "price": 17.95,
+      "year": 1980,
+      "pages": 624,
+      "isbn": "978-84-663-4645-0",
+      "coverTone": "green",
+      "description": {
+        "es": "Una investigación en una abadía medieval donde los libros, las ideas y el poder esconden una cadena de crímenes.",
+        "en": "An investigation in a medieval abbey where books, ideas and power conceal a chain of crimes."
+      },
+      "coverId": "el-nombre-de-la-rosa",
+      "sourceId": "seed-record",
+      "categories": [
+        "mystery",
+        "classics"
+      ]
+    },
+    {
+      "id": "orgullo-y-prejuicio",
+      "title": "Orgullo y prejuicio",
+      "author": "Jane Austen",
+      "price": 13.5,
+      "year": 1813,
+      "pages": 448,
+      "isbn": "978-84-376-0678-1",
+      "coverTone": "rose",
+      "description": {
+        "es": "Elizabeth Bennet y el señor Darcy se enfrentan a sus primeras impresiones en una historia de ingenio, afecto y sociedad.",
+        "en": "Elizabeth Bennet and Mr Darcy confront their first impressions in a story of wit, affection and society."
+      },
+      "coverId": "orgullo-y-prejuicio",
+      "sourceId": "seed-record",
+      "categories": [
+        "romance",
+        "classics"
+      ]
+    },
+    {
+      "id": "1984",
+      "title": "1984",
+      "author": "George Orwell",
+      "price": 14.25,
+      "year": 1949,
+      "pages": 352,
+      "isbn": "978-84-206-8785-9",
+      "coverTone": "red",
+      "description": {
+        "es": "Winston Smith intenta conservar su libertad interior bajo la vigilancia constante de un régimen totalitario.",
+        "en": "Winston Smith tries to preserve his inner freedom under the constant surveillance of a totalitarian regime."
+      },
+      "coverId": "1984",
+      "sourceId": "seed-record",
+      "categories": [
+        "scienceFiction",
+        "classics"
+      ]
+    },
+    {
+      "id": "el-principito",
+      "title": "El principito",
+      "author": "Antoine de Saint-Exupéry",
+      "price": 11.9,
+      "year": 1943,
+      "pages": 112,
+      "isbn": "978-84-261-4291-3",
+      "coverTone": "gold",
+      "description": {
+        "es": "Un aviador conoce a un pequeño viajero que observa la amistad, el amor y la responsabilidad con una mirada esencial.",
+        "en": "An aviator meets a young traveller who sees friendship, love and responsibility with an essential gaze."
+      },
+      "coverId": "el-principito",
+      "sourceId": "seed-record",
+      "categories": [
+        "fantasy",
+        "children",
+        "classics"
+      ]
+    },
+    {
+      "id": "don-quijote",
+      "title": "Don Quijote de la Mancha",
+      "author": "Miguel de Cervantes",
+      "price": 22,
+      "year": 1605,
+      "pages": 1344,
+      "isbn": "978-84-376-0494-8",
+      "coverTone": "sand",
+      "description": {
+        "es": "Las aventuras de un lector que decide convertirse en caballero andante junto a su fiel compañero Sancho Panza.",
+        "en": "The adventures of a reader who decides to become a knight-errant alongside his faithful companion Sancho Panza."
+      },
+      "coverId": "don-quijote",
+      "sourceId": "seed-record",
+      "categories": [
+        "adventure",
+        "classics"
+      ]
+    },
+    {
+      "id": "rayuela",
+      "title": "Rayuela",
+      "author": "Julio Cortázar",
+      "price": 16.75,
+      "year": 1963,
+      "pages": 736,
+      "isbn": "978-84-204-2831-6",
+      "coverTone": "violet",
+      "description": {
+        "es": "Una novela abierta que invita a recorrer de distintas formas la vida de Horacio Oliveira entre París y Buenos Aires.",
+        "en": "An open novel that invites different paths through Horacio Oliveira’s life between Paris and Buenos Aires."
+      },
+      "coverId": "rayuela",
+      "sourceId": "seed-record",
+      "categories": [
+        "literaryFiction"
+      ]
+    },
+    {
+      "id": "ol-ol8400950w",
+      "title": "The Blade Itself",
+      "author": "Joe Abercrombie",
+      "price": 19.95,
+      "year": 2001,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL8400950W",
+      "pages": 531,
+      "isbn": "159102594X",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol5738154w",
+      "title": "The Hero of Ages",
+      "author": "Brandon Sanderson",
+      "price": 21.32,
+      "year": 2008,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL5738154W",
+      "pages": 759,
+      "isbn": "0792776445",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol8369445w",
+      "title": "The Lies of Locke Lamora",
+      "author": "Scott Lynch",
+      "price": 22.69,
+      "year": 2001,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL8369445W",
+      "pages": 544,
+      "isbn": "5170402791",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol17546674w",
+      "title": "The Assassin’s Blade",
+      "author": "Sarah J. Maas",
+      "price": 24.06,
+      "year": 2014,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL17546674W",
+      "pages": 462,
+      "isbn": "1639731083",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol2010436w",
+      "title": "Wizard's First Rule",
+      "author": "Terry Goodkind",
+      "price": 25.43,
+      "year": 1994,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL2010436W",
+      "pages": 595,
+      "isbn": "1857984722",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol2577486w",
+      "title": "Krew elfów",
+      "author": "Andrzej Sapkowski",
+      "price": 26.8,
+      "year": 1994,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL2577486W",
+      "pages": 379,
+      "isbn": "9781473231078",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol19351054w",
+      "title": "The Poppy War",
+      "author": "R. F. Kuang",
+      "price": 28.17,
+      "year": 2018,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL19351054W",
+      "pages": 522,
+      "isbn": "9788804729747",
+      "categories": [
+        "fantasy",
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol7924103w",
+      "title": "The Eye of the World",
+      "author": "Robert Jordan",
+      "price": 29.54,
+      "year": 1990,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL7924103W",
+      "pages": 782,
+      "isbn": "9781250832375",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol486967w",
+      "title": "The Princess Bride",
+      "author": "William Goldman",
+      "price": 9.91,
+      "year": 1973,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL486967W",
+      "pages": 399,
+      "isbn": "0151730857",
+      "categories": [
+        "children",
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol16597059w",
+      "title": "The Alloy of Law",
+      "author": "Brandon Sanderson",
+      "price": 11.28,
+      "year": 2001,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL16597059W",
+      "pages": 352,
+      "isbn": "9788498728767",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol7924208w",
+      "title": "Lord of Chaos",
+      "author": "Robert Jordan",
+      "price": 12.65,
+      "year": 1994,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL7924208W",
+      "pages": 921,
+      "isbn": "9780356503875",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol453697w",
+      "title": "Small Gods",
+      "author": "Terry Pratchett, Ray Friesen",
+      "price": 14.02,
+      "year": 1992,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL453697W",
+      "pages": 351,
+      "isbn": "9780857522962",
+      "categories": [
+        "fantasy",
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol27495w",
+      "title": "The Silmarillion",
+      "author": "J.R.R. Tolkien, Christopher Tolkien",
+      "price": 15.39,
+      "year": 1977,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL27495W",
+      "pages": 423,
+      "isbn": "9780345272553",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol15450w",
+      "title": "Phantastes",
+      "author": "George MacDonald",
+      "price": 16.76,
+      "year": 1850,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL15450W",
+      "pages": 196,
+      "isbn": "1540821994",
+      "categories": [
+        "classics",
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol5738147w",
+      "title": "Elantris",
+      "author": "Brandon Sanderson",
+      "price": 18.13,
+      "year": 2005,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL5738147W",
+      "pages": 638,
+      "isbn": "9788490705834",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol15358691w",
+      "title": "The Way of Kings",
+      "author": "Brandon Sanderson",
+      "price": 19.5,
+      "year": 2010,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL15358691W",
+      "pages": 1008,
+      "isbn": "9786589132684",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol516683w",
+      "title": "Sojourn",
+      "author": "R. A. Salvatore",
+      "price": 20.87,
+      "year": 1991,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL516683W",
+      "pages": 320,
+      "isbn": "9780140143997",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol14871979w",
+      "title": "The Shadow of the Torturer",
+      "author": "Gene Wolfe",
+      "price": 22.24,
+      "year": 1980,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL14871979W",
+      "pages": 303,
+      "isbn": "9731022201",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol5734756w",
+      "title": "Gardens of the Moon",
+      "author": "Steven Erikson",
+      "price": 23.61,
+      "year": 1999,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL5734756W",
+      "pages": 635,
+      "isbn": "9780593065068",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol1922990w",
+      "title": "Pawn of Prophecy",
+      "author": "David Eddings",
+      "price": 24.98,
+      "year": 1982,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL1922990W",
+      "pages": 272,
+      "isbn": "9783404201891",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol7924199w",
+      "title": "The Shadow Rising",
+      "author": "Robert Jordan",
+      "price": 26.35,
+      "year": 1992,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL7924199W",
+      "pages": 984,
+      "isbn": "9731039678",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol2577472w",
+      "title": "Miecz przeznaczenia",
+      "author": "Andrzej Sapkowski",
+      "price": 27.72,
+      "year": 1992,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL2577472W",
+      "pages": 400,
+      "isbn": "1399611410",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol1923013w",
+      "title": "Enchanters' End Game (The Belgariad)",
+      "author": "David Eddings, David Eddings",
+      "price": 29.09,
+      "year": 1984,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL1923013W",
+      "pages": 384,
+      "isbn": "0345418867",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol15015332w",
+      "title": "The Way of Shadows",
+      "author": "Brent Weeks",
+      "price": 9.46,
+      "year": 2008,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL15015332W",
+      "pages": 645,
+      "isbn": "9780356520360",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol2707209w",
+      "title": "Ship of Magic",
+      "author": "Robin Hobb",
+      "price": 10.83,
+      "year": 1998,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL2707209W",
+      "pages": 699,
+      "isbn": "9780007383467",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol34774028w",
+      "title": "Powerless",
+      "author": "Lauren Roberts",
+      "price": 12.2,
+      "year": 2023,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL34774028W",
+      "pages": 564,
+      "isbn": "9782073082374",
+      "categories": [
+        "fantasy",
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol19960448w",
+      "title": "The Emperor's Soul",
+      "author": "Brandon Sanderson",
+      "price": 13.57,
+      "year": 2012,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL19960448W",
+      "pages": 180,
+      "isbn": "6068673014",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol7924172w",
+      "title": "The Fires of Heaven",
+      "author": "Robert Jordan",
+      "price": 14.94,
+      "year": 1993,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL7924172W",
+      "pages": 894,
+      "isbn": "9781857232813",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol8400949w",
+      "title": "Best served cold",
+      "author": "Joe Abercrombie",
+      "price": 16.31,
+      "year": 2009,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL8400949W",
+      "pages": 632,
+      "isbn": "0575082453",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol261586w",
+      "title": "Exile",
+      "author": "R. A. Salvatore",
+      "price": 17.68,
+      "year": 1990,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL261586W",
+      "pages": 320,
+      "isbn": "0593873076",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol20650912w",
+      "title": "House of Earth and Blood",
+      "author": "Sarah J. Maas",
+      "price": 19.05,
+      "year": 2019,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL20650912W",
+      "pages": 805,
+      "isbn": "9781635574050",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol2577482w",
+      "title": "Ostatnie Życzenie",
+      "author": "Andrzej Sapkowski",
+      "price": 20.42,
+      "year": 1993,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL2577482W",
+      "pages": 339,
+      "isbn": "9780575082441",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol7924135w",
+      "title": "The Great Hunt (The Wheel of Time Book 2)",
+      "author": "Robert Jordan",
+      "price": 21.79,
+      "year": 1990,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL7924135W",
+      "pages": 664,
+      "isbn": "9781879371538",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol81600w",
+      "title": "The Dark Tower",
+      "author": "Stephen King",
+      "price": 23.16,
+      "year": 1990,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL81600W",
+      "pages": 790,
+      "isbn": "9785551376378",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol80857w",
+      "title": "On a pale horse",
+      "author": "Piers Anthony",
+      "price": 24.53,
+      "year": 1983,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL80857W",
+      "pages": 337,
+      "isbn": "9789998066069",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol41943074w",
+      "title": "Onyx Storm",
+      "author": "Rebecca Yarros",
+      "price": 25.9,
+      "year": 2025,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL41943074W",
+      "pages": 544,
+      "isbn": "9781705085110",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol24706481w",
+      "title": "Once Upon a Broken Heart",
+      "author": "Stephanie Garber",
+      "price": 27.27,
+      "year": 2021,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL24706481W",
+      "pages": 416,
+      "isbn": "9789049206925",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol2707183w",
+      "title": "Assassin's Apprentice",
+      "author": "Robin Hobb",
+      "price": 28.64,
+      "year": 1995,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL2707183W",
+      "pages": 400,
+      "isbn": "8556510841",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol81594w",
+      "title": "Wolves of the Calla",
+      "author": "Stephen King",
+      "price": 9.01,
+      "year": 1997,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL81594W",
+      "pages": 714,
+      "isbn": "7020062369",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol15056584w",
+      "title": "The ones who walk away from Omelas",
+      "author": "Ursula K. Le Guin",
+      "price": 10.38,
+      "year": 1973,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL15056584W",
+      "pages": 42,
+      "isbn": "9789507511288",
+      "categories": [
+        "fantasy",
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol27310398w",
+      "title": "Haunting Adeline",
+      "author": "H. D. Carlton",
+      "price": 11.75,
+      "year": 2021,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL27310398W",
+      "pages": 624,
+      "isbn": "9783987182242",
+      "categories": [
+        "fantasy",
+        "romance",
+        "thriller"
+      ]
+    },
+    {
+      "id": "ol-ol26348345w",
+      "title": "Stellarlune",
+      "author": "Shannon Messenger",
+      "price": 13.12,
+      "year": 2022,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL26348345W",
+      "pages": 732,
+      "isbn": "9781534438545",
+      "categories": [
+        "adventure",
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol27466w",
+      "title": "Unfinished Tales of Númenor and Middle-earth",
+      "author": "J.R.R. Tolkien, Christopher Tolkien, ʻImanuʼel Loṭem",
+      "price": 14.49,
+      "year": 1980,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL27466W",
+      "pages": 512,
+      "isbn": "9780061927751",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol34028551w",
+      "title": "Iron Flame",
+      "author": "Rebecca Yarros",
+      "price": 15.86,
+      "year": 2023,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL34028551W",
+      "pages": 640,
+      "isbn": "9780349437057",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol17770504w",
+      "title": "Arcanum Unbounded",
+      "author": "Brandon Sanderson",
+      "price": 17.23,
+      "year": 2016,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL17770504W",
+      "pages": 672,
+      "isbn": "9788374806817",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol516728w",
+      "title": "The Crystal Shard",
+      "author": "R. A. Salvatore",
+      "price": 18.6,
+      "year": 1988,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL516728W",
+      "pages": 340,
+      "isbn": "5949550013",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol80870w",
+      "title": "A Spell for Chameleon",
+      "author": "Piers Anthony",
+      "price": 19.97,
+      "year": 1977,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL80870W",
+      "pages": 344,
+      "isbn": "0345335996",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol17627845w",
+      "title": "The Girl Who Drank the Moon",
+      "author": "Kelly Regan Barnhill",
+      "price": 21.34,
+      "year": 2016,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL17627845W",
+      "pages": 394,
+      "isbn": "161620978X",
+      "categories": [
+        "children",
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol27090610w",
+      "title": "The Ballad of Never After",
+      "author": "Stephanie Garber",
+      "price": 22.71,
+      "year": 2022,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL27090610W",
+      "pages": 416,
+      "isbn": "9781536483987",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol453658w",
+      "title": "Mort",
+      "author": "Terry Pratchett",
+      "price": 24.08,
+      "year": 1987,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL453658W",
+      "pages": 297,
+      "isbn": "8484506363",
+      "categories": [
+        "fantasy"
+      ]
+    },
+    {
+      "id": "ol-ol34224558w",
+      "title": "Never Lie",
+      "author": "Freida McFadden",
+      "price": 25.45,
+      "year": 2022,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL34224558W",
+      "pages": 328,
+      "isbn": "2290415626",
+      "categories": [
+        "mystery",
+        "thriller"
+      ]
+    },
+    {
+      "id": "ol-ol19736215w",
+      "title": "Then She Was Gone",
+      "author": "Lisa Jewell",
+      "price": 26.82,
+      "year": 2017,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL19736215W",
+      "pages": 384,
+      "isbn": "9781784756253",
+      "categories": [
+        "mystery",
+        "thriller"
+      ]
+    },
+    {
+      "id": "ol-ol472549w",
+      "title": "The Man in the Brown Suit",
+      "author": "Agatha Christie",
+      "price": 28.19,
+      "year": 1924,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL472549W",
+      "pages": 225,
+      "isbn": "9781662291784",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol472165w",
+      "title": "Peril at End House",
+      "author": "Agatha Christie",
+      "price": 29.56,
+      "year": 1932,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL472165W",
+      "pages": 223,
+      "isbn": "9789504908074",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol472542w",
+      "title": "The Secret of Chimneys",
+      "author": "Agatha Christie",
+      "price": 9.93,
+      "year": 1925,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL472542W",
+      "pages": 257,
+      "isbn": "1667204467",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol265415w",
+      "title": "At Bertram's Hotel",
+      "author": "Agatha Christie",
+      "price": 11.3,
+      "year": 1965,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL265415W",
+      "pages": 248,
+      "isbn": "0671543857",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471500w",
+      "title": "4:50 from Paddington",
+      "author": "Agatha Christie",
+      "price": 12.67,
+      "year": 1957,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL471500W",
+      "pages": 253,
+      "isbn": "0671776843",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol28953746w",
+      "title": "Brain Damage",
+      "author": "Freida McFadden",
+      "price": 14.04,
+      "year": 2016,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL28953746W",
+      "pages": 392,
+      "isbn": "9781532902949",
+      "categories": [
+        "mystery",
+        "thriller"
+      ]
+    },
+    {
+      "id": "ol-ol31191485w",
+      "title": "The Inmate",
+      "author": "Freida McFadden",
+      "price": 15.41,
+      "year": 2022,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL31191485W",
+      "pages": 340,
+      "isbn": "1464221383",
+      "categories": [
+        "mystery",
+        "thriller"
+      ]
+    },
+    {
+      "id": "ol-ol471990w",
+      "title": "The Mirror Crack'd from Side to Side",
+      "author": "Agatha Christie",
+      "price": 16.78,
+      "year": 1960,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL471990W",
+      "pages": 240,
+      "isbn": "0671776169",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471947w",
+      "title": "The Big Four",
+      "author": "Agatha Christie",
+      "price": 18.15,
+      "year": 1927,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL471947W",
+      "pages": 223,
+      "isbn": "1957990155",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol28954802w",
+      "title": "The Locked Door",
+      "author": "Freida McFadden",
+      "price": 19.52,
+      "year": 2021,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL28954802W",
+      "pages": 312,
+      "isbn": "1464221359",
+      "categories": [
+        "horror",
+        "mystery",
+        "thriller"
+      ]
+    },
+    {
+      "id": "ol-ol471832w",
+      "title": "Hallowe'en Party",
+      "author": "Agatha Christie",
+      "price": 20.89,
+      "year": 1969,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL471832W",
+      "pages": 244,
+      "isbn": "0671542036",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol20878311w",
+      "title": "The Thursday Murder Club",
+      "author": "Richard Osman",
+      "price": 22.26,
+      "year": 2020,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL20878311W",
+      "pages": 449,
+      "isbn": "0241988276",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471871w",
+      "title": "They Do It with Mirrors",
+      "author": "Agatha Christie",
+      "price": 23.63,
+      "year": 1952,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL471871W",
+      "pages": 207,
+      "isbn": "9780396060673",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471943w",
+      "title": "After the Funeral",
+      "author": "Agatha Christie",
+      "price": 25.0,
+      "year": 1953,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL471943W",
+      "pages": 237,
+      "isbn": "9780006134893",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471932w",
+      "title": "The Murder of Roger Ackroyd",
+      "author": "Agatha Christie",
+      "price": 26.37,
+      "year": 1926,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL471932W",
+      "pages": 256,
+      "isbn": "0062073567",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol39160w",
+      "title": "The Hidden Staircase",
+      "author": "Leslie McFarlane",
+      "price": 27.74,
+      "year": 1930,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL39160W",
+      "pages": 182,
+      "isbn": "0807207578",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471940w",
+      "title": "Poirot investigates",
+      "author": "Agatha Christie",
+      "price": 29.11,
+      "year": 1924,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL471940W",
+      "pages": 192,
+      "isbn": "9798582894391",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol15400582w",
+      "title": "The Big Sleep",
+      "author": "Raymond Chandler",
+      "price": 9.48,
+      "year": 1939,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL15400582W",
+      "pages": 229,
+      "isbn": "8119007093",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471765w",
+      "title": "Murder in Three Acts",
+      "author": "Agatha Christie",
+      "price": 10.85,
+      "year": 1934,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL471765W",
+      "pages": 233,
+      "isbn": "9780061149122",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol34330474w",
+      "title": "Suicide Med",
+      "author": "Freida McFadden",
+      "price": 12.22,
+      "year": 2014,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL34330474W",
+      "pages": 522,
+      "isbn": "1500420530",
+      "categories": [
+        "mystery",
+        "thriller"
+      ]
+    },
+    {
+      "id": "ol-ol472250w",
+      "title": "Sleeping Murder",
+      "author": "Agatha Christie",
+      "price": 13.59,
+      "year": 1940,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL472250W",
+      "pages": 236,
+      "isbn": "9780060746476",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471666w",
+      "title": "Five Little Pigs",
+      "author": "Agatha Christie",
+      "price": 14.96,
+      "year": 1942,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL471666W",
+      "pages": 234,
+      "isbn": "8419107573",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol472594w",
+      "title": "Nemesis",
+      "author": "Agatha Christie",
+      "price": 16.33,
+      "year": 1970,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL472594W",
+      "pages": 231,
+      "isbn": "0060752041",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol262438w",
+      "title": "The Sign of Four",
+      "author": "Arthur Conan Doyle",
+      "price": 17.7,
+      "year": 1889,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL262438W",
+      "pages": 156,
+      "isbn": "9789578319424",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471891w",
+      "title": "Crooked House",
+      "author": "Agatha Christie",
+      "price": 19.07,
+      "year": 1949,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL471891W",
+      "pages": 219,
+      "isbn": "0671471619",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol472044w",
+      "title": "Mrs. McGinty's Dead",
+      "author": "Agatha Christie",
+      "price": 20.44,
+      "year": 1951,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL472044W",
+      "pages": 234,
+      "isbn": "9780060825881",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471895w",
+      "title": "The Murder at the Vicarage",
+      "author": "Agatha Christie",
+      "price": 21.81,
+      "year": 1930,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL471895W",
+      "pages": 256,
+      "isbn": "9780451199782",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol476846w",
+      "title": "The Red House Mystery",
+      "author": "A. A. Milne",
+      "price": 23.18,
+      "year": 1922,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL476846W",
+      "pages": 211,
+      "isbn": "1406947008",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol262452w",
+      "title": "His Last Bow [8 stories]",
+      "author": "Arthur Conan Doyle",
+      "price": 24.55,
+      "year": 1917,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL262452W",
+      "pages": 236,
+      "isbn": "9798524352224",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471664w",
+      "title": "The Sittaford Mystery",
+      "author": "Agatha Christie",
+      "price": 25.92,
+      "year": 1931,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL471664W",
+      "pages": 224,
+      "isbn": "9780563524083",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471565w",
+      "title": "And Then There Were None",
+      "author": "Agatha Christie",
+      "price": 27.29,
+      "year": 1939,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL471565W",
+      "pages": 222,
+      "isbn": "9783455650716",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol48035w",
+      "title": "One for the Money",
+      "author": "Janet Evanovich",
+      "price": 28.66,
+      "year": 1994,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL48035W",
+      "pages": 320,
+      "isbn": "9780140259834",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol472073w",
+      "title": "Murder on the Links",
+      "author": "Agatha Christie",
+      "price": 9.03,
+      "year": 1923,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL472073W",
+      "pages": 224,
+      "isbn": "9781609425067",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol2234917w",
+      "title": "Whose Body?",
+      "author": "Dorothy L. Sayers",
+      "price": 10.4,
+      "year": 1923,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL2234917W",
+      "pages": 208,
+      "isbn": "9798529452103",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol472508w",
+      "title": "Endless Night",
+      "author": "Agatha Christie",
+      "price": 11.77,
+      "year": 1905,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL472508W",
+      "pages": 239,
+      "isbn": "9788128614514",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471784w",
+      "title": "The Seven Dials Mystery",
+      "author": "Agatha Christie",
+      "price": 13.14,
+      "year": 1920,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL471784W",
+      "pages": 248,
+      "isbn": "9780062006745",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol25337698w",
+      "title": "Hidden Pictures",
+      "author": "Jason Rekulak",
+      "price": 14.51,
+      "year": 2022,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL25337698W",
+      "pages": 408,
+      "isbn": "1250819350",
+      "categories": [
+        "mystery",
+        "thriller"
+      ]
+    },
+    {
+      "id": "ol-ol16239762w",
+      "title": "Gone Girl",
+      "author": "Gillian Flynn",
+      "price": 15.88,
+      "year": 2011,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL16239762W",
+      "pages": 475,
+      "isbn": "0307588378",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol262463w",
+      "title": "Memoirs of Sherlock Holmes [11 stories]",
+      "author": "Arthur Conan Doyle",
+      "price": 17.25,
+      "year": 1893,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL262463W",
+      "pages": 259,
+      "isbn": "9798695810578",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol262421w",
+      "title": "The Adventures of Sherlock Holmes [12 stories]",
+      "author": "Arthur Conan Doyle",
+      "price": 18.62,
+      "year": 1892,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL262421W",
+      "pages": 308,
+      "isbn": "8420636924",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471738w",
+      "title": "Destination Unknown",
+      "author": "Agatha Christie",
+      "price": 19.99,
+      "year": 1954,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL471738W",
+      "pages": 212,
+      "isbn": "975210732X",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol1000821w",
+      "title": "Die Softly",
+      "author": "Christopher Pike",
+      "price": 21.36,
+      "year": 1991,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL1000821W",
+      "pages": 248,
+      "isbn": "9780833566980",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol472388w",
+      "title": "Why Didn't they Ask Evans?",
+      "author": "Agatha Christie",
+      "price": 22.73,
+      "year": 1934,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL472388W",
+      "pages": 254,
+      "isbn": "9780007354603",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol262496w",
+      "title": "A Study in Scarlet",
+      "author": "Arthur Conan Doyle",
+      "price": 24.1,
+      "year": 1887,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL262496W",
+      "pages": 162,
+      "isbn": "9798523298547",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol167179w",
+      "title": "The Big Bad Wolf",
+      "author": "James Patterson",
+      "price": 25.47,
+      "year": 2001,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL167179W",
+      "pages": 393,
+      "isbn": "9780736698641",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471670w",
+      "title": "The Clocks",
+      "author": "Agatha Christie",
+      "price": 26.84,
+      "year": 1963,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL471670W",
+      "pages": 257,
+      "isbn": "2253038210",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol472049w",
+      "title": "Evil Under the Sun",
+      "author": "Agatha Christie",
+      "price": 28.21,
+      "year": 1941,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL472049W",
+      "pages": 224,
+      "isbn": "9782013226684",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471667w",
+      "title": "Appointment with Death",
+      "author": "Agatha Christie",
+      "price": 29.58,
+      "year": 1938,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL471667W",
+      "pages": 224,
+      "isbn": "9780061176678",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol472526w",
+      "title": "The Hollow",
+      "author": "Agatha Christie",
+      "price": 9.95,
+      "year": 1946,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL472526W",
+      "pages": 252,
+      "isbn": "0440159229",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol37889158w",
+      "title": "The Boyfriend",
+      "author": "Freida McFadden",
+      "price": 11.32,
+      "year": 2024,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL37889158W",
+      "pages": 370,
+      "isbn": "1464231680",
+      "categories": [
+        "mystery",
+        "thriller"
+      ]
+    },
+    {
+      "id": "ol-ol39275w",
+      "title": "The Secret of the Old Clock",
+      "author": "Leslie McFarlane",
+      "price": 12.69,
+      "year": 1930,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL39275W",
+      "pages": 192,
+      "isbn": "0448432897",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol167175w",
+      "title": "Roses Are Red",
+      "author": "James Patterson",
+      "price": 14.06,
+      "year": 1752,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL167175W",
+      "pages": 409,
+      "isbn": "0759590192",
+      "categories": [
+        "mystery",
+        "thriller"
+      ]
+    },
+    {
+      "id": "ol-ol472470w",
+      "title": "Curtain",
+      "author": "Agatha Christie",
+      "price": 15.43,
+      "year": 1975,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL472470W",
+      "pages": 232,
+      "isbn": "9788427285804",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471841w",
+      "title": "Hercule Poirot's Christmas",
+      "author": "Agatha Christie",
+      "price": 16.8,
+      "year": 1939,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL471841W",
+      "pages": 221,
+      "isbn": "9780061715297",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol472324w",
+      "title": "Death in the Clouds",
+      "author": "Agatha Christie",
+      "price": 18.17,
+      "year": 1935,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL472324W",
+      "pages": 251,
+      "isbn": "9787020058198",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471610w",
+      "title": "The Body in the Library",
+      "author": "Agatha Christie",
+      "price": 19.54,
+      "year": 1942,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL471610W",
+      "pages": 207,
+      "isbn": "9781572703247",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471789w",
+      "title": "The Secret Adversary",
+      "author": "Agatha Christie",
+      "price": 20.91,
+      "year": 1922,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL471789W",
+      "pages": 272,
+      "isbn": "1636373224",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol176092w",
+      "title": "The Moonstone",
+      "author": "Wilkie Collins",
+      "price": 22.28,
+      "year": 1800,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL176092W",
+      "pages": 446,
+      "isbn": "1905716052",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol34113490w",
+      "title": "The Housemaid's Secret",
+      "author": "Freida McFadden",
+      "price": 23.65,
+      "year": 2023,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL34113490W",
+      "pages": 352,
+      "isbn": "9789032520496",
+      "categories": [
+        "mystery",
+        "thriller"
+      ]
+    },
+    {
+      "id": "ol-ol24315820w",
+      "title": "The Perfect Marriage",
+      "author": "Jeneva Rose",
+      "price": 25.02,
+      "year": 2020,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL24315820W",
+      "pages": 352,
+      "isbn": "1913419657",
+      "categories": [
+        "mystery",
+        "thriller"
+      ]
+    },
+    {
+      "id": "ol-ol471641w",
+      "title": "Cat Among the Pigeons",
+      "author": "Agatha Christie",
+      "price": 26.39,
+      "year": 1959,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL471641W",
+      "pages": 256,
+      "isbn": "9782702413739",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol76487w",
+      "title": "The Man Who Was Thursday",
+      "author": "Gilbert Keith Chesterton",
+      "price": 27.76,
+      "year": 1908,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL76487W",
+      "pages": 162,
+      "isbn": "1453742956",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol42406707w",
+      "title": "Ward D",
+      "author": "Freida McFadden",
+      "price": 29.13,
+      "year": 2025,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL42406707W",
+      "pages": 320,
+      "isbn": "9781464233005",
+      "categories": [
+        "mystery",
+        "thriller"
+      ]
+    },
+    {
+      "id": "ol-ol76341w",
+      "title": "The Innocence of Father Brown (Father Brown Mystery)",
+      "author": "Gilbert Keith Chesterton",
+      "price": 9.5,
+      "year": 1583,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL76341W",
+      "pages": 208,
+      "isbn": "9781696400602",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol20768985w",
+      "title": "Layla",
+      "author": "Colleen Hoover",
+      "price": 10.87,
+      "year": 2020,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL20768985W",
+      "pages": 384,
+      "isbn": "163808436X",
+      "categories": [
+        "mystery",
+        "thriller"
+      ]
+    },
+    {
+      "id": "ol-ol472582w",
+      "title": "Murder is Easy",
+      "author": "Agatha Christie",
+      "price": 12.24,
+      "year": 1853,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL472582W",
+      "pages": 223,
+      "isbn": "9780553350555",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471767w",
+      "title": "Lord Edgware Dies",
+      "author": "Agatha Christie",
+      "price": 13.61,
+      "year": 1933,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL471767W",
+      "pages": 238,
+      "isbn": "8477511276",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol13754384w",
+      "title": "\"A\" is for Alibi",
+      "author": "Sue Grafton",
+      "price": 14.98,
+      "year": 1982,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL13754384W",
+      "pages": 244,
+      "isbn": "9780330523738",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471905w",
+      "title": "The Moving Finger",
+      "author": "Agatha Christie",
+      "price": 16.35,
+      "year": 1942,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL471905W",
+      "pages": 224,
+      "isbn": "9789752118553",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol76468w",
+      "title": "The Man Who Knew Too Much",
+      "author": "Gilbert Keith Chesterton",
+      "price": 17.72,
+      "year": 1922,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL76468W",
+      "pages": 156,
+      "isbn": "1508739765",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471776w",
+      "title": "Elephants Can Remember",
+      "author": "Agatha Christie",
+      "price": 19.09,
+      "year": 1969,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL471776W",
+      "pages": 224,
+      "isbn": "000712080X",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol262426w",
+      "title": "The Case-Book of Sherlock Holmes",
+      "author": "Arthur Conan Doyle",
+      "price": 20.46,
+      "year": 1927,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL262426W",
+      "pages": 290,
+      "isbn": "9781675326572",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol262505w",
+      "title": "The Valley of Fear",
+      "author": "Arthur Conan Doyle",
+      "price": 21.83,
+      "year": 1914,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL262505W",
+      "pages": 206,
+      "isbn": "9798638238339",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol81596w",
+      "title": "Black house",
+      "author": "Stephen King, Peter Straub",
+      "price": 23.2,
+      "year": 2001,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL81596W",
+      "pages": 672,
+      "isbn": "9788497592215",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol1000812w",
+      "title": "Slumber Party",
+      "author": "Christopher Pike",
+      "price": 24.57,
+      "year": 1985,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL1000812W",
+      "pages": 152,
+      "isbn": "9781417637379",
+      "categories": [
+        "horror",
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol472619w",
+      "title": "A Pocket Full of Rye",
+      "author": "Agatha Christie",
+      "price": 25.94,
+      "year": 1953,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL472619W",
+      "pages": 203,
+      "isbn": "0671756273",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol27729743w",
+      "title": "The Housemaid",
+      "author": "Freida McFadden",
+      "price": 27.31,
+      "year": 2022,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL27729743W",
+      "pages": 336,
+      "isbn": "9781538777930",
+      "categories": [
+        "mystery",
+        "thriller"
+      ]
+    },
+    {
+      "id": "ol-ol20054906w",
+      "title": "If We Were Villains",
+      "author": "M. L. Rio",
+      "price": 28.68,
+      "year": 2017,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL20054906W",
+      "pages": 368,
+      "isbn": "9781250095282",
+      "categories": [
+        "mystery",
+        "thriller"
+      ]
+    },
+    {
+      "id": "ol-ol6438827w",
+      "title": "The house without a key",
+      "author": "Earl Derr Biggers",
+      "price": 9.05,
+      "year": 1925,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL6438827W",
+      "pages": 231,
+      "isbn": "9798412483924",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol47915w",
+      "title": "The tower treasure",
+      "author": "Leslie McFarlane",
+      "price": 10.42,
+      "year": 1927,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL47915W",
+      "pages": 180,
+      "isbn": "9780448089010",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471713w",
+      "title": "Dead Man's Folly",
+      "author": "Agatha Christie",
+      "price": 11.79,
+      "year": 1956,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL471713W",
+      "pages": 217,
+      "isbn": "9782702419878",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471983w",
+      "title": "Sparkling Cyanide",
+      "author": "Agatha Christie",
+      "price": 13.16,
+      "year": 1945,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL471983W",
+      "pages": 240,
+      "isbn": "0008262349",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol35335015w",
+      "title": "Do Not Disturb",
+      "author": "Freida McFadden",
+      "price": 14.53,
+      "year": 2021,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL35335015W",
+      "pages": 288,
+      "isbn": "1464238820",
+      "categories": [
+        "mystery",
+        "thriller"
+      ]
+    },
+    {
+      "id": "ol-ol471702w",
+      "title": "One, Two, Buckle My Shoe",
+      "author": "Agatha Christie",
+      "price": 15.9,
+      "year": 1940,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL471702W",
+      "pages": 208,
+      "isbn": "9789875800151",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol167166w",
+      "title": "Violets Are Blue",
+      "author": "James Patterson",
+      "price": 17.27,
+      "year": 2001,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL167166W",
+      "pages": 393,
+      "isbn": "158621196X",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol158674w",
+      "title": "Mördare utan ansikte",
+      "author": "Henning Mankell",
+      "price": 18.64,
+      "year": 1993,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL158674W",
+      "pages": 298,
+      "isbn": "186046808X",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471576w",
+      "title": "Murder on the Orient Express",
+      "author": "Agatha Christie",
+      "price": 20.01,
+      "year": 1933,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL471576W",
+      "pages": 240,
+      "isbn": "0006170064",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol15094648w",
+      "title": "The Prom Queen",
+      "author": "Robert Lawrence Stine",
+      "price": 21.38,
+      "year": 1992,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL15094648W",
+      "pages": 167,
+      "isbn": "0671853724",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol17358795w",
+      "title": "Dark Matter",
+      "author": "Blake Crouch",
+      "price": 22.75,
+      "year": 2016,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL17358795W",
+      "pages": 367,
+      "isbn": "9786555606553",
+      "categories": [
+        "mystery",
+        "thriller"
+      ]
+    },
+    {
+      "id": "ol-ol472279w",
+      "title": "Taken at the Flood",
+      "author": "Agatha Christie",
+      "price": 24.12,
+      "year": 1948,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL472279W",
+      "pages": 224,
+      "isbn": "9789504908050",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471921w",
+      "title": "The Thirteen Problems",
+      "author": "Agatha Christie",
+      "price": 25.49,
+      "year": 1932,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL471921W",
+      "pages": 221,
+      "isbn": "2702412483",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol1000784w",
+      "title": "Fall into Darkness",
+      "author": "Christopher Pike",
+      "price": 26.86,
+      "year": 1990,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL1000784W",
+      "pages": 213,
+      "isbn": "0613730674",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471870w",
+      "title": "Sad Cypress",
+      "author": "Agatha Christie",
+      "price": 28.23,
+      "year": 1939,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL471870W",
+      "pages": 239,
+      "isbn": "000231746X",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol134383w",
+      "title": "Postmortem",
+      "author": "Patricia Cornwell",
+      "price": 29.6,
+      "year": 1990,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL134383W",
+      "pages": 356,
+      "isbn": "9780708848517",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol24477958w",
+      "title": "Killing Floor",
+      "author": "Lee Child",
+      "price": 9.97,
+      "year": 1997,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL24477958W",
+      "pages": 500,
+      "isbn": "9781568956909",
+      "categories": [
+        "mystery",
+        "thriller"
+      ]
+    },
+    {
+      "id": "ol-ol471919w",
+      "title": "The Pale Horse",
+      "author": "Agatha Christie",
+      "price": 11.34,
+      "year": 1952,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL471919W",
+      "pages": 252,
+      "isbn": "9780553350463",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol11912264w",
+      "title": "Fear Street - Ski Weekend",
+      "author": "Robert Lawrence Stine",
+      "price": 12.71,
+      "year": 1991,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL11912264W",
+      "pages": 165,
+      "isbn": "9783785548295",
+      "categories": [
+        "horror",
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol471509w",
+      "title": "The A.B.C. Murders",
+      "author": "Agatha Christie",
+      "price": 14.08,
+      "year": 1936,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL471509W",
+      "pages": 227,
+      "isbn": "0425177882",
+      "categories": [
+        "mystery"
+      ]
+    },
+    {
+      "id": "ol-ol17610507w",
+      "title": "Death's End (The Three-Body Problem Series Book 3)",
+      "author": "刘慈欣",
+      "price": 15.45,
+      "year": 2010,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL17610507W",
+      "pages": 726,
+      "isbn": "7229030935",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol46401w",
+      "title": "The Caves of Steel",
+      "author": "Isaac Asimov",
+      "price": 16.82,
+      "year": 1953,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL46401W",
+      "pages": 246,
+      "isbn": "3453127676",
+      "categories": [
+        "mystery",
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol46398w",
+      "title": "The Naked Sun",
+      "author": "Isaac Asimov",
+      "price": 18.19,
+      "year": 1954,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL46398W",
+      "pages": 226,
+      "isbn": "9788381885539",
+      "categories": [
+        "mystery",
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol7967812w",
+      "title": "Roadside Picnic",
+      "author": "Аркадий Стругацкий, Борис Стругацкий, Arkady and Boris Strugatsky",
+      "price": 19.56,
+      "year": 1978,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL7967812W",
+      "pages": 170,
+      "isbn": "9780575070530",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol46390w",
+      "title": "The Foundation Trilogy",
+      "author": "Isaac Asimov",
+      "price": 20.93,
+      "year": 1950,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL46390W",
+      "pages": 607,
+      "isbn": "2070463613",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol16314245w",
+      "title": "The Dark Forest (The Three-Body Problem Series Book 2)",
+      "author": "刘慈欣",
+      "price": 22.3,
+      "year": 2008,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL16314245W",
+      "pages": 562,
+      "isbn": "7536693966",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol1737320w",
+      "title": "I Have No Mouth and I Must Scream",
+      "author": "Harlan Ellison",
+      "price": 23.67,
+      "year": 1972,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL1737320W",
+      "pages": 177,
+      "isbn": "9780441363957",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol46374w",
+      "title": "Nightfall",
+      "author": "Isaac Asimov",
+      "price": 25.04,
+      "year": 1969,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL46374W",
+      "pages": 339,
+      "isbn": "9783453116894",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol1963251w",
+      "title": "The Fall of Hyperion",
+      "author": "Dan Simmons",
+      "price": 26.41,
+      "year": 1990,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL1963251W",
+      "pages": 561,
+      "isbn": "0575099488",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol21745884w",
+      "title": "Project Hail Mary",
+      "author": "Andy Weir",
+      "price": 27.78,
+      "year": 2021,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL21745884W",
+      "pages": 496,
+      "isbn": "9780593135211",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol450063w",
+      "title": "Frankenstein; or, The Modern Prometheus",
+      "author": "Mary Shelley",
+      "price": 29.15,
+      "year": 1818,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL450063W",
+      "pages": 240,
+      "isbn": "1539992861",
+      "categories": [
+        "children",
+        "horror",
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol46108w",
+      "title": "The End of Eternity",
+      "author": "Isaac Asimov",
+      "price": 9.52,
+      "year": 1955,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL46108W",
+      "pages": 255,
+      "isbn": "9789875660434",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol15331302w",
+      "title": "The Mote in God's Eye",
+      "author": "Larry Niven, Jerry Pournelle, L.J. Ganser",
+      "price": 10.89,
+      "year": 1974,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL15331302W",
+      "pages": 560,
+      "isbn": "9780671491758",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol46125w",
+      "title": "Foundation",
+      "author": "Isaac Asimov",
+      "price": 12.26,
+      "year": 1951,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL46125W",
+      "pages": 240,
+      "isbn": "0007270429",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol893515w",
+      "title": "God Emperor of Dune",
+      "author": "Frank Herbert",
+      "price": 13.63,
+      "year": 1981,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL893515W",
+      "pages": 475,
+      "isbn": "9782266153744",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol38501w",
+      "title": "Snow Crash",
+      "author": "Neal Stephenson",
+      "price": 15.0,
+      "year": 1992,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL38501W",
+      "pages": 451,
+      "isbn": "344223686X",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol109524w",
+      "title": "Solaris",
+      "author": "Stanisław Lem",
+      "price": 16.37,
+      "year": 1961,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL109524W",
+      "pages": 229,
+      "isbn": "9788804567028",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol17837968w",
+      "title": "Artemis",
+      "author": "Andy Weir",
+      "price": 17.74,
+      "year": 2017,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL17837968W",
+      "pages": 322,
+      "isbn": "9780091956943",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol17365w",
+      "title": "2001",
+      "author": "Arthur C. Clarke",
+      "price": 19.11,
+      "year": 1968,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL17365W",
+      "pages": 237,
+      "isbn": "9780451134691",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol46399w",
+      "title": "The Stars, Like Dust",
+      "author": "Isaac Asimov",
+      "price": 20.48,
+      "year": 1951,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL46399W",
+      "pages": 229,
+      "isbn": "0792757866",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol893461w",
+      "title": "Dune Messiah",
+      "author": "Frank Herbert",
+      "price": 21.85,
+      "year": 1969,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL893461W",
+      "pages": 279,
+      "isbn": "2221252306",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol893508w",
+      "title": "Chapterhouse Dune",
+      "author": "Frank Herbert",
+      "price": 23.22,
+      "year": 1985,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL893508W",
+      "pages": 495,
+      "isbn": "9785550995686",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol46377w",
+      "title": "The Robots of Dawn",
+      "author": "Isaac Asimov",
+      "price": 24.59,
+      "year": 1983,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL46377W",
+      "pages": 446,
+      "isbn": "9780932096258",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol1963279w",
+      "title": "Endymion",
+      "author": "Dan Simmons",
+      "price": 25.96,
+      "year": 1996,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL1963279W",
+      "pages": 588,
+      "isbn": "3442433517",
+      "categories": [
+        "horror",
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol510435w",
+      "title": "Lucifer's Hammer",
+      "author": "Larry Niven, Jerry Pournelle",
+      "price": 27.33,
+      "year": 1977,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL510435W",
+      "pages": 639,
+      "isbn": "1857230965",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol29914687w",
+      "title": "Altered Carbon",
+      "author": "Richard K. Morgan",
+      "price": 28.7,
+      "year": 2002,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL29914687W",
+      "pages": 496,
+      "isbn": "0575073225",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol103134w",
+      "title": "The Martian Chronicles",
+      "author": "Ray Bradbury",
+      "price": 9.07,
+      "year": 1950,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL103134W",
+      "pages": 262,
+      "isbn": "9788437644462",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol2172454w",
+      "title": "Ubik",
+      "author": "Philip K. Dick",
+      "price": 10.44,
+      "year": 1969,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL2172454W",
+      "pages": 224,
+      "isbn": "9788445008232",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol2950903w",
+      "title": "Contact",
+      "author": "Carl Sagan",
+      "price": 11.81,
+      "year": 1985,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL2950903W",
+      "pages": 432,
+      "isbn": "0671004107",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol474061w",
+      "title": "Pandora's Star",
+      "author": "Peter F. Hamilton",
+      "price": 13.18,
+      "year": 2004,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL474061W",
+      "pages": 896,
+      "isbn": "0345461622",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol17716925w",
+      "title": "The Long Way to a Small, Angry Planet",
+      "author": "Becky Chambers",
+      "price": 14.55,
+      "year": 2014,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL17716925W",
+      "pages": 445,
+      "isbn": "9788594540508",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol59706w",
+      "title": "Friday",
+      "author": "Robert A. Heinlein",
+      "price": 15.92,
+      "year": 1982,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL59706W",
+      "pages": 369,
+      "isbn": "0450055493",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol20145719w",
+      "title": "Defy Me (Shatter Me)",
+      "author": "Tahereh Mafi",
+      "price": 17.29,
+      "year": 2019,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL20145719W",
+      "pages": 376,
+      "isbn": "1780318545",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol17897265w",
+      "title": "A Closed and Common Orbit",
+      "author": "Becky Chambers",
+      "price": 18.66,
+      "year": 2016,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL17897265W",
+      "pages": 416,
+      "isbn": "1515966429",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol27254w",
+      "title": "Burning Chrome",
+      "author": "William Gibson",
+      "price": 20.03,
+      "year": 1986,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL27254W",
+      "pages": 224,
+      "isbn": "3453009932",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol21802553w",
+      "title": "Shatter Me Complete Collection",
+      "author": "Tahereh Mafi",
+      "price": 21.4,
+      "year": 2011,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL21802553W",
+      "pages": 1968,
+      "isbn": "9780062372703",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol893414w",
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "price": 22.77,
+      "year": 1965,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL893414W",
+      "pages": 605,
+      "isbn": "0425080021",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol46385w",
+      "title": "The Currents of Space",
+      "author": "Isaac Asimov",
+      "price": 24.14,
+      "year": 1952,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL46385W",
+      "pages": 222,
+      "isbn": "0792760573",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol46309w",
+      "title": "Second Foundation",
+      "author": "Isaac Asimov",
+      "price": 25.51,
+      "year": 1953,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL46309W",
+      "pages": 235,
+      "isbn": "9780345309013",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol8514692w",
+      "title": "Blindsight",
+      "author": "Peter Watts, Peter Watts",
+      "price": 26.88,
+      "year": 2006,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL8514692W",
+      "pages": 384,
+      "isbn": "1250237483",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol46178w",
+      "title": "Robots and Empire",
+      "author": "Isaac Asimov",
+      "price": 28.25,
+      "year": 1985,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL46178W",
+      "pages": 447,
+      "isbn": "9780586062005",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol46347w",
+      "title": "Foundation and Earth",
+      "author": "Isaac Asimov",
+      "price": 29.62,
+      "year": 1986,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL46347W",
+      "pages": 503,
+      "isbn": "9780553587579",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol1418187w",
+      "title": "A Princess of Mars",
+      "author": "Edgar Rice Burroughs",
+      "price": 9.99,
+      "year": 1912,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL1418187W",
+      "pages": 176,
+      "isbn": "9781974166183",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol52267w",
+      "title": "The Time Machine",
+      "author": "H. G. Wells",
+      "price": 11.36,
+      "year": 1895,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL52267W",
+      "pages": 120,
+      "isbn": "9781984177407",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol46241w",
+      "title": "I, Robot",
+      "author": "Isaac Asimov",
+      "price": 12.73,
+      "year": 1950,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL46241W",
+      "pages": 245,
+      "isbn": "9782290342480",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol64365w",
+      "title": "Brave New World",
+      "author": "Aldous Huxley",
+      "price": 14.1,
+      "year": 1932,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL64365W",
+      "pages": 237,
+      "isbn": "0099518473",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol17062642w",
+      "title": "Ancillary Sword",
+      "author": "Ann Leckie",
+      "price": 15.47,
+      "year": 2014,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL17062642W",
+      "pages": 400,
+      "isbn": "9781405525855",
+      "categories": [
+        "adventure",
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol17267881w",
+      "title": "三体",
+      "author": "刘慈欣",
+      "price": 16.84,
+      "year": 2008,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL17267881W",
+      "pages": 416,
+      "isbn": "9789949683659",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol16014245w",
+      "title": "Shatter Me",
+      "author": "Tahereh Mafi",
+      "price": 18.21,
+      "year": 2011,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL16014245W",
+      "pages": 355,
+      "isbn": "9781742378206",
+      "categories": [
+        "children",
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol731644w",
+      "title": "Atlas Shrugged",
+      "author": "Ayn Rand",
+      "price": 19.58,
+      "year": 1936,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL731644W",
+      "pages": 1096,
+      "isbn": "0451069803",
+      "categories": [
+        "classics",
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol38499w",
+      "title": "The Diamond Age",
+      "author": "Neal Stephenson",
+      "price": 20.95,
+      "year": 1995,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL38499W",
+      "pages": 512,
+      "isbn": "9780141884820",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol11374287w",
+      "title": "I Am Legend",
+      "author": "Richard Matheson",
+      "price": 22.32,
+      "year": 1954,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL11374287W",
+      "pages": 192,
+      "isbn": "9780795315640",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol59740w",
+      "title": "Starship Troopers",
+      "author": "Robert A. Heinlein",
+      "price": 23.69,
+      "year": 1959,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL59740W",
+      "pages": 222,
+      "isbn": "9780785787280",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol17091839w",
+      "title": "The Martian",
+      "author": "Andy Weir",
+      "price": 25.06,
+      "year": 2011,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL17091839W",
+      "pages": 407,
+      "isbn": "9898626380",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol1975714w",
+      "title": "A Fire upon the Deep",
+      "author": "Vernor Vinge",
+      "price": 26.43,
+      "year": 1992,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL1975714W",
+      "pages": 586,
+      "isbn": "9781857980660",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol19963111w",
+      "title": "Unravel me",
+      "author": "Tahereh Mafi",
+      "price": 27.8,
+      "year": 2013,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL19963111W",
+      "pages": 443,
+      "isbn": "9781982529352",
+      "categories": [
+        "children",
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol5734646w",
+      "title": "The Last Colony",
+      "author": "John Scalzi",
+      "price": 29.17,
+      "year": 2007,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL5734646W",
+      "pages": 320,
+      "isbn": "9780765316974",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol893502w",
+      "title": "Heretics of Dune",
+      "author": "Frank Herbert",
+      "price": 9.54,
+      "year": 1984,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL893502W",
+      "pages": 512,
+      "isbn": "9785170066254",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol21775531w",
+      "title": "Destroy Me",
+      "author": "Tahereh Mafi",
+      "price": 10.91,
+      "year": 2012,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL21775531W",
+      "pages": 111,
+      "isbn": "000852713X",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol49604w",
+      "title": "Xenocide",
+      "author": "Orson Scott Card",
+      "price": 12.28,
+      "year": 1991,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL49604W",
+      "pages": 569,
+      "isbn": "9781559271615",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol1167981w",
+      "title": "Animal Farm / Nineteen Eighty-Four",
+      "author": "George Orwell, G Orwell",
+      "price": 13.65,
+      "year": 1949,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL1167981W",
+      "pages": 360,
+      "isbn": "9789706668462",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol17755458w",
+      "title": "Nemesis Games",
+      "author": "James S. A. Corey",
+      "price": 15.02,
+      "year": 2015,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL17755458W",
+      "pages": 540,
+      "isbn": "1478933771",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol46224w",
+      "title": "Foundation and Empire",
+      "author": "Isaac Asimov",
+      "price": 16.39,
+      "year": 1945,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL46224W",
+      "pages": 253,
+      "isbn": "9782070360550",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol1819353w",
+      "title": "The Stars My Destination",
+      "author": "Alfred Bester",
+      "price": 17.76,
+      "year": 1956,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL1819353W",
+      "pages": 244,
+      "isbn": "0425055248",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol46172w",
+      "title": "Prelude to Foundation",
+      "author": "Isaac Asimov",
+      "price": 19.13,
+      "year": 1988,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL46172W",
+      "pages": 440,
+      "isbn": "9780385233132",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol2163706w",
+      "title": "Works (Hitch Hiker's Guide to the Galaxy / Restaurant at the End of the Universe / Life, the Universe and Everything / So Long, and Thanks for All the Fish / Mostly Harmless / Young Zaphod Plays it Safe)",
+      "author": "Douglas Adams",
+      "price": 20.5,
+      "year": 1996,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL2163706W",
+      "pages": 815,
+      "isbn": "2207261883",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol1975705w",
+      "title": "A Deepness in the Sky (Zones of Thought)",
+      "author": "Vernor Vinge",
+      "price": 21.87,
+      "year": 1999,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL1975705W",
+      "pages": 606,
+      "isbn": "1429915099",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol2163649w",
+      "title": "The Hitchhiker's Guide to the Galaxy",
+      "author": "Douglas Adams",
+      "price": 23.24,
+      "year": 1979,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL2163649W",
+      "pages": 216,
+      "isbn": "9780886461041",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol1911336w",
+      "title": "The Day of the Triffids",
+      "author": "John Wyndham",
+      "price": 24.61,
+      "year": 1951,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL1911336W",
+      "pages": 270,
+      "isbn": "9780606297851",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol103118w",
+      "title": "Dandelion Wine",
+      "author": "Ray Bradbury",
+      "price": 25.98,
+      "year": 1946,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL103118W",
+      "pages": 232,
+      "isbn": "0552082767",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol27257w",
+      "title": "Virtual light",
+      "author": "William Gibson",
+      "price": 27.35,
+      "year": 1743,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL27257W",
+      "pages": 320,
+      "isbn": "0241953502",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol38494w",
+      "title": "Cryptonomicon",
+      "author": "Neal Stephenson",
+      "price": 28.72,
+      "year": 1999,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL38494W",
+      "pages": 918,
+      "isbn": "9780434009534",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol1417942w",
+      "title": "The Gods of Mars",
+      "author": "Edgar Rice Burroughs",
+      "price": 9.09,
+      "year": 1918,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL1417942W",
+      "pages": 200,
+      "isbn": "1719581436",
+      "categories": [
+        "classics",
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol35628w",
+      "title": "Dawn",
+      "author": "Octavia E. Butler",
+      "price": 10.46,
+      "year": 1987,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL35628W",
+      "pages": 256,
+      "isbn": "0446513636",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol46402w",
+      "title": "Pebble in the Sky",
+      "author": "Isaac Asimov",
+      "price": 11.83,
+      "year": 1950,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL46402W",
+      "pages": 223,
+      "isbn": "0722112440",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol453661w",
+      "title": "Pyramids",
+      "author": "Terry Pratchett",
+      "price": 13.2,
+      "year": 1989,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL453661W",
+      "pages": 366,
+      "isbn": "8372558000",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol17391w",
+      "title": "2010, odyssey two",
+      "author": "Arthur C. Clarke",
+      "price": 14.57,
+      "year": 1982,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL17391W",
+      "pages": 304,
+      "isbn": "2226018050",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol35616w",
+      "title": "Kindred",
+      "author": "Octavia E. Butler, SparkNotes, Tomi Adeyemi",
+      "price": 15.94,
+      "year": 1979,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL35616W",
+      "pages": 287,
+      "isbn": "1411476077",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol73384w",
+      "title": "The White Dragon",
+      "author": "Anne McCaffrey",
+      "price": 17.31,
+      "year": 1978,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL73384W",
+      "pages": 468,
+      "isbn": "1501240722",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol59858w",
+      "title": "The Lathe of Heaven",
+      "author": "Ursula K. Le Guin",
+      "price": 18.68,
+      "year": 1971,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL59858W",
+      "pages": 184,
+      "isbn": "1473205999",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol98484w",
+      "title": "Player Piano",
+      "author": "Kurt Vonnegut, Christian Rummel",
+      "price": 20.05,
+      "year": 1952,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL98484W",
+      "pages": 310,
+      "isbn": "0440069882",
+      "categories": [
+        "classics",
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol271163w",
+      "title": "The Forever War",
+      "author": "Joe Haldeman",
+      "price": 21.42,
+      "year": 1974,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL271163W",
+      "pages": 272,
+      "isbn": "9780312536633",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol17346803w",
+      "title": "Aurora",
+      "author": "Kim Stanley Robinson",
+      "price": 22.79,
+      "year": 2015,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL17346803W",
+      "pages": 466,
+      "isbn": "9780316378741",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol80028w",
+      "title": "On Basilisk Station",
+      "author": "David Weber",
+      "price": 24.16,
+      "year": 1993,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL80028W",
+      "pages": 427,
+      "isbn": "9780767140034",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol59727w",
+      "title": "Have Spacesuit--Will Travel",
+      "author": "Robert A. Heinlein",
+      "price": 25.53,
+      "year": 1958,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL59727W",
+      "pages": 256,
+      "isbn": "9780345301031",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol2683552w",
+      "title": "Kongres futurologiczny",
+      "author": "Stanisław Lem",
+      "price": 26.9,
+      "year": 1974,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL2683552W",
+      "pages": 149,
+      "isbn": "9780380005840",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol2163655w",
+      "title": "The Restaurant at the End of the Universe",
+      "author": "Douglas Adams",
+      "price": 28.27,
+      "year": 1980,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL2163655W",
+      "pages": 224,
+      "isbn": "8433912615",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol43426400w",
+      "title": "Sunrise on the Reaping",
+      "author": "Suzanne Collins",
+      "price": 29.64,
+      "year": 2025,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL43426400W",
+      "pages": 400,
+      "isbn": "070234057X",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol103128w",
+      "title": "The Illustrated Man",
+      "author": "Ray Bradbury",
+      "price": 10.01,
+      "year": 1951,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL103128W",
+      "pages": 251,
+      "isbn": "9780783884660",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol893516w",
+      "title": "Children of Dune",
+      "author": "Frank Herbert",
+      "price": 11.38,
+      "year": 1976,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL893516W",
+      "pages": 504,
+      "isbn": "0399116974",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol17864836w",
+      "title": "Cadáver exquisito",
+      "author": "Agustina Bazterrica",
+      "price": 12.75,
+      "year": 2015,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL17864836W",
+      "pages": 228,
+      "isbn": "9789753484701",
+      "categories": [
+        "scienceFiction",
+        "thriller"
+      ]
+    },
+    {
+      "id": "ol-ol1911334w",
+      "title": "The Chrysalids",
+      "author": "John Wyndham",
+      "price": 14.12,
+      "year": 1955,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL1911334W",
+      "pages": 200,
+      "isbn": "0748702792",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol2172403w",
+      "title": "The Man in the High Castle",
+      "author": "Philip K. Dick",
+      "price": 15.49,
+      "year": 1962,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL2172403W",
+      "pages": 264,
+      "isbn": "0575082054",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol103123w",
+      "title": "Fahrenheit 451",
+      "author": "Ray Bradbury",
+      "price": 16.86,
+      "year": 1953,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL103123W",
+      "pages": 190,
+      "isbn": "9783150092705",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol20965973w",
+      "title": "The Midnight Library",
+      "author": "Matt Haig",
+      "price": 18.23,
+      "year": 2020,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL20965973W",
+      "pages": 304,
+      "isbn": "1101949449",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol46395w",
+      "title": "The Gods Themselves",
+      "author": "Isaac Asimov",
+      "price": 19.6,
+      "year": 1972,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL46395W",
+      "pages": 304,
+      "isbn": "9788401496608",
+      "categories": [
+        "scienceFiction"
+      ]
+    },
+    {
+      "id": "ol-ol35351151w",
+      "title": "Um casamento arranjado",
+      "author": "Zana Kheiron",
+      "price": 20.97,
+      "year": 2019,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL35351151W",
+      "pages": 160,
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol24390422w",
+      "title": "Twisted Love",
+      "author": "Ana Huang",
+      "price": 22.34,
+      "year": 2021,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL24390422W",
+      "pages": 358,
+      "isbn": "1735056650",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol25515697w",
+      "title": "Twisted Games",
+      "author": "Ana Huang",
+      "price": 23.71,
+      "year": 2021,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL25515697W",
+      "pages": 454,
+      "isbn": "9781464235498",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol35223328w",
+      "title": "Married at first sight",
+      "author": "Gu Lingfei",
+      "price": 25.08,
+      "year": 2015,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL35223328W",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol42430111w",
+      "title": "The Deal",
+      "author": "Elle Kennedy",
+      "price": 26.45,
+      "year": 2000,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL42430111W",
+      "pages": 390,
+      "isbn": "3492308570",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol20893778w",
+      "title": "Corrupt",
+      "author": "Penelope Douglas",
+      "price": 27.82,
+      "year": 2015,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL20893778W",
+      "pages": 496,
+      "isbn": "9786073911207",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol20808172w",
+      "title": "Punk 57",
+      "author": "Penelope Douglas",
+      "price": 29.19,
+      "year": 2016,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL20808172W",
+      "pages": 363,
+      "isbn": "1543644546",
+      "categories": [
+        "romance",
+        "thriller"
+      ]
+    },
+    {
+      "id": "ol-ol24314065w",
+      "title": "The Sweetest Oblivion",
+      "author": "Danielle Lori",
+      "price": 9.56,
+      "year": 2018,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL24314065W",
+      "pages": 391,
+      "isbn": "9788381783620",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol27245843w",
+      "title": "Twisted Hate",
+      "author": "Ana Huang",
+      "price": 10.93,
+      "year": 2022,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL27245843W",
+      "pages": 520,
+      "isbn": "0349434336",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol25434351w",
+      "title": "Heated Rivalry",
+      "author": "Rachel Reid",
+      "price": 12.3,
+      "year": 2019,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL25434351W",
+      "pages": 393,
+      "isbn": "1335004041",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol26201864w",
+      "title": "The Fine Print",
+      "author": "Lauren Asher",
+      "price": 13.67,
+      "year": 2021,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL26201864W",
+      "pages": 448,
+      "isbn": "9780349433448",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol27733867w",
+      "title": "It Starts with Us",
+      "author": "Colleen Hoover",
+      "price": 15.04,
+      "year": 2022,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL27733867W",
+      "pages": 344,
+      "isbn": "9781398518209",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol18020194w",
+      "title": "It Ends With Us",
+      "author": "Colleen Hoover",
+      "price": 16.41,
+      "year": 2012,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL18020194W",
+      "pages": 384,
+      "isbn": "9781471156267",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol26128903w",
+      "title": "Before December",
+      "author": "Joana Marcus",
+      "price": 17.78,
+      "year": 2021,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL26128903W",
+      "pages": 496,
+      "isbn": "9874924977",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol11327658w",
+      "title": "Devil and the Deep Sea",
+      "author": "Sara Craven",
+      "price": 19.15,
+      "year": 1988,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL11327658W",
+      "pages": 212,
+      "isbn": "9780263760224",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol2959315w",
+      "title": "Breaking Point",
+      "author": "Emma Darcy",
+      "price": 20.52,
+      "year": 1992,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL2959315W",
+      "pages": 240,
+      "isbn": "0263134180",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol20018811w",
+      "title": "November 9",
+      "author": "Colleen Hoover",
+      "price": 21.89,
+      "year": 2015,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL20018811W",
+      "pages": 320,
+      "isbn": "9781471154621",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol11327957w",
+      "title": "A Man Possessed",
+      "author": "Penny Jordan",
+      "price": 23.26,
+      "year": 1986,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL11327957W",
+      "pages": 191,
+      "isbn": "0263778800",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol27838518w",
+      "title": "From Blood and Ash",
+      "author": "Jennifer L. Armentrout",
+      "price": 24.63,
+      "year": 2020,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL27838518W",
+      "pages": 493,
+      "isbn": "1952457769",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol20564687w",
+      "title": "Hopeless",
+      "author": "Colleen Hoover, Maialen Garagarza Urkia",
+      "price": 26.0,
+      "year": 2013,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL20564687W",
+      "pages": 416,
+      "isbn": "9781476743554",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol21833211w",
+      "title": "Priest",
+      "author": "Sierra Simone",
+      "price": 27.37,
+      "year": 2015,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL21833211W",
+      "pages": 354,
+      "isbn": "9781728278384",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol1708087w",
+      "title": "To Catch A Butterfly",
+      "author": "Marjorie Lewty",
+      "price": 28.74,
+      "year": 1977,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL1708087W",
+      "pages": 189,
+      "isbn": "9780373806584",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol28181491w",
+      "title": "God of Malice",
+      "author": "Rina Kent",
+      "price": 9.11,
+      "year": 2022,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL28181491W",
+      "pages": 468,
+      "isbn": "1685451462",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol11327660w",
+      "title": "The Marriage Deal",
+      "author": "Sara Craven",
+      "price": 10.48,
+      "year": 1986,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL11327660W",
+      "pages": 287,
+      "isbn": "0263117642",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol11277322w",
+      "title": "Fever",
+      "author": "Charlotte Lamb",
+      "price": 11.85,
+      "year": 1979,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL11277322W",
+      "pages": 187,
+      "isbn": "9780373103508",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol29330646w",
+      "title": "King of Pride",
+      "author": "Ana Huang",
+      "price": 13.22,
+      "year": 2023,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL29330646W",
+      "pages": 448,
+      "isbn": "9781728289731",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3759285w",
+      "title": "Bought with His Name",
+      "author": "Penny Jordan",
+      "price": 14.59,
+      "year": 1982,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL3759285W",
+      "pages": 188,
+      "isbn": "9781408999011",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3775449w",
+      "title": "Taggart's Woman",
+      "author": "Carole Mortimer",
+      "price": 15.96,
+      "year": 1987,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL3775449W",
+      "pages": 191,
+      "isbn": "9781488079016",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol4215998w",
+      "title": "To Speak of Love",
+      "author": "Claudia Jameson",
+      "price": 17.33,
+      "year": 1986,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL4215998W",
+      "pages": 246,
+      "isbn": "0263753824",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3775397w",
+      "title": "Uncertain Destiny",
+      "author": "Carole Mortimer",
+      "price": 18.7,
+      "year": 1988,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL3775397W",
+      "pages": 187,
+      "isbn": "9780373111008",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol11327987w",
+      "title": "Falcon's Prey",
+      "author": "Penny Jordan",
+      "price": 20.07,
+      "year": 1981,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL11327987W",
+      "pages": 220,
+      "isbn": "9780263808513",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol29515951w",
+      "title": "Broken",
+      "author": "Willow Winters",
+      "price": 21.44,
+      "year": 2016,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL29515951W",
+      "pages": 313,
+      "isbn": "9781974263257",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol27818823w",
+      "title": "Twisted Lies",
+      "author": "Ana Huang",
+      "price": 22.81,
+      "year": 2022,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL27818823W",
+      "pages": 576,
+      "isbn": "9786073913133",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol4342701w",
+      "title": "Confirmed bachelor",
+      "author": "Roberta Leigh",
+      "price": 24.18,
+      "year": 1981,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL4342701W",
+      "pages": 190,
+      "isbn": "0373104618",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol6794523w",
+      "title": "Temporary Bride",
+      "author": "Patricia Wilson",
+      "price": 25.55,
+      "year": 1988,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL6794523W",
+      "pages": 190,
+      "isbn": "9780373112388",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3457830w",
+      "title": "Not Once But Twice",
+      "author": "Betty Neels",
+      "price": 26.92,
+      "year": 1981,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL3457830W",
+      "pages": 220,
+      "isbn": "9780263734898",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol11277304w",
+      "title": "Out of Control",
+      "author": "Charlotte Lamb",
+      "price": 28.29,
+      "year": 1987,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL11277304W",
+      "pages": 187,
+      "isbn": "9780263758153",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol28952677w",
+      "title": "Icebreaker",
+      "author": "Hannah Grace",
+      "price": 29.66,
+      "year": 2020,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL28952677W",
+      "pages": 448,
+      "isbn": "1644739542",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol11327979w",
+      "title": "Without Trust",
+      "author": "Penny Jordan",
+      "price": 10.03,
+      "year": 1988,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL11327979W",
+      "pages": 189,
+      "isbn": "9780373112012",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3770466w",
+      "title": "Betrayal in Bali",
+      "author": "Sally Wentworth",
+      "price": 11.4,
+      "year": 1980,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL3770466W",
+      "pages": 192,
+      "isbn": "9780792711193",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol11327666w",
+      "title": "A High Price to Pay",
+      "author": "Sara Craven",
+      "price": 12.77,
+      "year": 1986,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL11327666W",
+      "pages": 215,
+      "isbn": "0745122507",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3458001w",
+      "title": "The Girl with Green Eyes",
+      "author": "Betty Neels",
+      "price": 14.14,
+      "year": 1990,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL3458001W",
+      "pages": 222,
+      "isbn": "9780263767179",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol9367818w",
+      "title": "Never Count Tomorrow",
+      "author": "Daphne Clair",
+      "price": 15.51,
+      "year": 1980,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL9367818W",
+      "pages": 191,
+      "isbn": "9780263734539",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3771321w",
+      "title": "Season of Mists",
+      "author": "Anne Mather",
+      "price": 16.88,
+      "year": 1982,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL3771321W",
+      "pages": 288,
+      "isbn": "9780373105465",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3467487w",
+      "title": "Contra Su Voluntad",
+      "author": "Sara Craven",
+      "price": 18.25,
+      "year": 2006,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL3467487W",
+      "pages": 224,
+      "isbn": "9780373233069",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol5236259w",
+      "title": "No Alternative",
+      "author": "Margaret Way",
+      "price": 19.62,
+      "year": 1983,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL5236259W",
+      "pages": 188,
+      "isbn": "0263742881",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3759116w",
+      "title": "Lover's Touch",
+      "author": "Penny Jordan",
+      "price": 20.99,
+      "year": 1989,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL3759116W",
+      "pages": 192,
+      "isbn": "9780373112166",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol8315359w",
+      "title": "Impossible Bargain",
+      "author": "Patricia Wilson",
+      "price": 22.36,
+      "year": 1987,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL8315359W",
+      "pages": 187,
+      "isbn": "0263758990",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3759349w",
+      "title": "Past Passion",
+      "author": "Penny Jordan",
+      "price": 23.73,
+      "year": 1992,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL3759349W",
+      "pages": 206,
+      "isbn": "9780263808681",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol5091273w",
+      "title": "Dark Lover",
+      "author": "J. R. Ward",
+      "price": 25.1,
+      "year": 2005,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL5091273W",
+      "pages": 448,
+      "isbn": "1436178398",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol11328452w",
+      "title": "Bittersweet Passion",
+      "author": "Lynne Graham",
+      "price": 26.47,
+      "year": 1987,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL11328452W",
+      "pages": 191,
+      "isbn": "9780263114874",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol11277298w",
+      "title": "Love in the Dark",
+      "author": "Charlotte Lamb",
+      "price": 27.84,
+      "year": 1987,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL11277298W",
+      "pages": 239,
+      "isbn": "9780263755527",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol11277315w",
+      "title": "Twist of Fate",
+      "author": "Charlotte Lamb",
+      "price": 29.21,
+      "year": 1979,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL11277315W",
+      "pages": 196,
+      "isbn": "0860099687",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3457933w",
+      "title": "When Two Paths Meet",
+      "author": "Betty Neels",
+      "price": 9.58,
+      "year": 1988,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL3457933W",
+      "pages": 206,
+      "isbn": "0263760308",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3759318w",
+      "title": "Beyond Compare",
+      "author": "Penny Jordan",
+      "price": 10.95,
+      "year": 1989,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL3759318W",
+      "pages": 187,
+      "isbn": "1408998211",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol15335027w",
+      "title": "Except My Love",
+      "author": "Mary Burchell",
+      "price": 12.32,
+      "year": 1969,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL15335027W",
+      "pages": 188,
+      "isbn": "9780373017041",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol8315362w",
+      "title": "Perilous Refuge",
+      "author": "Patricia Wilson",
+      "price": 13.69,
+      "year": 1991,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL8315362W",
+      "pages": 288,
+      "isbn": "9780263771213",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3467485w",
+      "title": "Comparative Strangers",
+      "author": "Sara Craven",
+      "price": 15.06,
+      "year": 1988,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL3467485W",
+      "pages": 188,
+      "isbn": "0263759520",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol8869211w",
+      "title": "Fidelity",
+      "author": "Patricia Lake",
+      "price": 16.43,
+      "year": 1984,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL8869211W",
+      "pages": 191,
+      "isbn": "0373107307",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol2705619w",
+      "title": "One More River to Cross",
+      "author": "Essie Summers",
+      "price": 17.8,
+      "year": 1979,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL2705619W",
+      "pages": 188,
+      "isbn": "9780373023226",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol8315354w",
+      "title": "Stormy Surrender",
+      "author": "Patricia Wilson",
+      "price": 19.17,
+      "year": 1990,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL8315354W",
+      "pages": 192,
+      "isbn": "0263124347",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol11327897w",
+      "title": "Fire with Fire",
+      "author": "Penny Jordan",
+      "price": 20.54,
+      "year": 1985,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL11327897W",
+      "pages": 189,
+      "isbn": "9780263751635",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3845148w",
+      "title": "The Other Woman",
+      "author": "Jessica Steele",
+      "price": 21.91,
+      "year": 1980,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL3845148W",
+      "pages": 190,
+      "isbn": "0263096378",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol11327953w",
+      "title": "Levelling the Score",
+      "author": "Penny Jordan",
+      "price": 23.28,
+      "year": 1987,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL11327953W",
+      "pages": 224,
+      "isbn": "0816150699",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol8315317w",
+      "title": "Never a Stranger",
+      "author": "Patricia Wilson",
+      "price": 24.65,
+      "year": 1995,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL8315317W",
+      "pages": 192,
+      "isbn": "9780263793192",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3294436w",
+      "title": "Retribution",
+      "author": "Charlotte Lamb",
+      "price": 26.02,
+      "year": 1981,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL3294436W",
+      "pages": 192,
+      "isbn": "9781842620571",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3475982w",
+      "title": "The Guarded Heart",
+      "author": "Robyn Donald",
+      "price": 27.39,
+      "year": 1983,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL3475982W",
+      "pages": 191,
+      "isbn": "0263102521",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol8315310w",
+      "title": "Dearest Traitor",
+      "author": "Patricia Wilson",
+      "price": 28.76,
+      "year": 1992,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL8315310W",
+      "pages": 288,
+      "isbn": "9780263775051",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol2959270w",
+      "title": "Pattern of Deceit",
+      "author": "Emma Darcy",
+      "price": 9.13,
+      "year": 1989,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL2959270W",
+      "pages": 188,
+      "isbn": "0263765156",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol4233148w",
+      "title": "Passionate Scandal",
+      "author": "Michelle Reid",
+      "price": 10.5,
+      "year": 1994,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL4233148W",
+      "pages": 192,
+      "isbn": "9780263784473",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol11327973w",
+      "title": "Substitute Lover",
+      "author": "Penny Jordan",
+      "price": 11.87,
+      "year": 1987,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL11327973W",
+      "pages": 190,
+      "isbn": "0263757692",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3845173w",
+      "title": "Passport to Happiness",
+      "author": "Jessica Steele",
+      "price": 13.24,
+      "year": 1990,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL3845173W",
+      "pages": 187,
+      "isbn": "8242906572",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol8030401w",
+      "title": "Intangible Dream",
+      "author": "Patricia Wilson",
+      "price": 14.61,
+      "year": 1992,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL8030401W",
+      "pages": 192,
+      "isbn": "0263774686",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3775478w",
+      "title": "Love's Duel",
+      "author": "Carole Mortimer",
+      "price": 15.98,
+      "year": 1982,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL3775478W",
+      "pages": 190,
+      "isbn": "0263099903",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol16481385w",
+      "title": "Second-Best Bride",
+      "author": "Margaret Rome",
+      "price": 17.35,
+      "year": 1981,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL16481385W",
+      "isbn": "9780373104383",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol26955716w",
+      "title": "Things We Never Got Over",
+      "author": "Lucy Score",
+      "price": 18.72,
+      "year": 2022,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL26955716W",
+      "pages": 530,
+      "isbn": "1399713744",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3476075w",
+      "title": "Iceberg",
+      "author": "Robyn Donald",
+      "price": 20.09,
+      "year": 1980,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL3476075W",
+      "pages": 189,
+      "isbn": "0373024371",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol11277334w",
+      "title": "Spellbinding",
+      "author": "Charlotte Lamb",
+      "price": 21.46,
+      "year": 1990,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL11277334W",
+      "pages": 188,
+      "isbn": "9780263766912",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol4342716w",
+      "title": "Temporary Wife",
+      "author": "Roberta Leigh",
+      "price": 22.83,
+      "year": 1975,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL4342716W",
+      "pages": 190,
+      "isbn": "9780263718607",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol34265902w",
+      "title": "Black Ties and White Lies",
+      "author": "Kat Singleton",
+      "price": 24.2,
+      "year": 2023,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL34265902W",
+      "pages": 418,
+      "isbn": "9781958292075",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol4233175w",
+      "title": "The Dark Side of Desire",
+      "author": "Michelle Reid",
+      "price": 25.57,
+      "year": 1991,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL4233175W",
+      "pages": 189,
+      "isbn": "0373115334",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol26345722w",
+      "title": "The Spanish Love Deception",
+      "author": "Elena Armas",
+      "price": 26.94,
+      "year": 2021,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL26345722W",
+      "pages": 480,
+      "isbn": "1797141341",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3770492w",
+      "title": "Echoes of the Past",
+      "author": "Sally Wentworth",
+      "price": 28.31,
+      "year": 1989,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL3770492W",
+      "pages": 187,
+      "isbn": "9780263763508",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3467513w",
+      "title": "The Garden of Dreams",
+      "author": "Sara Craven",
+      "price": 29.68,
+      "year": 1975,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL3467513W",
+      "pages": 188,
+      "isbn": "9780373019434",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3498612w",
+      "title": "The Marriage Possession",
+      "author": "Helen Bianchin",
+      "price": 10.05,
+      "year": 2007,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL3498612W",
+      "pages": 192,
+      "isbn": "9780373126194",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol2959374w",
+      "title": "The Velvet Tiger",
+      "author": "Emma Darcy",
+      "price": 11.42,
+      "year": 1992,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL2959374W",
+      "pages": 248,
+      "isbn": "9780263143416",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3476079w",
+      "title": "Mansion for My Love",
+      "author": "Robyn Donald",
+      "price": 12.79,
+      "year": 1982,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL3476079W",
+      "pages": 188,
+      "isbn": "0263740579",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol4233121w",
+      "title": "Gold Ring of Betrayal",
+      "author": "Michelle Reid",
+      "price": 14.16,
+      "year": 1996,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL4233121W",
+      "pages": 192,
+      "isbn": "0263150372",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol11327962w",
+      "title": "A Reason for Being",
+      "author": "Penny Jordan",
+      "price": 15.53,
+      "year": 1989,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL11327962W",
+      "pages": 192,
+      "isbn": "0263763242",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3845160w",
+      "title": "Hidden Heart",
+      "author": "Jessica Steele",
+      "price": 16.9,
+      "year": 1990,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL3845160W",
+      "pages": 192,
+      "isbn": "9780263767469",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3771243w",
+      "title": "Such Sweet Poison",
+      "author": "Anne Mather",
+      "price": 18.27,
+      "year": 1991,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL3771243W",
+      "pages": 188,
+      "isbn": "9780263771206",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol5236243w",
+      "title": "Wake the Sleeping Tiger",
+      "author": "Margaret Way",
+      "price": 19.64,
+      "year": 1978,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL5236243W",
+      "pages": 187,
+      "isbn": "0263094170",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol4472973w",
+      "title": "Yours with Love",
+      "author": "Mary Burchell",
+      "price": 21.01,
+      "year": 1980,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL4472973W",
+      "pages": 188,
+      "isbn": "0373023790",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3771180w",
+      "title": "Sweet Revenge",
+      "author": "Anne Mather",
+      "price": 22.38,
+      "year": 1970,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL3771180W",
+      "pages": 189,
+      "isbn": "0263514366",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3457756w",
+      "title": "Heaven Is Gentle",
+      "author": "Betty Neels",
+      "price": 23.75,
+      "year": 1974,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL3457756W",
+      "pages": 224,
+      "isbn": "9780263799200",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol11762243w",
+      "title": "Dangerous Obsession",
+      "author": "Patricia Wilson",
+      "price": 25.12,
+      "year": 1989,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL11762243W",
+      "pages": 189,
+      "isbn": "9780373112869",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3845101w",
+      "title": "When the Loving Stopped",
+      "author": "Jessica Steele",
+      "price": 26.49,
+      "year": 1988,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL3845101W",
+      "pages": 189,
+      "isbn": "0263129462",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol3498845w",
+      "title": "Reluctant Wife",
+      "author": "Lindsay Armstrong",
+      "price": 27.86,
+      "year": 1987,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL3498845W",
+      "pages": 189,
+      "isbn": "0263757773",
+      "categories": [
+        "romance"
+      ]
+    },
+    {
+      "id": "ol-ol17797130w",
+      "title": "A Gentleman in Moscow",
+      "author": "Amor Towles",
+      "price": 29.23,
+      "year": 2016,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL17797130W",
+      "pages": 511,
+      "isbn": "9780735221673",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol18012166w",
+      "title": "Circe",
+      "author": "Madeline Miller",
+      "price": 9.6,
+      "year": 2018,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL18012166W",
+      "pages": 404,
+      "isbn": "9786053759584",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol38495w",
+      "title": "Quicksilver",
+      "author": "Neal Stephenson",
+      "price": 10.97,
+      "year": 2003,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL38495W",
+      "pages": 936,
+      "isbn": "9780099410683",
+      "categories": [
+        "adventure",
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol40879w",
+      "title": "Blood Meridian",
+      "author": "Cormac McCarthy",
+      "price": 12.34,
+      "year": 1985,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL40879W",
+      "pages": 354,
+      "isbn": "1299035663",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol21435w",
+      "title": "Redeeming Love",
+      "author": "Francine Rivers",
+      "price": 13.71,
+      "year": 1991,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL21435W",
+      "pages": 474,
+      "isbn": "9781782640691",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol17795349w",
+      "title": "Homegoing",
+      "author": "Yaa Gyasi",
+      "price": 15.08,
+      "year": 2016,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL17795349W",
+      "pages": 320,
+      "isbn": "9780241980446",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol17619932w",
+      "title": "The Underground Railroad",
+      "author": "Colson Whitehead",
+      "price": 16.45,
+      "year": 2000,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL17619932W",
+      "pages": 378,
+      "isbn": "9781945540967",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol20796936w",
+      "title": "The Invisible Life of Addie LaRue",
+      "author": "V. E. Schwab",
+      "price": 17.82,
+      "year": 2015,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL20796936W",
+      "pages": 504,
+      "isbn": "9781250793973",
+      "categories": [
+        "fantasy",
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol2746369w",
+      "title": "The Clan of the Cave Bear",
+      "author": "Jean M. Auel",
+      "price": 19.19,
+      "year": 1900,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL2746369W",
+      "pages": 524,
+      "isbn": "902742196X",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol16509148w",
+      "title": "The Song of Achilles",
+      "author": "Madeline Miller",
+      "price": 20.56,
+      "year": 2011,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL16509148W",
+      "pages": 386,
+      "isbn": "9788564850378",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol10834w",
+      "title": "Das Parfum",
+      "author": "Patrick Süskind",
+      "price": 21.93,
+      "year": 1985,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL10834W",
+      "pages": 263,
+      "isbn": "0241119197",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol3261155w",
+      "title": "Outlander",
+      "author": "Diana Gabaldon",
+      "price": 23.3,
+      "year": 1991,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL3261155W",
+      "pages": 718,
+      "isbn": "9780553714531",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol134601w",
+      "title": "Lonesome Dove",
+      "author": "Larry McMurtry",
+      "price": 24.67,
+      "year": 1985,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL134601W",
+      "pages": 945,
+      "isbn": "9780330294058",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol1926995w",
+      "title": "The Palace of Illusions",
+      "author": "Chitra Banerjee Divakaruni",
+      "price": 26.04,
+      "year": 2008,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL1926995W",
+      "pages": 372,
+      "isbn": "9780307472496",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol23286w",
+      "title": "The Last Kingdom",
+      "author": "Bernard Cornwell",
+      "price": 27.41,
+      "year": 2004,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL23286W",
+      "pages": 474,
+      "isbn": "9780060759254",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol2746372w",
+      "title": "The Mammoth Hunters",
+      "author": "Jean M. Auel, J.M. Auel",
+      "price": 28.78,
+      "year": 1611,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL2746372W",
+      "pages": 719,
+      "isbn": "2744155373",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol675834w",
+      "title": "alias Grace",
+      "author": "Margaret Atwood",
+      "price": 9.15,
+      "year": 1996,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL675834W",
+      "pages": 552,
+      "isbn": "9780385475716",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol152322w",
+      "title": "Almost Heaven",
+      "author": "Judith McNaught",
+      "price": 10.52,
+      "year": 1990,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL152322W",
+      "pages": 544,
+      "isbn": "0552138266",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol2386305w",
+      "title": "Il Gattopardo",
+      "author": "Giuseppe Tomasi di Lampedusa",
+      "price": 11.89,
+      "year": 1958,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL2386305W",
+      "pages": 282,
+      "isbn": "9780006540366",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol59383w",
+      "title": "The Flame and the Flower",
+      "author": "Kathleen E. Woodiwiss",
+      "price": 13.26,
+      "year": 1972,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL59383W",
+      "pages": 502,
+      "isbn": "9780061260445",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol4092569w",
+      "title": "Lady of Quality",
+      "author": "Georgette Heyer",
+      "price": 14.63,
+      "year": 1972,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL4092569W",
+      "pages": 284,
+      "isbn": "1407082388",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol4092689w",
+      "title": "Devil's Cub (Alastair-Audley #2)",
+      "author": "Georgette Heyer",
+      "price": 16.0,
+      "year": 1932,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL4092689W",
+      "pages": 288,
+      "isbn": "0553231219",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol59379w",
+      "title": "A Rose In Winter",
+      "author": "Kathleen E. Woodiwiss",
+      "price": 17.37,
+      "year": 1982,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL59379W",
+      "pages": 567,
+      "isbn": "0552123048",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol59384w",
+      "title": "Shanna",
+      "author": "Kathleen E. Woodiwiss",
+      "price": 18.74,
+      "year": 1977,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL59384W",
+      "pages": 666,
+      "isbn": "0861883861",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol137163w",
+      "title": "The Dream Within",
+      "author": "Barbara Cartland",
+      "price": 20.11,
+      "year": 1947,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL137163W",
+      "pages": 317,
+      "isbn": "0099063506",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol20901884w",
+      "title": "The Things We Leave Unfinished",
+      "author": "Rebecca Yarros",
+      "price": 21.48,
+      "year": 2021,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL20901884W",
+      "pages": 424,
+      "isbn": "1682815668",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol76578w",
+      "title": "Witch Wood",
+      "author": "John Buchan",
+      "price": 22.85,
+      "year": 1927,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL76578W",
+      "pages": 344,
+      "isbn": "0340179503",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol36287w",
+      "title": "Le Comte de Monte-Cristo",
+      "author": "Alexandre Dumas",
+      "price": 24.22,
+      "year": 1830,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL36287W",
+      "pages": 608,
+      "isbn": "9781950103058",
+      "categories": [
+        "adventure",
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol8464993w",
+      "title": "The Viscount Who Loved Me",
+      "author": "Julia Quinn",
+      "price": 25.59,
+      "year": 2000,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL8464993W",
+      "pages": 392,
+      "isbn": "006313862X",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol5731542w",
+      "title": "Half of a Yellow Sun",
+      "author": "Chimamanda Ngozi Adichie",
+      "price": 26.96,
+      "year": 2006,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL5731542W",
+      "pages": 500,
+      "isbn": "1400095204",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol16478203w",
+      "title": "The Masqueraders",
+      "author": "Georgette Heyer",
+      "price": 28.33,
+      "year": 1928,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL16478203W",
+      "pages": 288,
+      "isbn": "9780099476436",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol551015w",
+      "title": "Fingersmith",
+      "author": "Sarah Waters",
+      "price": 29.7,
+      "year": 2002,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL551015W",
+      "pages": 560,
+      "isbn": "9780748105199",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol77775w",
+      "title": "The blue castle",
+      "author": "Lucy Maud Montgomery",
+      "price": 10.07,
+      "year": 1926,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL77775W",
+      "pages": 257,
+      "isbn": "1081288663",
+      "categories": [
+        "children",
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol4092688w",
+      "title": "Bath Tangle",
+      "author": "Georgette Heyer",
+      "price": 11.44,
+      "year": 1955,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL4092688W",
+      "pages": 327,
+      "isbn": "0373836112",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol482454w",
+      "title": "Cloud Atlas",
+      "author": "David Mitchell",
+      "price": 12.81,
+      "year": 2004,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL482454W",
+      "pages": 544,
+      "isbn": "9781399725996",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol1807144w",
+      "title": "Kane & Abel",
+      "author": "Jeffrey Archer",
+      "price": 14.18,
+      "year": 1979,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL1807144W",
+      "pages": 545,
+      "isbn": "2277221090",
+      "categories": [
+        "historicalFiction",
+        "thriller"
+      ]
+    },
+    {
+      "id": "ol-ol1855944w",
+      "title": "Atonement",
+      "author": "Ian McEwan",
+      "price": 15.55,
+      "year": 2001,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL1855944W",
+      "pages": 392,
+      "isbn": "0307388840",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol26949w",
+      "title": "The Lion's Lady",
+      "author": "Julie Garwood",
+      "price": 16.92,
+      "year": 1988,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL26949W",
+      "pages": 360,
+      "isbn": "1469261367",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol1914022w",
+      "title": "The Pillars of the Earth",
+      "author": "Ken Follett",
+      "price": 18.29,
+      "year": 1989,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL1914022W",
+      "pages": 1040,
+      "isbn": "0688046592",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol152331w",
+      "title": "Once and Always",
+      "author": "Judith McNaught",
+      "price": 19.66,
+      "year": 1987,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL152331W",
+      "pages": 400,
+      "isbn": "8497936701",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol8193416w",
+      "title": "The Picture of Dorian Gray",
+      "author": "Oscar Wilde",
+      "price": 21.03,
+      "year": 1890,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL8193416W",
+      "pages": 246,
+      "isbn": "9780486278070",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol76588w",
+      "title": "Midwinter",
+      "author": "John Buchan",
+      "price": 22.4,
+      "year": 1923,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL76588W",
+      "pages": 261,
+      "isbn": "9781977623164",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol26935w",
+      "title": "Rebellious Desire",
+      "author": "Julie Garwood",
+      "price": 23.77,
+      "year": 1986,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL26935W",
+      "pages": 356,
+      "isbn": "0816153930",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol468431w",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "price": 25.14,
+      "year": 1920,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL468431W",
+      "pages": 187,
+      "isbn": "9781081296049",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol7923819w",
+      "title": "The Day of the Jackal",
+      "author": "Frederick Forsyth",
+      "price": 26.51,
+      "year": 1971,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL7923819W",
+      "pages": 416,
+      "isbn": "9788497930468",
+      "categories": [
+        "historicalFiction",
+        "thriller"
+      ]
+    },
+    {
+      "id": "ol-ol14911626w",
+      "title": "Anathem",
+      "author": "Neal Stephenson",
+      "price": 27.88,
+      "year": 2008,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL14911626W",
+      "pages": 937,
+      "isbn": "0061701327",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol152332w",
+      "title": "Whitney, My Love",
+      "author": "Judith McNaught",
+      "price": 29.25,
+      "year": 1985,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL152332W",
+      "pages": 544,
+      "isbn": "0727816942",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol4092675w",
+      "title": "Friday's Child",
+      "author": "Georgette Heyer",
+      "price": 9.62,
+      "year": 1944,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL4092675W",
+      "pages": 376,
+      "isbn": "0399103279",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol3261123w",
+      "title": "The Fiery Cross",
+      "author": "Diana Gabaldon",
+      "price": 10.99,
+      "year": 1994,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL3261123W",
+      "pages": 992,
+      "isbn": "9780385336765",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol1856675w",
+      "title": "Memoirs of a Geisha",
+      "author": "Arthur Golden",
+      "price": 12.36,
+      "year": 1997,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL1856675W",
+      "pages": 512,
+      "isbn": "9789867088000",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol36861w",
+      "title": "Les trois Mousquetaires",
+      "author": "Alexandre Dumas",
+      "price": 13.73,
+      "year": 1844,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL36861W",
+      "pages": 555,
+      "isbn": "9789999053129",
+      "categories": [
+        "adventure",
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol62979w",
+      "title": "The Sun Also Rises",
+      "author": "Ernest Hemingway",
+      "price": 15.1,
+      "year": 1926,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL62979W",
+      "pages": 248,
+      "isbn": "8408010093",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol59382w",
+      "title": "The Wolf and the Dove",
+      "author": "Kathleen E. Woodiwiss",
+      "price": 16.47,
+      "year": 1974,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL59382W",
+      "pages": 508,
+      "isbn": "555268124X",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol20668662w",
+      "title": "Palace of Illusions",
+      "author": "Chitra Banerjee Divakaruni",
+      "price": 17.84,
+      "year": 2008,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL20668662W",
+      "pages": 384,
+      "isbn": "1400096200",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol77757w",
+      "title": "Rilla of Ingleside",
+      "author": "Lucy Maud Montgomery",
+      "price": 19.21,
+      "year": 1920,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL77757W",
+      "pages": 284,
+      "isbn": "9781979137959",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol5703422w",
+      "title": "Jonathan Strange and Mr. Norrell",
+      "author": "Susanna Clarke",
+      "price": 20.58,
+      "year": 2001,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL5703422W",
+      "pages": 864,
+      "isbn": "9753295596",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol18020192w",
+      "title": "The Hired Girl",
+      "author": "Laura Amy Schlitz",
+      "price": 21.95,
+      "year": 2015,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL18020192W",
+      "pages": 400,
+      "isbn": "0763679437",
+      "categories": [
+        "children",
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol66554w",
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "price": 23.32,
+      "year": 1813,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL66554W",
+      "pages": 351,
+      "isbn": "9781070523057",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol17635834w",
+      "title": "Lincoln in the Bardo",
+      "author": "George Saunders, Amir Tsukerman",
+      "price": 24.69,
+      "year": 2017,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL17635834W",
+      "pages": 411,
+      "isbn": "8432235342",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol20759125w",
+      "title": "Mexican Gothic",
+      "author": "Silvia Moreno-Garcia",
+      "price": 26.06,
+      "year": 2020,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL20759125W",
+      "pages": 352,
+      "isbn": "1663634262",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol17929039w",
+      "title": "The Seven Deaths of Evelyn Hardcastle",
+      "author": "Stuart Turton",
+      "price": 27.43,
+      "year": 2018,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL17929039W",
+      "pages": 480,
+      "isbn": "1432857924",
+      "categories": [
+        "historicalFiction",
+        "thriller"
+      ]
+    },
+    {
+      "id": "ol-ol19075624w",
+      "title": "Nevernight",
+      "author": "Jay Kristoff",
+      "price": 28.8,
+      "year": 2016,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL19075624W",
+      "pages": 699,
+      "isbn": "978-3596297580",
+      "categories": [
+        "fantasy",
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol26952w",
+      "title": "The Wedding",
+      "author": "Julie Garwood",
+      "price": 9.17,
+      "year": 1996,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL26952W",
+      "pages": 377,
+      "isbn": "9780671578930",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol1858668w",
+      "title": "Wide Sargasso Sea",
+      "author": "Jean Rhys",
+      "price": 10.54,
+      "year": 1966,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL1858668W",
+      "pages": 189,
+      "isbn": "9780785940838",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol318479w",
+      "title": "Train to Pakistan",
+      "author": "Khushwant Singh",
+      "price": 11.91,
+      "year": 1956,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL318479W",
+      "pages": 206,
+      "isbn": "0802132219",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol891786w",
+      "title": "Things Fall Apart",
+      "author": "Chinua Achebe",
+      "price": 13.28,
+      "year": 1958,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL891786W",
+      "pages": 192,
+      "isbn": "9780679446231",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol1388028w",
+      "title": "The Once and Future King",
+      "author": "T. H. White",
+      "price": 14.65,
+      "year": 1939,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL1388028W",
+      "pages": 654,
+      "isbn": "0006153100",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol3261150w",
+      "title": "Drums of Autumn",
+      "author": "Diana Gabaldon",
+      "price": 16.02,
+      "year": 1997,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL3261150W",
+      "pages": 928,
+      "isbn": "9780770427757",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol32466w",
+      "title": "A Christmas Carol",
+      "author": "Charles Dickens",
+      "price": 17.39,
+      "year": 1843,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL32466W",
+      "pages": 114,
+      "isbn": "9781718895270",
+      "categories": [
+        "children",
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol46873w",
+      "title": "Eaters of the Dead",
+      "author": "Michael Crichton",
+      "price": 18.76,
+      "year": 1976,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL46873W",
+      "pages": 220,
+      "isbn": "2266086650",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol16520879w",
+      "title": "L'amica geniale",
+      "author": "Elena Ferrante",
+      "price": 20.13,
+      "year": 2011,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL16520879W",
+      "pages": 336,
+      "isbn": "8525060607",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol15563527w",
+      "title": "The Double Wager",
+      "author": "Mary Balogh, Asha Hossain",
+      "price": 21.5,
+      "year": 1985,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL15563527W",
+      "pages": 112,
+      "isbn": "0451136179",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol1963316w",
+      "title": "The Terror",
+      "author": "Dan Simmons",
+      "price": 22.87,
+      "year": 2007,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL1963316W",
+      "pages": 770,
+      "isbn": "0316003867",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol19623241w",
+      "title": "The City of Brass",
+      "author": "Shannon A. Chakraborty",
+      "price": 24.24,
+      "year": 2017,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL19623241W",
+      "pages": 544,
+      "isbn": "9780062690951",
+      "categories": [
+        "fantasy",
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol19661009w",
+      "title": "The Tattooist of Auschwitz",
+      "author": "Heather Morris, Heather Morris, Morris, Heather teacher.",
+      "price": 25.61,
+      "year": 2018,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL19661009W",
+      "pages": 304,
+      "isbn": "0062860941",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol3261142w",
+      "title": "A Breath of Snow and Ashes",
+      "author": "Diana Gabaldon",
+      "price": 26.98,
+      "year": 1992,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL3261142W",
+      "pages": 1200,
+      "isbn": "9780770427993",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol14920304w",
+      "title": "The Obedient Bride",
+      "author": "Mary Balogh, Asha Hossain",
+      "price": 28.35,
+      "year": 1989,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL14920304W",
+      "pages": 223,
+      "isbn": "9780451159625",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol8702048w",
+      "title": "Master and Commander",
+      "author": "Patrick O'Brian",
+      "price": 29.72,
+      "year": 1969,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL8702048W",
+      "pages": 412,
+      "isbn": "9780007255832",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol53994w",
+      "title": "The Prince and the Pauper",
+      "author": "Mark Twain",
+      "price": 10.09,
+      "year": 1881,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL53994W",
+      "pages": 256,
+      "isbn": "9798621241971",
+      "categories": [
+        "adventure",
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol36371w",
+      "title": "Le roman du masque de fer",
+      "author": "Alexandre Dumas",
+      "price": 11.46,
+      "year": 1600,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL36371W",
+      "pages": 485,
+      "isbn": "9781958943632",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol8164704w",
+      "title": "The Undaunted Bride",
+      "author": "Miranda Cameron",
+      "price": 12.83,
+      "year": 1987,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL8164704W",
+      "pages": 222,
+      "isbn": "9780451147448",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol554620w",
+      "title": "The Duke and I",
+      "author": "Julia Quinn",
+      "price": 14.2,
+      "year": 2000,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL554620W",
+      "pages": 432,
+      "isbn": "9780749907730",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol213266w",
+      "title": "Nine Coaches Waiting",
+      "author": "Mary Stewart",
+      "price": 15.57,
+      "year": 1958,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL213266W",
+      "pages": 342,
+      "isbn": "9780340014394",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol61867w",
+      "title": "The Last Days of Pompeii",
+      "author": "Edward Bulwer Lytton, Baron Lytton",
+      "price": 16.94,
+      "year": 1800,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL61867W",
+      "pages": 412,
+      "isbn": "9798695744453",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol74504w",
+      "title": "White Fang",
+      "author": "Jack London",
+      "price": 18.31,
+      "year": 1905,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL74504W",
+      "pages": 238,
+      "isbn": "9780141305394",
+      "categories": [
+        "children",
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol4092578w",
+      "title": "The Nonesuch",
+      "author": "Georgette Heyer",
+      "price": 19.68,
+      "year": 1962,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL4092578W",
+      "pages": 300,
+      "isbn": "0373834446",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol4092673w",
+      "title": "The Unknown Ajax",
+      "author": "Georgette Heyer",
+      "price": 21.05,
+      "year": 1959,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL4092673W",
+      "pages": 352,
+      "isbn": "0749304529",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol59048w",
+      "title": "The Remains of the Day",
+      "author": "Kazuo Ishiguro",
+      "price": 22.42,
+      "year": 1989,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL59048W",
+      "pages": 253,
+      "isbn": "5699215530",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol23272w",
+      "title": "The Winter King",
+      "author": "Bernard Cornwell",
+      "price": 23.79,
+      "year": 1995,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL23272W",
+      "pages": 434,
+      "isbn": "0312144474",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol863808w",
+      "title": "Ivanhoe",
+      "author": "Sir Walter Scott",
+      "price": 25.16,
+      "year": 1800,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL863808W",
+      "pages": 488,
+      "isbn": "1448191602",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol307195w",
+      "title": "Rumah Kaca",
+      "author": "Pramoedya Ananta Toer",
+      "price": 26.53,
+      "year": 1975,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL307195W",
+      "pages": 359,
+      "isbn": "3895021687",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol80181w",
+      "title": "Birdsong",
+      "author": "Sebastian Faulks",
+      "price": 27.9,
+      "year": 1993,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL80181W",
+      "pages": 496,
+      "isbn": "3442443784",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol16821606w",
+      "title": "All the Light We Cannot See",
+      "author": "Anthony Doerr",
+      "price": 29.27,
+      "year": 2014,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL16821606W",
+      "pages": 544,
+      "isbn": "9781476746593",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol67334w",
+      "title": "Die Blechtrommel",
+      "author": "Günter Grass",
+      "price": 9.64,
+      "year": 1959,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL67334W",
+      "pages": 591,
+      "isbn": "0679420339",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol2385455w",
+      "title": "The Source",
+      "author": "James A. Michener",
+      "price": 11.01,
+      "year": 1900,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL2385455W",
+      "pages": 1039,
+      "isbn": "9780394582818",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol3261154w",
+      "title": "Voyager",
+      "author": "Diana Gabaldon",
+      "price": 12.38,
+      "year": 1994,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL3261154W",
+      "pages": 1024,
+      "isbn": "9782258061842",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol258416w",
+      "title": "На Дрини ћуприја (Na Drini ćuprija)",
+      "author": "Ivo Andrić",
+      "price": 13.75,
+      "year": 1946,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL258416W",
+      "pages": 378,
+      "isbn": "9780048230171",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol5856511w",
+      "title": "The Historian",
+      "author": "Elizabeth Kostova",
+      "price": 15.12,
+      "year": 2005,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL5856511W",
+      "pages": 661,
+      "isbn": "9781594830372",
+      "categories": [
+        "historicalFiction"
+      ]
+    },
+    {
+      "id": "ol-ol27696982w",
+      "title": "The Dragonet Prophecy",
+      "author": "Tui T. Sutherland",
+      "price": 16.49,
+      "year": 2012,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL27696982W",
+      "pages": 320,
+      "isbn": "9781546138778",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol1099513w",
+      "title": "Voyage au Centre de la Terre",
+      "author": "Jules Verne",
+      "price": 17.86,
+      "year": 1867,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL1099513W",
+      "pages": 244,
+      "isbn": "0938819178",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol1948704w",
+      "title": "Five on a Treasure Island",
+      "author": "Enid Blyton",
+      "price": 19.23,
+      "year": 1942,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL1948704W",
+      "pages": 188,
+      "isbn": "9780340704004",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol20780974w",
+      "title": "The Tower of Nero",
+      "author": "Rick Riordan",
+      "price": 20.6,
+      "year": 2020,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL20780974W",
+      "pages": 416,
+      "isbn": "9573289652",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol492646w",
+      "title": "The Sea of Monsters",
+      "author": "Rick Riordan",
+      "price": 21.97,
+      "year": 2005,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL492646W",
+      "pages": 282,
+      "isbn": "0439027020",
+      "categories": [
+        "adventure",
+        "children"
+      ]
+    },
+    {
+      "id": "ol-ol20121596w",
+      "title": "The Magic of the Lost Temple",
+      "author": "Sudha Murti",
+      "price": 23.34,
+      "year": 2015,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL20121596W",
+      "pages": 164,
+      "isbn": "014333316X",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol17714887w",
+      "title": "Neverseen",
+      "author": "Shannon Messenger",
+      "price": 24.71,
+      "year": 2015,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL17714887W",
+      "pages": 680,
+      "isbn": "1481432303",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol17843058w",
+      "title": "Winter Turning",
+      "author": "Tui T. Sutherland",
+      "price": 26.08,
+      "year": 2015,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL17843058W",
+      "pages": 336,
+      "isbn": "9780545685399",
+      "categories": [
+        "adventure",
+        "children"
+      ]
+    },
+    {
+      "id": "ol-ol16833236w",
+      "title": "The Hidden Kingdom",
+      "author": "Tui Sutherland",
+      "price": 27.45,
+      "year": 2012,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL16833236W",
+      "pages": 336,
+      "isbn": "1484423682",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol17455355w",
+      "title": "Sign of the Moon",
+      "author": "Erin Hunter",
+      "price": 28.82,
+      "year": 2011,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL17455355W",
+      "pages": 355,
+      "isbn": "8382030955",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol84924w",
+      "title": "Deep Six",
+      "author": "Clive Cussler",
+      "price": 9.19,
+      "year": 1984,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL84924W",
+      "pages": 470,
+      "isbn": "9788324104383",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol17081843w",
+      "title": "Il Fate del Nevi",
+      "author": "Elisabetta Dami",
+      "price": 10.56,
+      "year": 2013,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL17081843W",
+      "pages": 384,
+      "isbn": "9780545656054",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol5714309w",
+      "title": "Outcast",
+      "author": "Erin Hunter",
+      "price": 11.93,
+      "year": 2008,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL5714309W",
+      "pages": 355,
+      "isbn": "9781094028460",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol1948670w",
+      "title": "Five Go Adventuring Again",
+      "author": "Enid Blyton",
+      "price": 13.3,
+      "year": 1943,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL1948670W",
+      "pages": 191,
+      "isbn": "9798674783121",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol5848457w",
+      "title": "The Mysterious Benedict Society (The Mysterious Benedict Society #1)",
+      "author": "Trenton Lee Stewart",
+      "price": 14.67,
+      "year": 2007,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL5848457W",
+      "pages": 499,
+      "isbn": "0316045500",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol43271781w",
+      "title": "Darkstalker",
+      "author": "Tui T. Sutherland",
+      "price": 16.04,
+      "year": 2016,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL43271781W",
+      "pages": 366,
+      "isbn": "0606411356",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol1064277w",
+      "title": "Arsène Lupin, gentleman-cambrioleur",
+      "author": "Maurice Leblanc",
+      "price": 17.41,
+      "year": 1907,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL1064277W",
+      "pages": 211,
+      "isbn": "9788413375809",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol2459837w",
+      "title": "Swallows and Amazons",
+      "author": "Arthur Michell Ransome",
+      "price": 18.78,
+      "year": 1930,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL2459837W",
+      "pages": 362,
+      "isbn": "0397300158",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol19737574w",
+      "title": "Restore me",
+      "author": "Tahereh Mafi",
+      "price": 20.15,
+      "year": 2018,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL19737574W",
+      "pages": 442,
+      "isbn": "9780008731229",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol455327w",
+      "title": "Lord of the Flies",
+      "author": "William Golding",
+      "price": 21.52,
+      "year": 1954,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL455327W",
+      "pages": 243,
+      "isbn": "9781417711567",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol84898w",
+      "title": "Inca Gold",
+      "author": "Clive Cussler",
+      "price": 22.89,
+      "year": 1994,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL84898W",
+      "pages": 597,
+      "isbn": "9780816174447",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol17844203w",
+      "title": "Dog Man and Cat Kid",
+      "author": "Dav Pilkey, George Beard, Harold Hutchins",
+      "price": 24.26,
+      "year": 2017,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL17844203W",
+      "pages": 256,
+      "isbn": "9780606411622",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol468661w",
+      "title": "The Miraculous Journey of Edward Tulane",
+      "author": "Kate DiCamillo",
+      "price": 25.63,
+      "year": 2000,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL468661W",
+      "pages": 200,
+      "isbn": "9780307245953",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol1948513w",
+      "title": "Five Go to Smuggler's Top",
+      "author": "Enid Blyton",
+      "price": 27.0,
+      "year": 1945,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL1948513W",
+      "pages": 190,
+      "isbn": "9782012011496",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol5337363w",
+      "title": "School's Out Forever",
+      "author": "James Patterson",
+      "price": 28.37,
+      "year": 2006,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL5337363W",
+      "pages": 413,
+      "isbn": "9780759575035",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol270887w",
+      "title": "The Book Of Three",
+      "author": "Lloyd Alexander",
+      "price": 29.74,
+      "year": 1964,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL270887W",
+      "pages": 217,
+      "isbn": "9781250050601",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol17817705w",
+      "title": "The Ship of the Dead",
+      "author": "Rick Riordan",
+      "price": 10.11,
+      "year": 2017,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL17817705W",
+      "pages": 448,
+      "isbn": "9781423160939",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol19969194w",
+      "title": "Il Fate del Lago",
+      "author": "Elisabetta Dami",
+      "price": 11.48,
+      "year": 2012,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL19969194W",
+      "pages": 307,
+      "isbn": "0545556880",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol5714304w",
+      "title": "The Sight",
+      "author": "Erin Hunter",
+      "price": 12.85,
+      "year": 2007,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL5714304W",
+      "pages": 351,
+      "isbn": "9798855061314",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol84919w",
+      "title": "Treasure",
+      "author": "Clive Cussler",
+      "price": 14.22,
+      "year": 1988,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL84919W",
+      "pages": 608,
+      "isbn": "8477300755",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol5714289w",
+      "title": "Fire and Ice",
+      "author": "Erin Hunter",
+      "price": 15.59,
+      "year": 2003,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL5714289W",
+      "pages": 344,
+      "isbn": "9788382033014",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol167174w",
+      "title": "The Angel Experiment",
+      "author": "James Patterson",
+      "price": 16.96,
+      "year": 2001,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL167174W",
+      "pages": 432,
+      "isbn": "0759514186",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol1794662w",
+      "title": "The Cat of Bubastes",
+      "author": "G. A. Henty",
+      "price": 18.33,
+      "year": 1888,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL1794662W",
+      "pages": 266,
+      "isbn": "1547148357",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol5714273w",
+      "title": "Fading Echoes",
+      "author": "Erin Hunter",
+      "price": 19.7,
+      "year": 2010,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL5714273W",
+      "pages": 384,
+      "isbn": "9781094116488",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol16529186w",
+      "title": "The Last Hope",
+      "author": "Erin Hunter",
+      "price": 21.07,
+      "year": 2012,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL16529186W",
+      "pages": 400,
+      "isbn": "9780062382634",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol20523543w",
+      "title": "The hidden kingdom [graphic novel]",
+      "author": "Barry Deutsch, Tui T. Sutherland",
+      "price": 22.44,
+      "year": 2000,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL20523543W",
+      "pages": 260,
+      "isbn": "1338344064",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol19665944w",
+      "title": "The Poison Jungle",
+      "author": "Tui T. Sutherland",
+      "price": 23.81,
+      "year": 2019,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL19665944W",
+      "pages": 336,
+      "isbn": "1338883313",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol17634924w",
+      "title": "The Hammer of Thor",
+      "author": "Rick Riordan",
+      "price": 25.18,
+      "year": 2016,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL17634924W",
+      "pages": 480,
+      "isbn": "9780141342542",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol20016586w",
+      "title": "Escaping Peril",
+      "author": "Tui T. Sutherland",
+      "price": 26.55,
+      "year": 2015,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL20016586W",
+      "pages": 312,
+      "isbn": "9788366712492",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol5714308w",
+      "title": "Dark River",
+      "author": "Erin Hunter",
+      "price": 27.92,
+      "year": 2007,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL5714308W",
+      "pages": 322,
+      "isbn": "9780060892050",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol14906959w",
+      "title": "Eclipse",
+      "author": "Erin Hunter",
+      "price": 29.29,
+      "year": 2008,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL14906959W",
+      "pages": 360,
+      "isbn": "9780606071345",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol1949942w",
+      "title": "The Famous Five",
+      "author": "Enid Blyton",
+      "price": 9.66,
+      "year": 1981,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL1949942W",
+      "pages": 423,
+      "isbn": "2830202708",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol46913w",
+      "title": "Congo",
+      "author": "Michael Crichton",
+      "price": 11.03,
+      "year": 1980,
+      "coverId": "1984",
+      "coverTone": "red",
+      "sourceId": "/works/OL46913W",
+      "pages": 348,
+      "isbn": "0712676058",
+      "categories": [
+        "adventure",
+        "thriller"
+      ]
+    },
+    {
+      "id": "ol-ol34025404w",
+      "title": "The Chalice of the Gods",
+      "author": "Rick Riordan",
+      "price": 12.4,
+      "year": 2023,
+      "coverId": "el-principito",
+      "coverTone": "gold",
+      "sourceId": "/works/OL34025404W",
+      "pages": 284,
+      "isbn": "8367071778",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol84866w",
+      "title": "Atlantis Found",
+      "author": "Clive Cussler",
+      "price": 13.77,
+      "year": 1999,
+      "coverId": "don-quijote",
+      "coverTone": "sand",
+      "sourceId": "/works/OL84866W",
+      "pages": 544,
+      "isbn": "9782253173014",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol24034w",
+      "title": "Treasure Island",
+      "author": "Robert Louis Stevenson",
+      "price": 15.14,
+      "year": 1880,
+      "coverId": "rayuela",
+      "coverTone": "violet",
+      "sourceId": "/works/OL24034W",
+      "pages": 250,
+      "isbn": "1536928461",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol265501w",
+      "title": "Into the Wild",
+      "author": "Erin Hunter",
+      "price": 16.51,
+      "year": 2003,
+      "coverId": "cien-anos-de-soledad",
+      "coverTone": "ochre",
+      "sourceId": "/works/OL265501W",
+      "pages": 295,
+      "isbn": "9518844607",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol27675460w",
+      "title": "The Dark Secret",
+      "author": "Tui T. Sutherland",
+      "price": 17.88,
+      "year": 2013,
+      "coverId": "la-sombra-del-viento",
+      "coverTone": "blue",
+      "sourceId": "/works/OL27675460W",
+      "pages": 302,
+      "isbn": "9781484439616",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol14906962w",
+      "title": "Sunrise",
+      "author": "Erin Hunter",
+      "price": 19.25,
+      "year": 2009,
+      "coverId": "el-nombre-de-la-rosa",
+      "coverTone": "green",
+      "sourceId": "/works/OL14906962W",
+      "pages": 355,
+      "isbn": "9788418174056",
+      "categories": [
+        "adventure"
+      ]
+    },
+    {
+      "id": "ol-ol2021953w",
+      "title": "Robin Hood",
+      "author": "Howard Pyle",
+      "price": 20.62,
+      "year": 1883,
+      "coverId": "orgullo-y-prejuicio",
+      "coverTone": "rose",
+      "sourceId": "/works/OL2021953W",
+      "pages": 254,
+      "isbn": "9781080152339",
+      "categories": [
+        "adventure",
+        "children"
+      ]
+    }
+  ]
+}

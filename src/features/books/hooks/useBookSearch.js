@@ -1,20 +1,13 @@
 import { useMemo } from 'react'
-
-function normalize(value) {
-  return value
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLocaleLowerCase()
-    .trim()
-}
+import normalizeText from '@/utils/normalizeText.js'
 
 function useBookSearch(books, query) {
   return useMemo(() => {
-    const normalizedQuery = normalize(query)
+    const normalizedQuery = normalizeText(query)
 
     if (!normalizedQuery) return books
 
-    return books.filter((book) => normalize(book.title).includes(normalizedQuery))
+    return books.filter((book) => normalizeText(book.title).includes(normalizedQuery))
   }, [books, query])
 }
 
