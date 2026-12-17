@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { render, screen, within } from '@testing-library/react'
+import { fireEvent, render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { MemoryRouter } from 'react-router-dom'
 import AppRouter from '@/app/router/AppRouter.jsx'
@@ -158,7 +158,7 @@ describe('flujo de catálogo y carrito', () => {
     const user = userEvent.setup()
     renderWithCart('/books/el-principito')
 
-    const quantity = await screen.findByRole('spinbutton', { name: 'Cantidad' })
+    const quantity = await screen.findByRole('textbox', { name: 'Cantidad' })
     await user.clear(quantity)
     await user.type(quantity, '5')
     await user.click(screen.getByRole('button', { name: /añadir al carrito/i }))
@@ -172,6 +172,18 @@ describe('flujo de catálogo y carrito', () => {
     expect(screen.getByLabelText('7 artículos en el carrito')).toBeInTheDocument()
     expect(within(cart).getByRole('group', { name: 'Cantidad de El principito' }))
       .toHaveTextContent('7')
+  })
+
+  it('solo acepta dígitos y limita la cantidad al stock disponible', async () => {
+    renderWithCart('/books/el-principito')
+
+    const quantity = await screen.findByRole('textbox', { name: 'Cantidad' })
+    fireEvent.change(quantity, { target: { value: '5+-' } })
+    expect(quantity).toHaveValue('5')
+
+    fireEvent.change(quantity, { target: { value: '99' } })
+    expect(quantity).toHaveValue('8')
+    expect(screen.getByRole('alert')).toHaveTextContent('El máximo disponible es 8 ejemplares.')
   })
 
   it('desactiva la compra cuando el libro está agotado', async () => {

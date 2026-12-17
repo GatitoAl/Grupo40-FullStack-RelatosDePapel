@@ -80,6 +80,8 @@
     "quantity": "Quantity",
     "quantityLimit_one": "You can add up to {{count}} more copy",
     "quantityLimit_other": "You can add up to {{count}} more copies",
+    "quantityMaxReached_one": "The maximum available is {{count}} copy.",
+    "quantityMaxReached_other": "The maximum available is {{count}} copies.",
     "increaseQuantity": "Increase quantity",
     "decreaseQuantity": "Decrease quantity",
     "descriptionUnavailable": "No description is available for this book.",
@@ -162,6 +164,25 @@
     },
     "paginationLabels": {
       "pagination": "Order pagination",
+      "firstPage": "First page",
+      "previousPage": "Previous",
+      "goToPage": "Page {{page}}",
+      "nextPage": "Next",
+      "lastPage": "Last page"
+    }
+  },
+  "orderDetail": {
+    "searchLabel": "Search books in this order",
+    "searchPlaceholder": "Title or author…",
+    "categoryLabel": "Filter by category",
+    "allCategories": "All categories",
+    "results_one": "{{count}} book in this order",
+    "results_other": "{{count}} books in this order",
+    "noResultsTitle": "No matching books",
+    "noResults": "Try another title, author, or category, or clear the filters.",
+    "clearFilters": "Clear filters",
+    "paginationLabels": {
+      "pagination": "Order books pagination",
       "firstPage": "First page",
       "previousPage": "Previous",
       "goToPage": "Page {{page}}",

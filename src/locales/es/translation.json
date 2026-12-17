@@ -80,6 +80,8 @@
     "quantity": "Cantidad",
     "quantityLimit_one": "Puedes añadir hasta {{count}} ejemplar más",
     "quantityLimit_other": "Puedes añadir hasta {{count}} ejemplares más",
+    "quantityMaxReached_one": "El máximo disponible es {{count}} ejemplar.",
+    "quantityMaxReached_other": "El máximo disponible es {{count}} ejemplares.",
     "increaseQuantity": "Aumentar cantidad",
     "decreaseQuantity": "Reducir cantidad",
     "descriptionUnavailable": "No hay una descripción disponible para este libro.",
@@ -162,6 +164,25 @@
     },
     "paginationLabels": {
       "pagination": "Paginación de pedidos",
+      "firstPage": "Primera página",
+      "previousPage": "Anterior",
+      "goToPage": "Página {{page}}",
+      "nextPage": "Siguiente",
+      "lastPage": "Última página"
+    }
+  },
+  "orderDetail": {
+    "searchLabel": "Buscar libros de este pedido",
+    "searchPlaceholder": "Título o autor…",
+    "categoryLabel": "Filtrar por categoría",
+    "allCategories": "Todas las categorías",
+    "results_one": "{{count}} libro en este pedido",
+    "results_other": "{{count}} libros en este pedido",
+    "noResultsTitle": "No hay libros que coincidan",
+    "noResults": "Prueba con otro título, autor o categoría, o limpia los filtros.",
+    "clearFilters": "Limpiar filtros",
+    "paginationLabels": {
+      "pagination": "Paginación de libros del pedido",
       "firstPage": "Primera página",
       "previousPage": "Anterior",
       "goToPage": "Página {{page}}",

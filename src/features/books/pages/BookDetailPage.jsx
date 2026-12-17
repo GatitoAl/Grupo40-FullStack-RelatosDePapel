@@ -14,8 +14,14 @@ function BookDetailPage() {
   const { addItem, items: cartItems, openCart } = useCart()
   const { getStock } = useInventory()
   const [addError, setAddError] = useState(false)
+  const [quantityLimitReached, setQuantityLimitReached] = useState(false)
   const [selectedQuantity, setSelectedQuantity] = useState('1')
   const book = getBookById(id)
+  const stock = book ? getStock(book.id) : 0
+  const cartQuantity = book
+    ? cartItems.find((item) => item.id === book.id)?.quantity ?? 0
+    : 0
+  const availableQuantity = Math.max(0, stock - cartQuantity)
 
   if (!book) {
     return (
@@ -28,21 +34,46 @@ function BookDetailPage() {
     )
   }
 
-  const stock = getStock(book.id)
-  const cartQuantity = cartItems.find((item) => item.id === book.id)?.quantity ?? 0
-  const availableQuantity = Math.max(0, stock - cartQuantity)
-  const requestedQuantity = Number(selectedQuantity)
+  const parsedQuantity = Number(selectedQuantity)
+  const boundedSelectedQuantity = selectedQuantity === ''
+    ? ''
+    : String(availableQuantity === 0
+      ? 1
+      : Number.isSafeInteger(parsedQuantity)
+        ? Math.min(availableQuantity, Math.max(1, parsedQuantity))
+        : 1)
+  const requestedQuantity = Number(boundedSelectedQuantity)
   const canAddQuantity = Number.isSafeInteger(requestedQuantity)
     && requestedQuantity >= 1
     && requestedQuantity <= availableQuantity
-  const quantityOutOfRange = Number.isSafeInteger(requestedQuantity)
-    && (requestedQuantity < 1 || requestedQuantity > availableQuantity)
   const returnTo = location.state?.returnTo ?? '/books'
 
   function changeQuantity(nextQuantity) {
     const validQuantity = Number.isSafeInteger(nextQuantity) ? nextQuantity : 1
     setSelectedQuantity(String(Math.min(availableQuantity, Math.max(1, validQuantity))))
     setAddError(false)
+    setQuantityLimitReached(false)
+  }
+
+  function handleQuantityChange(value) {
+    const digits = value.replace(/\D/g, '')
+    setAddError(false)
+
+    if (!digits) {
+      setSelectedQuantity('')
+      setQuantityLimitReached(false)
+      return
+    }
+
+    const quantity = Number(digits)
+    if (!Number.isSafeInteger(quantity) || quantity > availableQuantity) {
+      setSelectedQuantity(String(availableQuantity))
+      setQuantityLimitReached(true)
+      return
+    }
+
+    setSelectedQuantity(String(quantity))
+    setQuantityLimitReached(false)
   }
 
   return (
@@ -67,7 +98,6 @@ function BookDetailPage() {
               ? t('bookDetail.stockAvailable', { count: stock })
               : t('bookDetail.outOfStock')}
           </p>
-          {(addError || quantityOutOfRange) && <p role="alert">{t('bookDetail.stockLimit')}</p>}
           <p className="book-detail__description">
             {book.description?.[i18n.language === 'en' ? 'en' : 'es'] ?? t('bookDetail.descriptionUnavailable')}
           </p>
@@ -85,6 +115,12 @@ function BookDetailPage() {
               <dd>{book.isbn ?? '—'}</dd>
             </div>
           </dl>
+          {addError && <p className="book-detail__quantity-alert" role="alert">{t('bookDetail.stockLimit')}</p>}
+          {quantityLimitReached && (
+            <p className="book-detail__quantity-alert" role="alert">
+              {t('bookDetail.quantityMaxReached', { count: availableQuantity })}
+            </p>
+          )}
           <div className="book-detail__purchase">
             <label className="quantity-picker">
               <span>{t('bookDetail.quantity')}</span>
@@ -99,17 +135,19 @@ function BookDetailPage() {
                   −
                 </button>
                 <input
-                  type="number"
-                  min="1"
-                  max={availableQuantity}
-                  step="1"
-                  value={selectedQuantity}
+                  type="text"
+                  inputMode="numeric"
+                  pattern="[0-9]*"
+                  value={boundedSelectedQuantity}
                   aria-label={t('bookDetail.quantity')}
                   aria-describedby="book-quantity-limit"
+                  aria-invalid={selectedQuantity !== '' && !canAddQuantity}
                   disabled={availableQuantity === 0}
                   onChange={(event) => {
-                    setSelectedQuantity(event.target.value)
-                    setAddError(false)
+                    handleQuantityChange(event.target.value)
+                  }}
+                  onBlur={() => {
+                    if (availableQuantity > 0 && !canAddQuantity) changeQuantity(1)
                   }}
                 />
                 <button
@@ -135,6 +173,7 @@ function BookDetailPage() {
                 setAddError(!result.success)
                 if (result.success) {
                   setSelectedQuantity('1')
+                  setQuantityLimitReached(false)
                   openCart()
                 }
               }}

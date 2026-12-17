@@ -9,6 +9,7 @@ import InventoryProvider from '@/context/inventory/InventoryProvider.jsx'
 import initialInventory from '@/context/inventory/initialInventory.js'
 import OrdersProvider from '@/context/orders/OrdersProvider.jsx'
 import { mockUser } from '@/mocks/account.js'
+import books from '@/mocks/books.js'
 
 const cartItem = {
   id: 'el-principito',
@@ -134,6 +135,46 @@ describe('acceso, checkout y perfil', () => {
     expect(await screen.findByRole('heading', { name: /RDP-/i })).toBeInTheDocument()
     await interaction.click(screen.getByRole('link', { name: /volver a mis pedidos/i }))
     expect(screen.getByRole('searchbox', { name: 'Buscar en mis pedidos' })).toHaveValue('El principito')
+  })
+
+  it('busca, filtra y pagina los libros de un pedido', async () => {
+    const interaction = userEvent.setup()
+    const orderItems = books.slice(0, 6).map((book) => ({ ...book, quantity: 1 }))
+    const order = {
+      id: 'RDP-ORDER-DETAIL-TEST',
+      userId: mockUser.id,
+      date: '2026-12-17T12:00:00.000Z',
+      status: 'paid',
+      items: orderItems,
+      itemCount: orderItems.length,
+      total: orderItems.reduce((sum, item) => sum + item.price, 0),
+    }
+    window.localStorage.setItem(
+      `relatos-de-papel-orders:${mockUser.id}`,
+      JSON.stringify([order]),
+    )
+    renderFlow(`/profile/orders/${order.id}`, { user: mockUser })
+
+    expect(await screen.findByRole('heading', { name: orderItems[0].title })).toBeInTheDocument()
+    expect(screen.queryByRole('heading', { name: orderItems[5].title })).not.toBeInTheDocument()
+    await interaction.click(screen.getByRole('button', { name: 'Página 2' }))
+    expect(screen.getByRole('heading', { name: orderItems[5].title })).toBeInTheDocument()
+
+    await interaction.click(screen.getByRole('link', { name: orderItems[5].title, exact: true }))
+    await interaction.click(await screen.findByRole('link', { name: /volver al detalle del pedido/i }))
+    expect(screen.getByRole('heading', { name: orderItems[5].title })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Página 2' })).toHaveAttribute('aria-current', 'page')
+
+    const search = screen.getByRole('searchbox', { name: 'Buscar libros de este pedido' })
+    await interaction.type(search, orderItems[5].title)
+    expect(screen.getByRole('heading', { name: orderItems[5].title })).toBeInTheDocument()
+    expect(screen.getByText(/1 libro en este pedido/)).toBeInTheDocument()
+
+    await interaction.clear(search)
+    const category = screen.getByRole('combobox', { name: 'Filtrar por categoría' })
+    await interaction.selectOptions(category, orderItems[0].categories[0])
+    expect(category).toHaveValue(orderItems[0].categories[0])
+    expect(screen.getByRole('heading', { name: orderItems[0].title })).toBeInTheDocument()
   })
 
   it('no confirma una compra si el stock ya no alcanza', async () => {
