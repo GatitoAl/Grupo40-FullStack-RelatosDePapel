@@ -77,6 +77,11 @@
     "stockAvailable_other": "{{count}} ejemplares disponibles",
     "outOfStock": "Agotado",
     "stockLimit": "No puedes añadir más ejemplares: alcanzaste el stock disponible.",
+    "quantity": "Cantidad",
+    "quantityLimit_one": "Puedes añadir hasta {{count}} ejemplar más",
+    "quantityLimit_other": "Puedes añadir hasta {{count}} ejemplares más",
+    "increaseQuantity": "Aumentar cantidad",
+    "decreaseQuantity": "Reducir cantidad",
     "descriptionUnavailable": "No hay una descripción disponible para este libro.",
     "addToCart": "Añadir al carrito"
   },

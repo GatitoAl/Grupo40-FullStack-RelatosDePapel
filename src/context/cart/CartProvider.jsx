@@ -23,30 +23,30 @@ function CartProvider({ children, initialItems }) {
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify(items))
   }, [items])
 
-  const addItem = useCallback((book) => {
+  const addItem = useCallback((book, quantity = 1) => {
     const existing = items.find((item) => item.id === book.id)
     const currentQuantity = existing?.quantity ?? 0
     const availableStock = getStock(book.id)
 
-    if (currentQuantity >= availableStock) {
+    if (!Number.isSafeInteger(quantity) || quantity < 1 || currentQuantity + quantity > availableStock) {
       return { success: false, availableStock }
     }
 
     if (existing) {
       setItems((currentItems) =>
         currentItems.map((item) =>
-          item.id === book.id ? { ...item, quantity: item.quantity + 1 } : item,
+          item.id === book.id ? { ...item, quantity: item.quantity + quantity } : item,
         ),
       )
     } else {
       const { id, title, author, price, coverTone, coverId } = book
       setItems((currentItems) => [
         ...currentItems,
-        { id, title, author, price, coverTone, coverId, quantity: 1 },
+        { id, title, author, price, coverTone, coverId, quantity },
       ])
     }
 
-    return { success: true, availableStock: availableStock - currentQuantity - 1 }
+    return { success: true, availableStock: availableStock - currentQuantity - quantity }
   }, [getStock, items])
 
   const setQuantity = useCallback((id, quantity) => {

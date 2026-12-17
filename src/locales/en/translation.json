@@ -77,6 +77,11 @@
     "stockAvailable_other": "{{count}} copies available",
     "outOfStock": "Out of stock",
     "stockLimit": "You cannot add more copies because the available stock limit has been reached.",
+    "quantity": "Quantity",
+    "quantityLimit_one": "You can add up to {{count}} more copy",
+    "quantityLimit_other": "You can add up to {{count}} more copies",
+    "increaseQuantity": "Increase quantity",
+    "decreaseQuantity": "Decrease quantity",
     "descriptionUnavailable": "No description is available for this book.",
     "addToCart": "Add to cart"
   },

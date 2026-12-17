@@ -154,6 +154,26 @@ describe('flujo de catálogo y carrito', () => {
     expect(screen.getByLabelText('8 artículos en el carrito')).toBeInTheDocument()
   })
 
+  it('permite elegir la cantidad antes de añadir al carrito', async () => {
+    const user = userEvent.setup()
+    renderWithCart('/books/el-principito')
+
+    const quantity = await screen.findByRole('spinbutton', { name: 'Cantidad' })
+    await user.clear(quantity)
+    await user.type(quantity, '5')
+    await user.click(screen.getByRole('button', { name: /añadir al carrito/i }))
+
+    expect(screen.getByLabelText('5 artículos en el carrito')).toBeInTheDocument()
+    await user.clear(quantity)
+    await user.type(quantity, '2')
+    await user.click(screen.getByRole('button', { name: /añadir al carrito/i }))
+
+    const cart = screen.getByLabelText('Carrito compartido')
+    expect(screen.getByLabelText('7 artículos en el carrito')).toBeInTheDocument()
+    expect(within(cart).getByRole('group', { name: 'Cantidad de El principito' }))
+      .toHaveTextContent('7')
+  })
+
   it('desactiva la compra cuando el libro está agotado', async () => {
     renderWithCart('/books/el-principito', { ...initialInventory, 'el-principito': 0 })
 
