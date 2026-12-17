@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import CartContext from '@/context/cart/CartContext.js'
+import useInventory from '@/context/inventory/useInventory.js'
 
 const STORAGE_KEY = 'relatos-de-papel-cart'
 
@@ -14,6 +15,7 @@ function getInitialItems(initialItems) {
 }
 
 function CartProvider({ children, initialItems }) {
+  const { getStock } = useInventory()
   const [items, setItems] = useState(() => getInitialItems(initialItems))
   const [isOpen, setIsOpen] = useState(false)
 
@@ -22,21 +24,35 @@ function CartProvider({ children, initialItems }) {
   }, [items])
 
   const addItem = useCallback((book) => {
-    setItems((currentItems) => {
-      const existing = currentItems.find((item) => item.id === book.id)
+    const existing = items.find((item) => item.id === book.id)
+    const currentQuantity = existing?.quantity ?? 0
+    const availableStock = getStock(book.id)
 
-      if (existing) {
-        return currentItems.map((item) =>
+    if (currentQuantity >= availableStock) {
+      return { success: false, availableStock }
+    }
+
+    if (existing) {
+      setItems((currentItems) =>
+        currentItems.map((item) =>
           item.id === book.id ? { ...item, quantity: item.quantity + 1 } : item,
-        )
-      }
+        ),
+      )
+    } else {
+      const { id, title, author, price, coverTone, coverId } = book
+      setItems((currentItems) => [
+        ...currentItems,
+        { id, title, author, price, coverTone, coverId, quantity: 1 },
+      ])
+    }
 
-      const { id, title, author, price, coverTone } = book
-      return [...currentItems, { id, title, author, price, coverTone, quantity: 1 }]
-    })
-  }, [])
+    return { success: true, availableStock: availableStock - currentQuantity - 1 }
+  }, [getStock, items])
 
   const setQuantity = useCallback((id, quantity) => {
+    if (!Number.isSafeInteger(quantity)) return false
+    if (quantity > getStock(id)) return false
+
     setItems((currentItems) =>
       quantity <= 0
         ? currentItems.filter((item) => item.id !== id)
@@ -44,7 +60,8 @@ function CartProvider({ children, initialItems }) {
             item.id === id ? { ...item, quantity } : item,
           ),
     )
-  }, [])
+    return true
+  }, [getStock])
 
   const removeItem = useCallback((id) => {
     setItems((currentItems) => currentItems.filter((item) => item.id !== id))
@@ -59,6 +76,7 @@ function CartProvider({ children, initialItems }) {
       items,
       addItem,
       setQuantity,
+      getStock,
       removeItem,
       clearCart,
       isOpen,
@@ -70,7 +88,7 @@ function CartProvider({ children, initialItems }) {
         0,
       ),
     }),
-    [addItem, clearCart, closeCart, isOpen, items, openCart, removeItem, setQuantity],
+    [addItem, clearCart, closeCart, getStock, isOpen, items, openCart, removeItem, setQuantity],
   )
 
   return <CartContext.Provider value={value}>{children}</CartContext.Provider>

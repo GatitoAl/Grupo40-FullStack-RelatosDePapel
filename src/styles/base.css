@@ -282,19 +282,22 @@ p { line-height: 1.6; }
 
 .catalog-heading { margin-bottom: 1rem; }
 .catalog-heading h1 { margin-bottom: 1.1rem; }
+.catalog-filters { display: grid; grid-template-columns: minmax(0, 34rem) minmax(13rem, 19rem); gap: 1rem; align-items: end; }
 
 .search-field { display: grid; max-width: 34rem; gap: .45rem; font-size: .91rem; font-weight: 650; }
+.category-field { display: grid; gap: .45rem; font-size: .91rem; font-weight: 650; }
 .search-field__control { position: relative; }
 
-.search-field input {
+.search-field input, .category-field select {
   width: 100%;
   min-height: 46px;
-  padding: .62rem 1rem .62rem 2.55rem;
+  padding: .62rem 1rem;
   border: 1px solid var(--input-border);
   border-radius: var(--radius);
   background: var(--surface);
   font-weight: 400;
 }
+.search-field input { padding-left: 2.55rem; }
 
 .search-icon {
   position: absolute;
@@ -322,6 +325,8 @@ p { line-height: 1.6; }
 .result-count { margin: 1rem 0 1.85rem; color: var(--text-muted); font-size: .91rem; }
 .book-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; }
 .book-grid--featured { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.catalog-pagination { display: flex; flex-wrap: wrap; justify-content: center; gap: .45rem; margin-top: 2rem; }
+.catalog-pagination button[aria-current="page"] { border-color: var(--accent); background: var(--accent); color: #fff; }
 
 .book-card {
   position: relative;
@@ -376,7 +381,7 @@ p { line-height: 1.6; }
   border-radius: var(--radius);
   background: var(--paper-muted);
 }
-.book-detail__author, .book-detail__description { color: var(--text-muted); }
+.book-detail__author, .book-detail__description, .book-detail__stock { color: var(--text-muted); }
 .book-detail__author { margin: 0 0 .55rem; }
 .book-detail__price { margin: 0 0 1rem; color: var(--accent); font-size: 1.6rem; font-weight: 750; }
 .book-detail__description { max-width: 56ch; }
@@ -466,6 +471,7 @@ p { line-height: 1.6; }
   .header-actions { grid-column: 2; grid-row: 1; gap: .25rem; }
   .language-switcher button { min-width: 44px; }
   .landing-hero, .book-detail__grid { grid-template-columns: 1fr; }
+  .catalog-filters { grid-template-columns: 1fr; }
   .book-detail__cover { max-width: 22rem; }
   .book-grid, .book-grid:not(.book-grid--featured) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem; }
 }

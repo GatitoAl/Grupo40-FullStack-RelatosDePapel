@@ -4,6 +4,8 @@ import { MemoryRouter } from 'react-router-dom'
 import AppRouter from '@/app/router/AppRouter.jsx'
 import AuthProvider from '@/context/auth/AuthProvider.jsx'
 import CartProvider from '@/context/cart/CartProvider.jsx'
+import InventoryProvider from '@/context/inventory/InventoryProvider.jsx'
+import initialInventory from '@/context/inventory/initialInventory.js'
 
 function renderRoute(path, initialUser = null) {
   return render(
@@ -12,9 +14,11 @@ function renderRoute(path, initialUser = null) {
       future={{ v7_startTransition: true, v7_relativeSplatPath: true }}
     >
       <AuthProvider initialUser={initialUser}>
-        <CartProvider initialItems={[]}>
-          <AppRouter />
-        </CartProvider>
+        <InventoryProvider initialStock={initialInventory}>
+          <CartProvider initialItems={[]}>
+            <AppRouter />
+          </CartProvider>
+        </InventoryProvider>
       </AuthProvider>
     </MemoryRouter>,
   )

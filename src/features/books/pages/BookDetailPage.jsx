@@ -1,7 +1,9 @@
+import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import BookCover from '@/components/books/BookCover.jsx'
 import useCart from '@/context/cart/useCart.js'
+import useInventory from '@/context/inventory/useInventory.js'
 import { getBookById } from '@/mocks/books.js'
 import { formatCurrency } from '@/utils/formatCurrency.js'
 
@@ -9,6 +11,8 @@ function BookDetailPage() {
   const { t, i18n } = useTranslation()
   const { id } = useParams()
   const { addItem, openCart } = useCart()
+  const { getStock } = useInventory()
+  const [addError, setAddError] = useState(false)
   const book = getBookById(id)
 
   if (!book) {
@@ -21,6 +25,8 @@ function BookDetailPage() {
       </section>
     )
   }
+
+  const stock = getStock(book.id)
 
   return (
     <section className="book-detail" aria-labelledby="book-detail-title">
@@ -37,27 +43,37 @@ function BookDetailPage() {
           <p className="book-detail__price">
             {formatCurrency(book.price, i18n.language)}
           </p>
-          <p className="book-detail__description">{book.description[i18n.language === 'en' ? 'en' : 'es']}</p>
+          <p className="book-detail__stock">
+            {stock > 0
+              ? t('bookDetail.stockAvailable', { count: stock })
+              : t('bookDetail.outOfStock')}
+          </p>
+          {addError && <p role="alert">{t('bookDetail.stockLimit')}</p>}
+          <p className="book-detail__description">
+            {book.description?.[i18n.language === 'en' ? 'en' : 'es'] ?? t('bookDetail.descriptionUnavailable')}
+          </p>
           <dl className="book-facts">
             <div>
               <dt>{t('bookDetail.year')}</dt>
-              <dd>{book.year}</dd>
+              <dd>{book.year ?? '—'}</dd>
             </div>
             <div>
               <dt>{t('bookDetail.pages')}</dt>
-              <dd>{book.pages}</dd>
+              <dd>{book.pages ?? '—'}</dd>
             </div>
             <div>
               <dt>ISBN</dt>
-              <dd>{book.isbn}</dd>
+              <dd>{book.isbn ?? '—'}</dd>
             </div>
           </dl>
           <button
             type="button"
             className="button button--primary"
+            disabled={stock === 0}
             onClick={() => {
-              addItem(book)
-              openCart()
+              const result = addItem(book)
+              setAddError(!result.success)
+              if (result.success) openCart()
             }}
           >
             {t('bookDetail.addToCart')}

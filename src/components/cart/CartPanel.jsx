@@ -19,7 +19,7 @@ function getDrawerSnapshot() {
 
 function CartPanel() {
   const { t, i18n } = useTranslation()
-  const { items, itemCount, subtotal, setQuantity, removeItem, closeCart } = useCart()
+  const { items, itemCount, subtotal, setQuantity, getStock, removeItem, closeCart } = useCart()
   const overlay = useSyncExternalStore(subscribeToDrawer, getDrawerSnapshot)
   const panelRef = useRef(null)
   const closeRef = useRef(null)
@@ -81,6 +81,7 @@ function CartPanel() {
                 <div className="cart-item__details">
                   <strong>{item.title}</strong>
                   <span>{formatCurrency(item.price, i18n.language)}</span>
+                  <span>{t('cart.stockRemaining', { count: getStock(item.id) })}</span>
                   <div className="quantity-control" role="group" aria-label={t('cart.quantityFor', { title: item.title })}>
                     <button
                       type="button"
@@ -94,6 +95,7 @@ function CartPanel() {
                       type="button"
                       onClick={() => setQuantity(item.id, item.quantity + 1)}
                       aria-label={t('cart.increase', { title: item.title })}
+                      disabled={item.quantity >= getStock(item.id)}
                     >
                       +
                     </button>
