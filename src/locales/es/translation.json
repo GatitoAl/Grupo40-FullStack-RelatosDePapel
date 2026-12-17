@@ -73,6 +73,10 @@
     "backToCatalog": "Volver al catálogo",
     "year": "Año de publicación",
     "pages": "Páginas",
+    "stockAvailable_one": "{{count}} ejemplar disponible",
+    "stockAvailable_other": "{{count}} ejemplares disponibles",
+    "outOfStock": "Agotado",
+    "stockLimit": "No puedes añadir más ejemplares: alcanzaste el stock disponible.",
     "descriptionUnavailable": "No hay una descripción disponible para este libro.",
     "addToCart": "Añadir al carrito"
   },
@@ -90,6 +94,8 @@
     "quantityFor": "Cantidad de {{title}}",
     "decrease": "Reducir cantidad de {{title}}",
     "increase": "Aumentar cantidad de {{title}}",
+    "stockRemaining_one": "{{count}} ejemplar disponible",
+    "stockRemaining_other": "{{count}} ejemplares disponibles",
     "remove": "Eliminar",
     "removeBook": "Eliminar {{title}}",
     "subtotal": "Subtotal",
@@ -111,7 +117,8 @@
     "simulatedPaymentLabel": "Pago simulado",
     "confirmationDescription": "No se solicitarán datos bancarios. Al confirmar, verás un aviso y volverás al catálogo con el carrito vacío.",
     "pay": "Pagar {{total}}",
-    "successAlert": "Pago realizado con éxito"
+    "successAlert": "Pago realizado con éxito",
+    "stockUnavailable": "No se puede completar la compra porque el stock cambió. Revisa las existencias e inténtalo de nuevo."
   },
   "profile": {
     "title": "Perfil",

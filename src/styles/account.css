@@ -251,6 +251,10 @@
   font-weight: 700;
 }
 
+.payment-confirmation__error {
+  color: var(--danger);
+}
+
 .account-empty-state {
   max-width: 42rem;
   margin-inline: auto;

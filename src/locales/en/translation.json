@@ -73,6 +73,10 @@
     "backToCatalog": "Back to catalog",
     "year": "Publication year",
     "pages": "Pages",
+    "stockAvailable_one": "{{count}} copy available",
+    "stockAvailable_other": "{{count}} copies available",
+    "outOfStock": "Out of stock",
+    "stockLimit": "You cannot add more copies because the available stock limit has been reached.",
     "descriptionUnavailable": "No description is available for this book.",
     "addToCart": "Add to cart"
   },
@@ -90,6 +94,8 @@
     "quantityFor": "Quantity for {{title}}",
     "decrease": "Decrease quantity for {{title}}",
     "increase": "Increase quantity for {{title}}",
+    "stockRemaining_one": "{{count}} copy available",
+    "stockRemaining_other": "{{count}} copies available",
     "remove": "Remove",
     "removeBook": "Remove {{title}}",
     "subtotal": "Subtotal",
@@ -111,7 +117,8 @@
     "simulatedPaymentLabel": "Simulated payment",
     "confirmationDescription": "No bank details are required. After confirming, you’ll see a notice and return to the catalog with an empty cart.",
     "pay": "Pay {{total}}",
-    "successAlert": "Payment completed successfully"
+    "successAlert": "Payment completed successfully",
+    "stockUnavailable": "Your purchase could not be completed because stock changed. Check availability and try again."
   },
   "profile": {
     "title": "Profile",

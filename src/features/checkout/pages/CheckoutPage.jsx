@@ -1,7 +1,9 @@
+import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import BookCover from '@/components/books/BookCover.jsx'
 import useCart from '@/context/cart/useCart.js'
+import useInventory from '@/context/inventory/useInventory.js'
 import { formatCurrency } from '@/utils/formatCurrency.js'
 import '@/styles/account.css'
 
@@ -9,8 +11,17 @@ function CheckoutPage() {
   const { t, i18n } = useTranslation()
   const navigate = useNavigate()
   const { items, itemCount, subtotal, clearCart } = useCart()
+  const { purchase } = useInventory()
+  const [stockError, setStockError] = useState(false)
 
   const handlePayment = () => {
+    const result = purchase(items)
+    if (!result.success) {
+      setStockError(true)
+      return
+    }
+
+    setStockError(false)
     window.alert(t('checkout.successAlert'))
     clearCart()
     navigate('/books', { replace: true })
@@ -95,6 +106,11 @@ function CheckoutPage() {
                 total: formatCurrency(subtotal, i18n.language),
               })}
             </button>
+            {stockError && (
+              <p className="payment-confirmation__error" role="alert">
+                {t('checkout.stockUnavailable')}
+              </p>
+            )}
           </aside>
         </div>
       )}

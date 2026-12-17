@@ -1,51 +1,172 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import { useSearchParams } from 'react-router-dom'
 import BookCard from '@/components/books/BookCard.jsx'
-import useBookSearch from '@/features/books/hooks/useBookSearch.js'
-import books from '@/mocks/books.js'
+import BookFilters from '@/features/books/components/BookFilters.jsx'
+import BookPagination from '@/features/books/components/BookPagination.jsx'
+import { bookCategories, fetchBooks } from '@/mocks/books.js'
+
+const PAGE_SIZE = 20
+
+const emptyResult = {
+  items: [],
+  total: 0,
+  page: 1,
+  pageSize: PAGE_SIZE,
+  totalPages: 1,
+}
+
+function parsePage(pageParam) {
+  if (pageParam === null) return 1
+
+  const page = Number(pageParam)
+  return Number.isSafeInteger(page) && page > 0 ? page : 1
+}
 
 function BooksPage() {
   const { t } = useTranslation()
   const [query, setQuery] = useState('')
-  const visibleBooks = useBookSearch(books, query)
+  const [category, setCategory] = useState('all')
+  const [completedRequest, setCompletedRequest] = useState({
+    key: null,
+    result: emptyResult,
+    error: false,
+  })
+  const [retryCount, setRetryCount] = useState(0)
+  const [searchParams, setSearchParams] = useSearchParams()
+  const pageParam = searchParams.get('page')
+  const requestedPage = parsePage(pageParam)
+  const requestKey = JSON.stringify([pageParam, requestedPage, query, category, retryCount])
+  const isCurrentRequest = completedRequest.key === requestKey
+  const result = completedRequest.result
+  const isLoading = !isCurrentRequest
+  const requestError = isCurrentRequest && completedRequest.error
+  const firstDisplayedBook = result.total > 0
+    ? (result.page - 1) * result.pageSize + 1
+    : 0
+  const lastDisplayedBook = firstDisplayedBook + result.items.length - 1
+
+  useEffect(() => {
+    const controller = new AbortController()
+    let isRequestActive = true
+
+    fetchBooks({
+      page: requestedPage,
+      pageSize: PAGE_SIZE,
+      query,
+      category,
+      signal: controller.signal,
+    })
+      .then((response) => {
+        if (!isRequestActive) return
+
+        setCompletedRequest({ key: requestKey, result: response, error: false })
+
+        if (pageParam !== String(response.page) && (pageParam !== null || response.page !== 1)) {
+          setSearchParams((params) => {
+            if (response.page === 1) params.delete('page')
+            else params.set('page', String(response.page))
+            return params
+          }, { replace: true })
+        }
+      })
+      .catch((error) => {
+        if (!isRequestActive || error.name === 'AbortError') return
+        setCompletedRequest({ key: requestKey, result: emptyResult, error: true })
+      })
+
+    return () => {
+      isRequestActive = false
+      controller.abort()
+    }
+  }, [category, pageParam, query, requestKey, requestedPage, setSearchParams])
+
+  function navigateToPage(page) {
+    setSearchParams((params) => {
+      if (page === 1) params.delete('page')
+      else params.set('page', String(page))
+      return params
+    })
+  }
+
+  function resetPage() {
+    if (pageParam === null) return
+
+    setSearchParams((params) => {
+      params.delete('page')
+      return params
+    }, { replace: true })
+  }
+
+  function clearFilters() {
+    setQuery('')
+    setCategory('all')
+    resetPage()
+  }
 
   return (
-    <section aria-labelledby="books-title">
+    <section aria-labelledby="books-title" aria-busy={isLoading}>
       <div className="catalog-heading">
         <h1 id="books-title">{t('books.title')}</h1>
-        <label className="search-field">
-          <span>{t('books.searchLabel')}</span>
-          <div className="search-field__control">
-            <span aria-hidden="true" className="search-icon" />
-            <input
-              type="search"
-              value={query}
-              onChange={(event) => setQuery(event.target.value)}
-              placeholder={t('books.searchPlaceholder')}
-            />
-          </div>
-        </label>
+        <BookFilters
+          query={query}
+          category={category}
+          categories={bookCategories}
+          onQueryChange={(nextQuery) => {
+            setQuery(nextQuery)
+            resetPage()
+          }}
+          onCategoryChange={(nextCategory) => {
+            setCategory(nextCategory)
+            resetPage()
+          }}
+        />
       </div>
 
       <p className="result-count" aria-live="polite">
-        {t('books.results', { count: visibleBooks.length })}
+        {isLoading
+          ? t('books.loading')
+          : t('books.results', { count: result.total })}
+        {!isLoading && result.total > 0 && (
+          <> · {t('books.showing', {
+            start: firstDisplayedBook,
+            end: lastDisplayedBook,
+            total: result.total,
+          })}</>
+        )}
       </p>
 
-      {visibleBooks.length > 0 ? (
-        <div className="book-grid">
-          {visibleBooks.map((book) => (
-            <BookCard key={book.id} book={book} />
-          ))}
+      {requestError ? (
+        <div className="empty-state" role="alert">
+          <h2>{t('books.loadErrorTitle')}</h2>
+          <p>{t('books.loadError')}</p>
+          <button type="button" className="button" onClick={() => setRetryCount((count) => count + 1)}>
+            {t('books.retry')}
+          </button>
         </div>
-      ) : (
+      ) : result.items.length > 0 ? (
+        <>
+          <div className="book-grid">
+            {result.items.map((book) => (
+              <BookCard key={book.id} book={book} />
+            ))}
+          </div>
+          <BookPagination
+            page={result.page}
+            totalPages={result.totalPages}
+            disabled={isLoading}
+            onPageChange={navigateToPage}
+          />
+        </>
+      ) : !isLoading ? (
         <div className="empty-state">
           <h2>{t('books.noResultsTitle')}</h2>
           <p>{t('books.noResults')}</p>
-          <button type="button" className="button" onClick={() => setQuery('')}>
-            {t('books.clearSearch')}
+          <button type="button" className="button" onClick={clearFilters}>
+            {t('books.clearFilters')}
           </button>
         </div>
-      )}
+      ) : null}
     </section>
   )
 }
