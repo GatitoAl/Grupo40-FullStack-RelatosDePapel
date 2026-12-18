@@ -171,6 +171,10 @@ describe('acceso, checkout y perfil', () => {
     expect(screen.getByText(/1 libro en este pedido/)).toBeInTheDocument()
 
     await interaction.clear(search)
+    await interaction.type(search, orderItems[5].author)
+    expect(screen.getByRole('heading', { name: orderItems[5].title })).toBeInTheDocument()
+    await interaction.clear(search)
+
     const category = screen.getByRole('combobox', { name: 'Filtrar por categoría' })
     await interaction.selectOptions(category, orderItems[0].categories[0])
     expect(category).toHaveValue(orderItems[0].categories[0])

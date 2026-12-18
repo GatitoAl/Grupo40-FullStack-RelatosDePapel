@@ -1,13 +1,12 @@
 import { useEffect, useMemo } from 'react'
 import { Link, useLocation, useParams, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import BookCover from '@/components/books/BookCover.jsx'
-import BookDetailLink from '@/components/books/BookDetailLink.jsx'
 import Pagination from '@/components/common/Pagination.jsx'
 import SearchFilters from '@/components/common/SearchFilters.jsx'
+import OrderItemRow from '@/components/orders/OrderItemRow.jsx'
 import useOrders from '@/context/orders/useOrders.js'
+import useBookSearch from '@/features/books/hooks/useBookSearch.js'
 import { getBookById } from '@/mocks/books.js'
-import normalizeText from '@/utils/normalizeText.js'
 import { formatCurrency } from '@/utils/formatCurrency.js'
 import '@/styles/account.css'
 
@@ -39,15 +38,11 @@ function OrderDetailPage() {
     () => [...new Set(orderItems.flatMap((item) => item.categories))].sort(),
     [orderItems],
   )
-  const normalizedQuery = normalizeText(query)
+  const searchedItems = useBookSearch(orderItems, query, true)
   const filteredItems = useMemo(
-    () => orderItems.filter((item) => {
-      const matchesCategory = category === 'all' || item.categories.includes(category)
-      const matchesQuery = !normalizedQuery
-        || normalizeText(`${item.title} ${item.author}`).includes(normalizedQuery)
-      return matchesCategory && matchesQuery
-    }),
-    [category, normalizedQuery, orderItems],
+    () => searchedItems.filter((item) =>
+      category === 'all' || item.categories.includes(category)),
+    [category, searchedItems],
   )
   const totalPages = Math.max(1, Math.ceil(filteredItems.length / PAGE_SIZE))
   const page = Math.min(requestedPage, totalPages)
@@ -165,38 +160,7 @@ function OrderDetailPage() {
           <>
             <ul className="order-summary__list">
               {visibleItems.map((item) => (
-                <li className="order-summary__item" key={item.id}>
-                  <div className="order-summary__cover">
-                    <BookDetailLink
-                      book={item}
-                      className="order-summary__book-link"
-                      aria-label={t('books.viewBookDetail', { title: item.title })}
-                    >
-                      <BookCover book={item} size="checkout" />
-                    </BookDetailLink>
-                  </div>
-                  <div className="order-summary__content">
-                    <div className="order-summary__title-row">
-                      <div>
-                        <h3>
-                          <BookDetailLink book={item} className="order-summary__title-link">
-                            {item.title}
-                          </BookDetailLink>
-                        </h3>
-                        <p>{item.author}</p>
-                      </div>
-                      <strong>{formatCurrency(item.price * item.quantity, i18n.language)}</strong>
-                    </div>
-                    <div className="order-summary__meta">
-                      <span>{t('checkout.quantityLabel', { count: item.quantity })}</span>
-                      <span>
-                        {t('checkout.priceLabel', {
-                          price: formatCurrency(item.price, i18n.language),
-                        })}
-                      </span>
-                    </div>
-                  </div>
-                </li>
+                <OrderItemRow item={item} key={item.id} linkToBook />
               ))}
             </ul>
             <Pagination

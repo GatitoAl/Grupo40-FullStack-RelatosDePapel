@@ -17,6 +17,7 @@ function BookDetailPage() {
   const [quantityLimitReached, setQuantityLimitReached] = useState(false)
   const [selectedQuantity, setSelectedQuantity] = useState('1')
   const book = getBookById(id)
+  const descriptionLanguage = i18n.language === 'en' ? 'en' : 'es'
   const stock = book ? getStock(book.id) : 0
   const cartQuantity = book
     ? cartItems.find((item) => item.id === book.id)?.quantity ?? 0
@@ -99,7 +100,7 @@ function BookDetailPage() {
               : t('bookDetail.outOfStock')}
           </p>
           <p className="book-detail__description">
-            {book.description?.[i18n.language === 'en' ? 'en' : 'es'] ?? t('bookDetail.descriptionUnavailable')}
+            {book.description?.[descriptionLanguage] ?? t('bookDetail.descriptionUnavailable')}
           </p>
           <dl className="book-facts">
             <div>

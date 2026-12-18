@@ -386,7 +386,7 @@ p { line-height: 1.6; }
 .book-detail__author { margin: 0 0 .55rem; }
 .book-detail__price { margin: 0 0 1rem; color: var(--accent); font-size: 1.6rem; font-weight: 750; }
 .book-detail__description { max-width: 56ch; }
-.book-detail__purchase { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem; margin-top: 1.5rem; }
+.book-detail__purchase { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem; margin-top: 1.5rem; align-items: center;}
 .quantity-picker { display: grid; gap: .4rem; font-size: .9rem; font-weight: 650; }
 .quantity-picker__controls { display: inline-flex; min-height: 48px; align-items: center; overflow: hidden; border: 1px solid var(--input-border); border-radius: var(--radius); background: var(--surface); transition: border-color .18s ease, box-shadow .18s ease; width: fit-content; }
 .quantity-picker__controls:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 18%, transparent); }

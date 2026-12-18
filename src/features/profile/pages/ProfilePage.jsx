@@ -34,7 +34,10 @@ function ProfilePage() {
 
     return orders.filter((order) => {
       const matchesStatus = status === 'all' || order.status === status
-      const searchableText = [order.id, ...order.items.flatMap((item) => [item.title, item.author])]
+      const searchableText = [
+        order.id,
+        ...order.items.flatMap((item) => [item.title, item.author]),
+      ]
         .join(' ')
       const matchesQuery = !normalizedQuery || normalizeText(searchableText).includes(normalizedQuery)
       return matchesStatus && matchesQuery

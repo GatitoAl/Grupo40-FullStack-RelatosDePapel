@@ -137,6 +137,13 @@ describe('flujo de catálogo y carrito', () => {
     expect(await screen.findByRole('heading', { name: 'Cien años de soledad' })).toBeInTheDocument()
   })
 
+  it('carga la descripción bilingüe en el detalle del libro', async () => {
+    const book = books.find((item) => item.sourceId !== 'seed-record')
+    renderWithCart(`/books/${book.id}`)
+
+    expect(await screen.findByText(book.description.es)).toBeInTheDocument()
+  })
+
   it('impide añadir al carrito más unidades que el stock disponible', async () => {
     const user = userEvent.setup()
     renderWithCart('/books/el-principito')

@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import BookCover from '@/components/books/BookCover.jsx'
+import OrderItemRow from '@/components/orders/OrderItemRow.jsx'
 import useCart from '@/context/cart/useCart.js'
 import useInventory from '@/context/inventory/useInventory.js'
 import useOrders from '@/context/orders/useOrders.js'
@@ -56,28 +56,11 @@ function CheckoutPage() {
 
             <ul className="order-summary__list">
               {items.map((item) => (
-                <li className="order-summary__item" key={item.id}>
-                  <div className="order-summary__cover">
-                    <BookCover book={item} size="checkout" />
-                  </div>
-                  <div className="order-summary__content">
-                    <div className="order-summary__title-row">
-                      <div>
-                        <h3>{item.title}</h3>
-                        <p>{t('checkout.printedCopy')}</p>
-                      </div>
-                      <strong>{formatCurrency(item.price * item.quantity, i18n.language)}</strong>
-                    </div>
-                    <div className="order-summary__meta">
-                      <span>{t('checkout.quantityLabel', { count: item.quantity })}</span>
-                      <span>
-                        {t('checkout.priceLabel', {
-                          price: formatCurrency(item.price, i18n.language),
-                        })}
-                      </span>
-                    </div>
-                  </div>
-                </li>
+                <OrderItemRow
+                  item={item}
+                  key={item.id}
+                  subtitle={t('checkout.printedCopy')}
+                />
               ))}
             </ul>
 
