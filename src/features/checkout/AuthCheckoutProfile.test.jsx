@@ -50,7 +50,7 @@ describe('acceso, checkout y perfil', () => {
 
     await interaction.click(screen.getByRole('button', { name: /entrar a mi perfil/i }))
 
-    expect(screen.getByRole('heading', { name: /hola, lucía herrera/i })).toBeInTheDocument()
+    expect(await screen.findByRole('heading', { name: /hola, lucía herrera/i })).toBeInTheDocument()
   })
 
   it('muestra un estado vacío cuando todavía no hay compras', () => {

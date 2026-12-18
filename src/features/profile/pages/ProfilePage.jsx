@@ -170,7 +170,7 @@ function ProfilePage() {
                 total: filteredOrders.length,
               })}
             </p>
-            <ul className="profile-orders-list">
+            <ul className="profile-orders-list pagination-page-enter" key={page}>
               {visibleOrders.map((order) => (
                 <li key={order.id}>
                   <article className="profile-order-card">

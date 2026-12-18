@@ -158,7 +158,7 @@ function OrderDetailPage() {
         </p>
         {visibleItems.length > 0 ? (
           <>
-            <ul className="order-summary__list">
+            <ul className="order-summary__list pagination-page-enter" key={page}>
               {visibleItems.map((item) => (
                 <OrderItemRow item={item} key={item.id} linkToBook />
               ))}

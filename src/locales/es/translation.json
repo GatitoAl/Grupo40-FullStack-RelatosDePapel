@@ -26,7 +26,150 @@
     "email": "Correo electrónico",
     "password": "Contraseña",
     "submit": "Entrar a mi perfil",
-    "demoNote": "Los datos de demostración ya están completados para facilitar la prueba."
+    "demoNote": "Demo local. Usuario: lucia@relatosdepapel.es · Contraseña: relatos40. No uses contraseñas reales: los datos se guardan en este navegador.",
+    "invalidCredentials": "El correo o la contraseña no son correctos.",
+    "error": "No se pudo iniciar sesión. Revisa el almacenamiento local de esta demo e inténtalo de nuevo."
+  },
+  "auth": {
+    "working": "Un momento…",
+    "createAccount": "Crear cuenta",
+    "registerTitle": "Crear una cuenta",
+    "registerSubtitle": "Únete a la demo de Relatos de Papel",
+    "fullName": "Nombre",
+    "confirmPassword": "Confirmar contraseña",
+    "accountConditions": "Confirmaciones necesarias",
+    "acceptTerms": "Acepto los",
+    "readPrivacy": "He leído la",
+    "guardianDeclaration": "Declaro que soy mayor de edad o que cuento con autorización de mi tutor/a para participar en esta demo. Esta declaración no se verifica.",
+    "marketingConsent": "Acepto recibir comunicaciones comerciales (opcional; no se enviarán en esta demo).",
+    "haveAccount": "¿Ya tienes una cuenta?",
+    "forgotPassword": "¿Has olvidado la contraseña?",
+    "passwordMismatch": "Las contraseñas no coinciden.",
+    "passwordTooShort": "La contraseña debe tener al menos 8 caracteres.",
+    "invalidDetails": "Revisa el nombre, el correo electrónico y la contraseña.",
+    "emailExists": "Ya existe una cuenta con ese correo electrónico.",
+    "consentRequired": "Debes aceptar los términos, confirmar que has leído la privacidad y completar la declaración para continuar.",
+    "registrationError": "No se pudo crear la cuenta. Comprueba el almacenamiento del navegador e inténtalo de nuevo.",
+    "forgotTitle": "Recuperar contraseña",
+    "forgotDescription": "Solicita un enlace de recuperación para tu cuenta.",
+    "recoveryDemoNotice": "No se envía ningún correo. El enlace de recuperación se mostrará aquí únicamente para simular el proceso.",
+    "sendRecovery": "Generar enlace de recuperación",
+    "recoverySent": "Si existe una cuenta asociada, se ha preparado un enlace de recuperación de demostración válido durante 15 minutos.",
+    "openDemoResetLink": "Abrir enlace de recuperación (demo)",
+    "recoveryError": "No se pudo preparar la recuperación. Inténtalo de nuevo.",
+    "backToLogin": "Volver a iniciar sesión",
+    "resetTitle": "Restablecer contraseña",
+    "resetDescription": "Elige una contraseña nueva de al menos 8 caracteres.",
+    "resetSubmit": "Guardar contraseña nueva",
+    "resetLinkInvalid": "El enlace no es válido o ha caducado. Solicita uno nuevo.",
+    "requestNewLink": "Solicitar otro enlace",
+    "resetError": "No se pudo cambiar la contraseña. Inténtalo de nuevo.",
+    "resetCompleteTitle": "Contraseña actualizada",
+    "resetCompleteDescription": "La contraseña de esta cuenta demo se ha actualizado en este navegador."
+  },
+  "legal": {
+    "footerLabel": "Información legal",
+    "noticeLink": "Aviso legal",
+    "termsLink": "Términos",
+    "privacyLink": "Privacidad",
+    "cookiesLink": "Cookies y almacenamiento",
+    "backToRegistration": "Volver al registro",
+    "documentNotFound": "Documento no encontrado",
+    "demoDisclaimer": "Documentación orientativa de un prototipo académico. No acredita cumplimiento legal ni debe usarse para operar una tienda real. Antes de publicar, deben completarse los datos del titular y revisarse los textos con asesoramiento profesional.",
+    "documents": {
+      "notice": {
+        "title": "Aviso legal de la demo",
+        "intro": "Información de identificación disponible para este prototipo de librería física y digital.",
+        "sections": [
+          {
+            "title": "Proyecto y titularidad",
+            "body": "Nombre comercial mostrado: Relatos de Papel. Es una demo académica del Grupo 40, no una tienda en funcionamiento. No se ha proporcionado la razón social o nombre legal del titular, NIF, domicilio social completo, teléfono ni correo de contacto verificable; esos datos quedan pendientes y no se inventan."
+          },
+          {
+            "title": "Ubicación y dominio",
+            "body": "Madrid, España, es solo la ciudad de referencia indicada para el proyecto y no constituye una dirección legal o comercial. Dominio de demostración: relatos-de-papel-grupo-40.vercel.app. El dominio y el nombre comercial no identifican por sí solos a un vendedor legal."
+          },
+          {
+            "title": "Naturaleza del servicio",
+            "body": "El catálogo, las cuentas, el inventario, el carrito, los pedidos y el pago son simulados en el navegador. No se venden ni se envían productos, no se realizan cargos y no se reciben pagos reales. No existe backend ni servicio de atención al cliente conectado."
+          },
+          {
+            "title": "Uso antes de una publicación real",
+            "body": "No uses esta demo para efectuar compras o entregar datos personales reales. Antes de operar en España deben confirmarse la identidad y los datos de contacto del titular, las condiciones comerciales aplicables y la revisión profesional de la información legal."
+          }
+        ]
+      },
+      "terms": {
+        "title": "Términos de uso de la demo",
+        "intro": "Estas condiciones describen únicamente el uso de un prototipo educativo; no son condiciones de venta para una librería real.",
+        "sections": [
+          {
+            "title": "Funcionalidad de demostración",
+            "body": "El registro, el inicio de sesión, la recuperación, el catálogo, el inventario, el carrito, los pedidos y el pago se simulan localmente. Los pedidos no crean contratos de compraventa, no reservan existencias y no generan cargos ni entregas."
+          },
+          {
+            "title": "Cuentas y credenciales",
+            "body": "Puedes crear una cuenta ficticia para probar la interfaz. La demo almacena sus datos en el almacenamiento local del navegador y conserva una derivación de la contraseña, no la contraseña original. El dispositivo y las herramientas del navegador pueden permitir acceder o borrar esos datos; esto no equivale a una cuenta protegida por un servicio real."
+          },
+          {
+            "title": "Uso aceptable y menores",
+            "body": "No introduzcas datos personales reales, información de pago ni datos de menores. La casilla sobre mayoría de edad o autorización de tutor es una declaración de prueba: no verifica edad, identidad ni autorización parental y no constituye un mecanismo suficiente para prestar un servicio real a menores."
+          },
+          {
+            "title": "Disponibilidad y cambios",
+            "body": "La demo se ofrece con fines de evaluación, sin garantías de disponibilidad, exactitud de datos o funcionamiento continuado. Los libros y las existencias son datos de muestra. El titular legal, su dirección y sus canales de contacto están pendientes de confirmación."
+          },
+          {
+            "title": "Aplicación y revisión",
+            "body": "No utilices este texto como asesoramiento jurídico ni como términos de venta. Antes de cualquier actividad comercial deben identificarse las partes, definir entrega, devoluciones, garantías, reclamaciones, precios e impuestos y revisar las obligaciones de consumo y comercio electrónico aplicables."
+          }
+        ]
+      },
+      "privacy": {
+        "title": "Información de privacidad de la demo",
+        "intro": "Esta página describe el tratamiento local que implementa el prototipo, no una política validada para un servicio comercial.",
+        "sections": [
+          {
+            "title": "Responsable y contacto",
+            "body": "El nombre comercial del proyecto es Relatos de Papel. No se han facilitado la identidad legal del responsable, NIF, dirección completa ni un correo de contacto verificable; no se inventan. Estos datos y los procedimientos para ejercer derechos deben definirse antes de recoger datos en un servicio real."
+          },
+          {
+            "title": "Datos y finalidades de prueba",
+            "body": "La demo puede guardar nombre, correo electrónico, género favorito, sesión, consentimiento de términos, preferencia opcional de marketing, carrito y pedidos simulados. Se usan exclusivamente para mostrar las pantallas y flujos del prototipo; no se envían campañas ni correos."
+          },
+          {
+            "title": "Dónde se guardan",
+            "body": "Los datos de cuenta, sesión, carrito y pedidos permanecen en localStorage del navegador; el token temporal de recuperación se guarda en sessionStorage y caduca a los 15 minutos. Las contraseñas de cuentas creadas se guardan como una derivación PBKDF2, pero el almacenamiento del navegador no es un sistema de autenticación seguro. No hay backend, analítica ni proveedor de correo o pago conectado."
+          },
+          {
+            "title": "Conservación y control local",
+            "body": "Los datos persisten en este navegador hasta que se borren desde la aplicación, el navegador o sus herramientas de almacenamiento. Al limpiar el almacenamiento pueden perderse la cuenta y los pedidos de prueba. No existe un mecanismo remoto para recuperar o sincronizar estos datos."
+          },
+          {
+            "title": "Menores y derechos",
+            "body": "El proyecto contempla un público que puede incluir menores, pero esta demo no verifica edades ni autorizaciones parentales. No introduzcas datos reales de menores. Los derechos de protección de datos y un canal verificable para atenderlos deben implementarse con un responsable identificado antes de un lanzamiento real."
+          }
+        ]
+      },
+      "cookies": {
+        "title": "Cookies y almacenamiento local",
+        "intro": "La demo no utiliza cookies de analítica ni de publicidad; sí emplea almacenamiento del navegador para que funcionen sus pantallas.",
+        "sections": [
+          {
+            "title": "Almacenamiento funcional",
+            "body": "localStorage conserva la sesión de demostración, las cuentas de prueba, el carrito y los pedidos. sessionStorage mantiene temporalmente el token simulado de recuperación de contraseña. Estos datos se guardan en el dispositivo y se pueden borrar desde la configuración del navegador."
+          },
+          {
+            "title": "Servicios de terceros",
+            "body": "No hay conectados servicios de pago, correo, analítica o publicidad. La publicación del sitio puede implicar servicios de alojamiento o recursos externos que esta demo no documenta; deben revisarse antes del despliegue."
+          },
+          {
+            "title": "Antes de producción",
+            "body": "El uso de almacenamiento y cualquier cookie debe revisarse según las tecnologías, finalidades y servicios que realmente se desplieguen, así como la normativa española y europea aplicable. Este texto no sustituye un análisis ni una configuración de consentimiento."
+          }
+        ]
+      }
+    }
   },
   "books": {
     "title": "Catálogo de libros",

@@ -143,7 +143,7 @@ function BooksPage() {
         </div>
       ) : result.items.length > 0 ? (
         <>
-          <div className="book-grid">
+          <div className="book-grid pagination-page-enter" key={result.page}>
             {result.items.map((book) => (
               <BookCard key={book.id} book={book} />
             ))}

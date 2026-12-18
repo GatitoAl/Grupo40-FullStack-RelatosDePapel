@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { render, screen } from '@testing-library/react'
+import userEvent from '@testing-library/user-event'
 import { MemoryRouter } from 'react-router-dom'
 import AppRouter from '@/app/router/AppRouter.jsx'
 import AuthProvider from '@/context/auth/AuthProvider.jsx'
@@ -44,6 +45,27 @@ describe('AppRouter', () => {
     expect(
       screen.getByRole('heading', { name: /iniciar sesión/i }),
     ).toBeInTheDocument()
+  })
+
+  it('recupera la ruta protegida después de iniciar sesión', async () => {
+    const interaction = userEvent.setup()
+    renderRoute('/checkout')
+
+    await interaction.click(screen.getByRole('button', { name: /entrar a mi perfil/i }))
+
+    expect(await screen.findByRole('heading', { name: /tu carrito está vacío/i })).toBeInTheDocument()
+  })
+
+  it('muestra los términos demo en español e inglés', async () => {
+    const interaction = userEvent.setup()
+    renderRoute('/legal/terms')
+
+    expect(screen.getByRole('heading', { name: /términos de uso de la demo/i })).toBeInTheDocument()
+    expect(screen.getByText(/prototipo educativo/i)).toBeInTheDocument()
+
+    await interaction.click(screen.getByRole('button', { name: 'EN' }))
+    expect(screen.getByRole('heading', { name: /demo terms of use/i })).toBeInTheDocument()
+    expect(screen.getByText(/educational prototype/i)).toBeInTheDocument()
   })
 
   it('permite checkout cuando existe una sesión simulada', () => {

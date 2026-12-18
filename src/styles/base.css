@@ -325,7 +325,23 @@ p { line-height: 1.6; }
 .book-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; }
 .book-grid--featured { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .catalog-pagination { display: flex; flex-wrap: wrap; justify-content: center; gap: .45rem; margin-top: 2rem; }
+.catalog-pagination .button {
+  min-width: 2.75rem;
+  transition: transform .18s ease, box-shadow .18s ease, background-color .18s ease, border-color .18s ease, color .18s ease;
+}
+.catalog-pagination button:not(:disabled):hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgb(23 51 44 / 12%);
+}
+.catalog-pagination button:not(:disabled):active { transform: translateY(0) scale(.96); }
+.catalog-pagination button:disabled { cursor: not-allowed; opacity: .58; }
 .catalog-pagination button[aria-current="page"] { border-color: var(--accent); background: var(--accent); color: #fff; }
+.pagination-page-enter { animation: pagination-page-enter .24s ease both; }
+
+@keyframes pagination-page-enter {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
 
 .book-card {
   position: relative;
@@ -528,5 +544,7 @@ p { line-height: 1.6; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
-  .book-card:hover { transform: none; }
+  .book-card:hover, .catalog-pagination button:not(:disabled):hover,
+  .catalog-pagination button:not(:disabled):active { transform: none; }
+  .pagination-page-enter { animation: none; }
 }

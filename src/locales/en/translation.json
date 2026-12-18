@@ -26,7 +26,150 @@
     "email": "Email address",
     "password": "Password",
     "submit": "Open my profile",
-    "demoNote": "Demo details are already filled in to make testing easier."
+    "demoNote": "Local demo. Email: lucia@relatosdepapel.es · Password: relatos40. Do not use real passwords: data is stored in this browser.",
+    "invalidCredentials": "The email or password is incorrect.",
+    "error": "Could not log in. Check this demo's local storage and try again."
+  },
+  "auth": {
+    "working": "Please wait…",
+    "createAccount": "Create account",
+    "registerTitle": "Create an account",
+    "registerSubtitle": "Join the Relatos de Papel demo",
+    "fullName": "Name",
+    "confirmPassword": "Confirm password",
+    "accountConditions": "Required confirmations",
+    "acceptTerms": "I accept the",
+    "readPrivacy": "I have read the",
+    "guardianDeclaration": "I confirm that I am an adult or have my guardian's permission to use this demo. This statement is not verified.",
+    "marketingConsent": "I agree to receive marketing communications (optional; none will be sent in this demo).",
+    "haveAccount": "Already have an account?",
+    "forgotPassword": "Forgot your password?",
+    "passwordMismatch": "The passwords do not match.",
+    "passwordTooShort": "The password must contain at least 8 characters.",
+    "invalidDetails": "Check the name, email address, and password.",
+    "emailExists": "An account with this email address already exists.",
+    "consentRequired": "Accept the terms, confirm that you have read the privacy notice, and complete the declaration to continue.",
+    "registrationError": "Could not create the account. Check your browser storage and try again.",
+    "forgotTitle": "Recover password",
+    "forgotDescription": "Request a recovery link for your account.",
+    "recoveryDemoNotice": "No email is sent. The recovery link is displayed here only to simulate the process.",
+    "sendRecovery": "Generate recovery link",
+    "recoverySent": "If an account exists for this address, a demo recovery link valid for 15 minutes has been prepared.",
+    "openDemoResetLink": "Open recovery link (demo)",
+    "recoveryError": "Could not prepare recovery. Please try again.",
+    "backToLogin": "Back to log in",
+    "resetTitle": "Reset password",
+    "resetDescription": "Choose a new password with at least 8 characters.",
+    "resetSubmit": "Save new password",
+    "resetLinkInvalid": "This link is invalid or has expired. Request a new one.",
+    "requestNewLink": "Request another link",
+    "resetError": "Could not change the password. Please try again.",
+    "resetCompleteTitle": "Password updated",
+    "resetCompleteDescription": "The password for this demo account has been updated in this browser."
+  },
+  "legal": {
+    "footerLabel": "Legal information",
+    "noticeLink": "Legal notice",
+    "termsLink": "Terms",
+    "privacyLink": "Privacy",
+    "cookiesLink": "Cookies and storage",
+    "backToRegistration": "Back to registration",
+    "documentNotFound": "Document not found",
+    "demoDisclaimer": "Informational documents for an academic prototype. They do not establish legal compliance and must not be used to operate a real shop. Before publication, the proprietor's details must be completed and the text reviewed by a qualified professional.",
+    "documents": {
+      "notice": {
+        "title": "Demo legal notice",
+        "intro": "Identification information available for this physical and digital bookshop prototype.",
+        "sections": [
+          {
+            "title": "Project and ownership",
+            "body": "Displayed trade name: Relatos de Papel. This is an academic demo by Group 40, not an operating shop. The proprietor's legal name, tax ID, full registered address, telephone number, and verifiable contact email have not been provided; those details are pending and have not been invented."
+          },
+          {
+            "title": "Location and domain",
+            "body": "Madrid, Spain, is only the project reference city and is not a legal or business address. Demo domain: relatos-de-papel-grupo-40.vercel.app. The domain and trade name alone do not identify a legal seller."
+          },
+          {
+            "title": "Nature of the service",
+            "body": "The catalog, accounts, inventory, cart, orders, and checkout are simulated in the browser. No products are sold or shipped, no charges are made, and no real payments are received. There is no connected backend or customer support service."
+          },
+          {
+            "title": "Before real publication",
+            "body": "Do not use this demo to make purchases or submit real personal data. Before operating in Spain, the proprietor's identity and contact details, applicable sales terms, and professional review of legal information must be confirmed."
+          }
+        ]
+      },
+      "terms": {
+        "title": "Demo terms of use",
+        "intro": "These terms describe use of an educational prototype only; they are not sales terms for a real bookshop.",
+        "sections": [
+          {
+            "title": "Demonstration features",
+            "body": "Registration, sign-in, recovery, catalog, inventory, cart, orders, and checkout are simulated locally. Orders do not create sales contracts, reserve stock, or result in charges or deliveries."
+          },
+          {
+            "title": "Accounts and credentials",
+            "body": "You may create a fictional account to test the interface. The demo stores its data in this browser's local storage and keeps a password-derived value, not the original password. The device and browser tools may expose or erase this data; this is not equivalent to an account protected by a real service."
+          },
+          {
+            "title": "Acceptable use and minors",
+            "body": "Do not enter real personal data, payment information, or data about minors. The checkbox about adulthood or guardian permission is a test declaration: it does not verify age, identity, or parental authorization and is not sufficient to provide a real service to minors."
+          },
+          {
+            "title": "Availability and changes",
+            "body": "The demo is provided for evaluation, without guarantees of availability, data accuracy, or continuous operation. Books and stock are sample data. The legal proprietor, address, and contact channels remain to be confirmed."
+          },
+          {
+            "title": "Use and review",
+            "body": "Do not rely on this text as legal advice or as sales terms. Before any commercial activity, the parties must be identified, delivery, returns, warranties, complaints, prices, and taxes must be defined, and applicable consumer and e-commerce obligations must be reviewed."
+          }
+        ]
+      },
+      "privacy": {
+        "title": "Demo privacy information",
+        "intro": "This page describes the prototype's local data handling, not a policy validated for a commercial service.",
+        "sections": [
+          {
+            "title": "Controller and contact",
+            "body": "The project's trade name is Relatos de Papel. The controller's legal identity, tax ID, full address, and verifiable contact email have not been provided and have not been invented. These details and procedures for exercising rights must be defined before collecting data in a real service."
+          },
+          {
+            "title": "Data and test purposes",
+            "body": "The demo may store name, email address, favorite genre, session, terms acceptance, optional marketing preference, cart, and simulated orders. They are used only to display the prototype screens and flows; no campaigns or emails are sent."
+          },
+          {
+            "title": "Where data is stored",
+            "body": "Account, session, cart, and order data remain in the browser's localStorage; a temporary recovery token is stored in sessionStorage and expires after 15 minutes. Passwords for created accounts are stored as PBKDF2-derived values, but browser storage is not a secure authentication system. No backend, analytics, email, or payment provider is connected."
+          },
+          {
+            "title": "Retention and local control",
+            "body": "Data persists in this browser until removed through the app, browser, or its storage tools. Clearing storage may remove the demo account and orders. There is no remote mechanism to retrieve or synchronize this data."
+          },
+          {
+            "title": "Minors and rights",
+            "body": "The project may have an audience that includes minors, but this demo does not verify age or guardian authorization. Do not enter real data about minors. Data protection rights and a verifiable channel to handle them must be implemented with an identified controller before a real launch."
+          }
+        ]
+      },
+      "cookies": {
+        "title": "Cookies and local storage",
+        "intro": "The demo does not use analytics or advertising cookies; it does use browser storage to make its screens work.",
+        "sections": [
+          {
+            "title": "Functional storage",
+            "body": "localStorage keeps the demo session, test accounts, cart, and orders. sessionStorage temporarily holds the simulated password recovery token. This data is stored on the device and can be removed in browser settings."
+          },
+          {
+            "title": "Third-party services",
+            "body": "No payment, email, analytics, or advertising services are connected. Publishing the site may involve hosting services or external resources not documented by this demo; they must be reviewed before deployment."
+          },
+          {
+            "title": "Before production",
+            "body": "The use of storage and any cookies must be reviewed against the technologies, purposes, and services actually deployed, as well as applicable Spanish and European rules. This text does not replace an assessment or a consent configuration."
+          }
+        ]
+      }
+    }
   },
   "books": {
     "title": "Book catalog",
