@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import OrdersContext from '@/context/orders/OrdersContext.js'
 import useAuth from '@/context/auth/useAuth.js'
+import { mockUser } from '@/mocks/account.js'
+import demoOrders from '@/mocks/demoOrders.js'
 
 const STORAGE_PREFIX = 'relatos-de-papel-orders'
 
@@ -8,15 +10,31 @@ function getStorageKey(userId) {
   return `${STORAGE_PREFIX}:${userId}`
 }
 
+function sortOrdersByDate(orders) {
+  return [...orders].sort((first, second) =>
+    new Date(second.date).getTime() - new Date(first.date).getTime())
+}
+
 function readOrders(userId) {
   if (!userId) return []
 
   try {
     const orders = JSON.parse(window.localStorage.getItem(getStorageKey(userId)))
-    return Array.isArray(orders) ? orders : []
+    return Array.isArray(orders) ? sortOrdersByDate(orders) : []
   } catch {
     return []
   }
+}
+
+function getOrders(userId) {
+  const orders = readOrders(userId)
+  if (userId !== mockUser.id) return orders
+
+  const storedOrderIds = new Set(orders.map((order) => order.id))
+  return sortOrdersByDate([
+    ...orders,
+    ...demoOrders.filter((order) => !storedOrderIds.has(order.id)),
+  ])
 }
 
 function OrdersProvider({ children }) {
@@ -24,9 +42,9 @@ function OrdersProvider({ children }) {
   const userId = user?.id ?? null
   const [storedOrders, setStoredOrders] = useState(() => ({
     userId,
-    orders: readOrders(userId),
+    orders: getOrders(userId),
   }))
-  const orders = storedOrders.userId === userId ? storedOrders.orders : readOrders(userId)
+  const orders = storedOrders.userId === userId ? storedOrders.orders : getOrders(userId)
 
   useEffect(() => {
     if (userId && storedOrders.userId === userId) {
@@ -57,8 +75,8 @@ function OrdersProvider({ children }) {
     }
 
     setStoredOrders((current) => {
-      const currentOrders = current.userId === userId ? current.orders : readOrders(userId)
-      return { userId, orders: [order, ...currentOrders] }
+      const currentOrders = current.userId === userId ? current.orders : getOrders(userId)
+      return { userId, orders: sortOrdersByDate([order, ...currentOrders]) }
     })
 
     return order

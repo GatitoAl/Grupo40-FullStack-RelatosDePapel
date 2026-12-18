@@ -20,6 +20,8 @@ const cartItem = {
   quantity: 1,
 }
 
+const userWithoutOrders = { ...mockUser, id: 'reader-without-orders' }
+
 function renderFlow(path, { user = null, items = [] } = {}) {
   return render(
     <MemoryRouter
@@ -42,6 +44,7 @@ function renderFlow(path, { user = null, items = [] } = {}) {
 describe('acceso, checkout y perfil', () => {
   beforeEach(() => {
     window.localStorage.removeItem(`relatos-de-papel-orders:${mockUser.id}`)
+    window.localStorage.removeItem(`relatos-de-papel-orders:${userWithoutOrders.id}`)
   })
 
   it('inicia una sesión simulada y navega siempre al perfil', async () => {
@@ -53,8 +56,44 @@ describe('acceso, checkout y perfil', () => {
     expect(await screen.findByRole('heading', { name: /hola, lucía herrera/i })).toBeInTheDocument()
   })
 
-  it('muestra un estado vacío cuando todavía no hay compras', () => {
+  it('inicializa la cuenta demo con siete pedidos y muestra primero los cinco más recientes', async () => {
+    const interaction = userEvent.setup()
     renderFlow('/profile', { user: mockUser })
+
+    expect(await screen.findByText('7 pedidos')).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'RDP-DEMO-0007' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'RDP-DEMO-0003' })).toBeInTheDocument()
+    expect(screen.queryByRole('heading', { name: 'RDP-DEMO-0002' })).not.toBeInTheDocument()
+    expect(screen.getByText('Mostrando 1–5 de 7')).toBeInTheDocument()
+
+    await interaction.click(screen.getByRole('button', { name: 'Página 2' }))
+    expect(screen.getByRole('heading', { name: 'RDP-DEMO-0002' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'RDP-DEMO-0001' })).toBeInTheDocument()
+  })
+
+  it('completa y ordena los pedidos demo al cargar un historial local existente', () => {
+    window.localStorage.setItem(
+      `relatos-de-papel-orders:${mockUser.id}`,
+      JSON.stringify([
+        { id: 'RDP-OLDER', userId: mockUser.id, date: '2026-01-01T00:00:00.000Z', status: 'paid', items: [], itemCount: 0, total: 0 },
+        { id: 'RDP-NEWER', userId: mockUser.id, date: '2026-12-13T00:00:00.000Z', status: 'paid', items: [], itemCount: 0, total: 0 },
+      ]),
+    )
+    renderFlow('/profile', { user: mockUser })
+
+    const visibleOrderIds = screen.getAllByRole('heading', { level: 3 }).map((heading) => heading.textContent)
+    expect(screen.getByText('9 pedidos')).toBeInTheDocument()
+    expect(visibleOrderIds).toEqual([
+      'RDP-NEWER',
+      'RDP-DEMO-0007',
+      'RDP-DEMO-0006',
+      'RDP-DEMO-0005',
+      'RDP-DEMO-0004',
+    ])
+  })
+
+  it('muestra un estado vacío para una cuenta sin compras', () => {
+    renderFlow('/profile', { user: userWithoutOrders })
 
     expect(screen.getByRole('heading', { name: /aún no tienes pedidos/i })).toBeInTheDocument()
     expect(screen.getByRole('link', { name: /explorar catálogo/i })).toHaveAttribute('href', '/books')
@@ -106,7 +145,9 @@ describe('acceso, checkout y perfil', () => {
     const savedOrders = JSON.parse(
       window.localStorage.getItem(`relatos-de-papel-orders:${mockUser.id}`),
     )
-    expect(savedOrders).toHaveLength(1)
+    expect(savedOrders).toHaveLength(8)
+    expect(savedOrders[0].id).toMatch(/^RDP-/)
+    expect(savedOrders[1].id).toBe('RDP-DEMO-0007')
     expect(savedOrders[0].itemCount).toBe(3)
     expect(savedOrders[0].total).toBe(40.4)
     expect(savedOrders[0].items).toHaveLength(2)
@@ -120,8 +161,8 @@ describe('acceso, checkout y perfil', () => {
     await interaction.type(screen.getByRole('searchbox', { name: 'Buscar en mis pedidos' }), 'El principito')
     await interaction.selectOptions(screen.getByRole('combobox', { name: 'Filtrar por estado' }), 'paid')
 
-    expect(screen.getByText('1 pedido')).toBeInTheDocument()
-    await interaction.click(screen.getByRole('link', { name: /ver detalle del pedido RDP-/i }))
+    expect(screen.getByText('2 pedidos')).toBeInTheDocument()
+    await interaction.click(screen.getByRole('link', { name: `Ver detalle del pedido ${savedOrders[0].id}` }))
 
     expect(screen.getByRole('heading', { name: /RDP-/i })).toBeInTheDocument()
     expect(screen.getByRole('heading', { name: 'El principito' })).toBeInTheDocument()
