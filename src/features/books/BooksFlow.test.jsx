@@ -61,6 +61,14 @@ describe('flujo de catálogo y carrito', () => {
     expect(screen.getByRole('button', { name: 'Página 25' })).toHaveAttribute('aria-current', 'page')
   })
 
+  it('no muestra libros agotados en el catálogo ni los cuenta en los resultados', async () => {
+    renderWithCart('/books', { ...initialInventory, [books[0].id]: 0 })
+
+    expect(await screen.findByRole('heading', { name: books[1].title })).toBeInTheDocument()
+    expect(screen.queryByRole('heading', { name: books[0].title })).not.toBeInTheDocument()
+    expect(screen.getByText('499 libros encontrados · Mostrando 1–20 de 499')).toBeInTheDocument()
+  })
+
   it('conserva búsqueda y página al volver del detalle de un libro', async () => {
     const user = userEvent.setup()
     const pageBook = books[180]

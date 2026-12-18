@@ -1,10 +1,11 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useSearchParams } from 'react-router-dom'
 import BookCard from '@/components/books/BookCard.jsx'
 import Pagination from '@/components/common/Pagination.jsx'
 import SearchFilters from '@/components/common/SearchFilters.jsx'
-import { bookCategories, fetchBooks } from '@/mocks/books.js'
+import useInventory from '@/context/inventory/useInventory.js'
+import books, { bookCategories, fetchBooks } from '@/mocks/books.js'
 
 const PAGE_SIZE = 20
 
@@ -25,6 +26,7 @@ function parsePage(pageParam) {
 
 function BooksPage() {
   const { t } = useTranslation()
+  const { getStock } = useInventory()
   const [completedRequest, setCompletedRequest] = useState({
     key: null,
     result: emptyResult,
@@ -36,7 +38,12 @@ function BooksPage() {
   const category = searchParams.get('category') ?? 'all'
   const pageParam = searchParams.get('page')
   const requestedPage = parsePage(pageParam)
-  const requestKey = JSON.stringify([pageParam, requestedPage, query, category, retryCount])
+  const availableBookIds = useMemo(
+    () => new Set(books.filter((book) => getStock(book.id) > 0).map((book) => book.id)),
+    [getStock],
+  )
+  const availabilityKey = [...availableBookIds].join(',')
+  const requestKey = JSON.stringify([pageParam, requestedPage, query, category, retryCount, availabilityKey])
   const isCurrentRequest = completedRequest.key === requestKey
   const result = completedRequest.result
   const isLoading = !isCurrentRequest
@@ -55,6 +62,7 @@ function BooksPage() {
       pageSize: PAGE_SIZE,
       query,
       category,
+      availableBookIds,
       signal: controller.signal,
     })
       .then((response) => {
@@ -79,7 +87,7 @@ function BooksPage() {
       isRequestActive = false
       controller.abort()
     }
-  }, [category, pageParam, query, requestKey, requestedPage, setSearchParams])
+  }, [availableBookIds, category, pageParam, query, requestKey, requestedPage, setSearchParams])
 
   function navigateToPage(page) {
     setSearchParams((params) => {

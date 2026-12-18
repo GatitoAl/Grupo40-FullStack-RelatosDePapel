@@ -43,6 +43,7 @@ export async function fetchBooks({
   pageSize = 20,
   query = '',
   category = 'all',
+  availableBookIds,
   signal,
 } = {}) {
   if (!Number.isSafeInteger(page) || page < 1) {
@@ -61,7 +62,8 @@ export async function fetchBooks({
   const filteredBooks = books.filter((book) => {
     const matchesCategory = category === 'all' || book.categories.includes(category)
     const matchesQuery = !normalizedQuery || normalizeText(book.title).includes(normalizedQuery)
-    return matchesCategory && matchesQuery
+    const isAvailable = !availableBookIds || availableBookIds.has(book.id)
+    return matchesCategory && matchesQuery && isAvailable
   })
   const total = filteredBooks.length
   const totalPages = Math.max(1, Math.ceil(total / pageSize))

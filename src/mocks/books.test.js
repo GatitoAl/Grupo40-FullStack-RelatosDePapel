@@ -19,6 +19,15 @@ describe('mock books API', () => {
     expect(bookCategories).toContain('scienceFiction')
   })
 
+  it('excludes unavailable books before calculating pagination', async () => {
+    const availableBookIds = new Set([books[1].id, books[2].id])
+    const result = await fetchBooks({ pageSize: 1, availableBookIds })
+
+    expect(result.total).toBe(2)
+    expect(result.totalPages).toBe(2)
+    expect(result.items).toEqual([books[1]])
+  })
+
   it('aborts an in-flight request when its signal is cancelled', async () => {
     const controller = new AbortController()
     const request = fetchBooks({ signal: controller.signal })
