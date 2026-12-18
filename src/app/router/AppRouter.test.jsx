@@ -66,6 +66,7 @@ describe('AppRouter', () => {
     await interaction.click(screen.getByRole('button', { name: 'EN' }))
     expect(screen.getByRole('heading', { name: /demo terms of use/i })).toBeInTheDocument()
     expect(screen.getByText(/educational prototype/i)).toBeInTheDocument()
+    expect(window.localStorage.getItem('relatos-de-papel-language')).toBe('en')
   })
 
   it('permite checkout cuando existe una sesión simulada', () => {

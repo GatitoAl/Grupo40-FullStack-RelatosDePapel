@@ -1,9 +1,11 @@
 import { useTranslation } from 'react-i18next'
+import { LANGUAGE_STORAGE_KEY } from '@/i18n'
 
 function LanguageSwitcher() {
   const { i18n, t } = useTranslation()
 
   const changeLanguage = (language) => {
+    window.localStorage.setItem(LANGUAGE_STORAGE_KEY, language)
     void i18n.changeLanguage(language)
   }
 
